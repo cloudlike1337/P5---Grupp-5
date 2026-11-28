@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{ECBC6345-35C9-1741-BAA6-9B73E33CC6E9}",
+    "Hash": "{C1733CAB-09A4-FCC2-3B0E-883023492BC7}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -617,7 +617,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SFX_Ambience_Level_2_Wood_Bending_Loop.wav",
-      "CachePath": "FA/{FA30B49D-6CE3-8F79-C4D2-292282CA740A}.wem"
+      "CachePath": "E5/{E52B8D79-DC57-7DF5-E836-B4F1BA544B59}.wem"
      },
      {
       "Id": "469689034",
@@ -625,7 +625,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SFX_Ambience_Level_2_Splashes_Loop.wav",
-      "CachePath": "B0/{B021DC57-A8A3-202D-CE6B-FC47F0E28B79}.wem"
+      "CachePath": "13/{13065013-FB31-ADF0-5961-DFECDF07B5AB}.wem"
      },
      {
       "Id": "480085336",
@@ -1512,14 +1512,6 @@
       "CachePath": "65/{65BF54A4-DC76-74A6-92B1-CB552B9B6659}.wem"
      },
      {
-      "Id": "960441896",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "SFX_Ambience_Level_2_Wood_Chimes_Loop.wav",
-      "CachePath": "1E/{1E7AE279-9215-0D8D-9FDA-47964A1758D7}.wem"
-     },
-     {
       "Id": "965461654",
       "Language": "SFX",
       "Streaming": "false",
@@ -1586,6 +1578,14 @@
       "ShortName": "Lvl1_Synth_Pad_Melody.wav",
       "Path": "Media/1035406516.wem",
       "CachePath": "F3/{F3F64E7C-D58C-519F-006F-EAB745AEDF5B}.wem"
+     },
+     {
+      "Id": "1044930723",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX_Ambience_Level_2_Water_Loop.wav",
+      "CachePath": "3D/{3DCFE35F-7235-E681-C373-EA1AA525A44E}.wem"
      },
      {
       "Id": "1047310084",
@@ -2366,7 +2366,7 @@
         "Id": "469689034"
        },
        {
-        "Id": "960441896"
+        "Id": "1044930723"
        }
       ]
      },
@@ -3829,6 +3829,6 @@
     ]
    }
   ],
-  "FileHash": "{DD7ACFC7-1D38-DABE-B750-A51F24498AD6}"
+  "FileHash": "{58E56037-13C5-BCD9-BA14-8DC91145D03C}"
  }
 }

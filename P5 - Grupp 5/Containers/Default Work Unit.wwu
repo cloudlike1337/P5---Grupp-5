@@ -4377,9 +4377,8 @@
 													<ChildrenList>
 														<AudioFileSource Name="SFX_Ambience_Level_2_Splashes_Loop" ID="{F8CEA03B-7DDE-4BDC-A60C-47F000821BF2}">
 															<PropertyList>
-																<Property Name="FadeInDuration" Type="Real64" Value="0.54676"/>
-																<Property Name="FadeOutDuration" Type="Real64" Value="5.62392"/>
-																<Property Name="LoopEnd" Type="Real64" Value="48.50565"/>
+																<Property Name="FadeOutDuration" Type="Real64" Value="1.87466"/>
+																<Property Name="LoopEnd" Type="Real64" Value="52.33298"/>
 																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 															</PropertyList>
 															<Language>SFX</Language>
@@ -4408,9 +4407,8 @@
 													<ChildrenList>
 														<AudioFileSource Name="SFX_Ambience_Level_2_Wood_Bending_Loop" ID="{6907AE47-4FAA-4231-8C58-CDD7756A3003}">
 															<PropertyList>
-																<Property Name="FadeInDuration" Type="Real64" Value="0.70298"/>
-																<Property Name="FadeOutDuration" Type="Real64" Value="5.5458"/>
-																<Property Name="LoopEnd" Type="Real64" Value="48.50564"/>
+																<Property Name="FadeOutDuration" Type="Real64" Value="2.10898"/>
+																<Property Name="LoopEnd" Type="Real64" Value="52.33298"/>
 																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
 															</PropertyList>
 															<Language>SFX</Language>
@@ -4426,6 +4424,11 @@
 												</Sound>
 												<Sound Name="SFX_Ambience_Level_2_Wood_Chimes_Loop" ID="{208618A9-9778-4FCA-87EE-24745C7176CE}" ShortID="908804829">
 													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
 														<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 													</PropertyList>
 													<ReferenceList>
@@ -4457,9 +4460,48 @@
 												</Sound>
 												<RandomSequenceContainer Name="SpotSounds_Cursed_Swamp" ID="{B1E30A63-5340-4A9F-B499-2A020FB39BFF}" ShortID="972381060">
 													<PropertyList>
+														<Property Name="3DPosition" Type="int16" Value="2"/>
+														<Property Name="3DSpatialization" Type="int16" Value="1"/>
 														<Property Name="Inclusion" Type="bool">
 															<ValueList>
 																<Value>False</Value>
+															</ValueList>
+														</Property>
+														<Property Name="InitialDelay" Type="Real64">
+															<ValueList>
+																<Value>6</Value>
+															</ValueList>
+															<ModifierList>
+																<ModifierInfo>
+																	<Modifier Name="" ID="{98B7359A-4611-419A-9793-A9A0DD6A58EF}">
+																		<PropertyList>
+																			<Property Name="Enabled" Type="bool" Value="True"/>
+																			<Property Name="Max" Type="Real64" Value="5"/>
+																		</PropertyList>
+																	</Modifier>
+																</ModifierInfo>
+															</ModifierList>
+														</Property>
+														<Property Name="Lowpass" Type="int16">
+															<ValueList>
+																<Value>50</Value>
+															</ValueList>
+														</Property>
+														<Property Name="OverridePositioning" Type="bool" Value="True"/>
+														<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+														<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+														<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+														<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+														<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="7"/>
+														<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+														<Property Name="UserAuxSendVolume0" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
 															</ValueList>
 														</Property>
 													</PropertyList>
@@ -4469,6 +4511,9 @@
 														</Reference>
 														<Reference Name="OutputBus">
 															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+														</Reference>
+														<Reference Name="UserAuxSend0">
+															<ObjectRef Name="Ambience_Reverb" ID="{395D1D43-9061-4C99-B672-E6EA66E6DC3C}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
 														</Reference>
 													</ReferenceList>
 													<ChildrenList>
@@ -4583,7 +4628,40 @@
 															</ActiveSourceList>
 														</Sound>
 													</ChildrenList>
+													<PositioningInfo>
+														<Position Name="" ID="{BC4DB07D-2922-47C7-B057-72DF1626D0D2}"/>
+													</PositioningInfo>
 												</RandomSequenceContainer>
+												<Sound Name="SFX_Ambience_Level_2_Water_Loop" ID="{C249E27D-CFBD-4353-A831-85A2763E00A1}" ShortID="19786578">
+													<PropertyList>
+														<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="SFX_Ambience_Level_2_Water_Loop" ID="{55154FE7-B7CB-4308-8F60-B62E592397DE}">
+															<PropertyList>
+																<Property Name="FadeOutDuration" Type="Real64" Value="0.13355"/>
+																<Property Name="LoopEnd" Type="Real64" Value="23.98839"/>
+																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+															</PropertyList>
+															<Language>SFX</Language>
+															<AudioFile>SFX_Ambience_Level_2_Water_Loop.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="1044930723"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="SFX_Ambience_Level_2_Water_Loop" ID="{55154FE7-B7CB-4308-8F60-B62E592397DE}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
 											</ChildrenList>
 										</BlendContainer>
 									</ChildrenList>
