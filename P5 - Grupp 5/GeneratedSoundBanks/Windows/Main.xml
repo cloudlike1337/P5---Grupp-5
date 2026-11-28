@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{92DED772-34E5-5B85-08FD-B50E0F6C7B23}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{ECBC6345-35C9-1741-BAA6-9B73E33CC6E9}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -458,7 +458,7 @@
 				</File>
 				<File Id="611567304" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX_Player_LevelUp.wav</ShortName>
-					<CachePath>80/{803658B8-DD1F-E354-DA85-B821BF6FF36D}.wem</CachePath>
+					<CachePath>33/{3347B9E0-F9D6-6365-1814-EF77E0C98662}.wem</CachePath>
 				</File>
 				<File Id="614794952" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_Attack_05.wav</ShortName>
@@ -1419,7 +1419,7 @@
 						<MediaRef Id="722936638"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="1161564153" Name="Play_Player_LevelUp" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_LevelUp" GUID="{D7A270D9-61CC-4BC6-90CF-287E7DAE1948}" Color="2" DurationType="OneShot" DurationMin="7.608667" DurationMax="7.608667">
+				<Event Id="1161564153" Name="Play_Player_LevelUp" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_LevelUp" GUID="{D7A270D9-61CC-4BC6-90CF-287E7DAE1948}" Color="2" DurationType="OneShot" DurationMin="6.5" DurationMax="6.5">
 					<MediaRefs>
 						<MediaRef Id="611567304"/>
 					</MediaRefs>
@@ -1588,5 +1588,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{C2C99BF8-EC9E-A40D-D465-23449B963CB6}</FileHash>
+	<FileHash>{4EAC0A49-8502-7C3B-AEEA-649BE5A161CB}</FileHash>
 </SoundBanksInfo>

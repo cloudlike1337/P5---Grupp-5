@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{92DED772-34E5-5B85-08FD-B50E0F6C7B23}",
+    "Hash": "{ECBC6345-35C9-1741-BAA6-9B73E33CC6E9}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -887,7 +887,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "SFX_Player_LevelUp.wav",
-      "CachePath": "80/{803658B8-DD1F-E354-DA85-B821BF6FF36D}.wem"
+      "CachePath": "33/{3347B9E0-F9D6-6365-1814-EF77E0C98662}.wem"
      },
      {
       "Id": "614794952",
@@ -3246,8 +3246,8 @@
       "GUID": "{D7A270D9-61CC-4BC6-90CF-287E7DAE1948}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "7.608667",
-      "DurationMax": "7.608667",
+      "DurationMin": "6.5",
+      "DurationMax": "6.5",
       "MediaRefs": [
        {
         "Id": "611567304"
@@ -3829,6 +3829,6 @@
     ]
    }
   ],
-  "FileHash": "{EDEA2E1A-A14C-4C08-F841-59454B5BE711}"
+  "FileHash": "{DD7ACFC7-1D38-DABE-B750-A51F24498AD6}"
  }
 }
