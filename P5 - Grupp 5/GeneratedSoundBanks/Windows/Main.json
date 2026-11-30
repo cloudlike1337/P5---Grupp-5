@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{C1733CAB-09A4-FCC2-3B0E-883023492BC7}",
+    "Hash": "{0CE14415-8E72-45A2-3C06-922C3CF7C1D7}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -433,7 +433,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "sfx_player_vine_ability_03.wav",
-      "CachePath": "4F/{4F9BA62B-1A48-8B6E-34E1-67F1CA8B9703}.wem"
+      "CachePath": "9B/{9BC6568D-78FF-213B-7F23-461F190703ED}.wem"
      },
      {
       "Id": "277749236",
@@ -507,7 +507,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "sfx_player_vine_ability_01.wav",
-      "CachePath": "EA/{EA82CEA3-8CB1-F322-0344-801AC183E8CB}.wem"
+      "CachePath": "A5/{A5490AA1-AD8E-CF5A-1FAA-1B8027F782B8}.wem"
      },
      {
       "Id": "337088715",
@@ -1126,7 +1126,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "sfx_player_vine_ability_02.wav",
-      "CachePath": "50/{504417A8-9A2D-AE73-7E56-399466CE8DE6}.wem"
+      "CachePath": "50/{50FAD5F6-A139-6405-CF5A-70C1C29F8926}.wem"
      },
      {
       "Id": "784528339",
@@ -1274,14 +1274,6 @@
       "Location": "Memory",
       "ShortName": "sfx_footsteps_grass_05.wav",
       "CachePath": "6C/{6CCE4DA7-C692-A700-C8A4-E0B860F17F7A}.wem"
-     },
-     {
-      "Id": "870633071",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "sfx_player_vine_abillity_04.wav",
-      "CachePath": "95/{957AC147-9897-28D4-84D7-A7DBDF543E1C}.wem"
      },
      {
       "Id": "877279286",
@@ -3370,8 +3362,8 @@
       "GUID": "{1CD89967-515A-481E-89F9-E55BEFCAAD47}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0.6884127",
-      "DurationMax": "0.95174605",
+      "DurationMin": "1.6155626",
+      "DurationMax": "1.9666041",
       "MediaRefs": [
        {
         "Id": "269731886"
@@ -3381,9 +3373,6 @@
        },
        {
         "Id": "781835202"
-       },
-       {
-        "Id": "870633071"
        }
       ]
      },
@@ -3829,6 +3818,6 @@
     ]
    }
   ],
-  "FileHash": "{58E56037-13C5-BCD9-BA14-8DC91145D03C}"
+  "FileHash": "{5E523969-CAC7-00B7-CFBA-89ECFDBE14FB}"
  }
 }

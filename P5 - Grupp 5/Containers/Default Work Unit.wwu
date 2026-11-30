@@ -1490,7 +1490,7 @@
 														</Reference>
 													</ReferenceList>
 													<ChildrenList>
-														<Sound Name="sfx_player_vine_ability_01" ID="{EAD1109F-796A-4932-A8AC-3E169A71DBC0}" ShortID="396487037">
+														<Sound Name="sfx_player_vine_ability_01" ID="{75F16170-A189-4D18-9437-24C6AABF3E24}" ShortID="316420896">
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -1500,7 +1500,7 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="sfx_player_vine_ability_01" ID="{8D21EAD7-7E10-40C8-896A-22FF063B336E}">
+																<AudioFileSource Name="sfx_player_vine_ability_01" ID="{55FBBB3B-1220-424E-B4BE-BF5E1F79C5E6}">
 																	<Language>SFX</Language>
 																	<AudioFile>sfx_player_vine_ability_01.wav</AudioFile>
 																	<MediaIDList>
@@ -1509,10 +1509,10 @@
 																</AudioFileSource>
 															</ChildrenList>
 															<ActiveSourceList>
-																<ActiveSource Name="sfx_player_vine_ability_01" ID="{8D21EAD7-7E10-40C8-896A-22FF063B336E}" Platform="Linked"/>
+																<ActiveSource Name="sfx_player_vine_ability_01" ID="{55FBBB3B-1220-424E-B4BE-BF5E1F79C5E6}" Platform="Linked"/>
 															</ActiveSourceList>
 														</Sound>
-														<Sound Name="sfx_player_vine_ability_02" ID="{5687531D-6254-45C0-95BC-8C0CBB1A8D2F}" ShortID="33749066">
+														<Sound Name="sfx_player_vine_ability_02" ID="{ACD17E7B-D8E3-4783-8BEE-8F4A89C2445A}" ShortID="475446960">
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -1522,7 +1522,7 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="sfx_player_vine_ability_02" ID="{B1628C7D-E201-481D-9629-38D03789B667}">
+																<AudioFileSource Name="sfx_player_vine_ability_02" ID="{0CC762DA-4C28-4224-9B4B-709B5E6BD0E0}">
 																	<Language>SFX</Language>
 																	<AudioFile>sfx_player_vine_ability_02.wav</AudioFile>
 																	<MediaIDList>
@@ -1531,10 +1531,10 @@
 																</AudioFileSource>
 															</ChildrenList>
 															<ActiveSourceList>
-																<ActiveSource Name="sfx_player_vine_ability_02" ID="{B1628C7D-E201-481D-9629-38D03789B667}" Platform="Linked"/>
+																<ActiveSource Name="sfx_player_vine_ability_02" ID="{0CC762DA-4C28-4224-9B4B-709B5E6BD0E0}" Platform="Linked"/>
 															</ActiveSourceList>
 														</Sound>
-														<Sound Name="sfx_player_vine_ability_03" ID="{4E334F6B-B7A8-407F-9DDC-75A2655A4E8A}" ShortID="159375931">
+														<Sound Name="sfx_player_vine_ability_03" ID="{8CEC9280-BD43-4A81-8E63-A3D9BFE86B18}" ShortID="348663438">
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -1544,7 +1544,7 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="sfx_player_vine_ability_03" ID="{F048D46B-1A18-471A-9899-68A48675FFCD}">
+																<AudioFileSource Name="sfx_player_vine_ability_03" ID="{BD3982E7-5162-4BB5-87EC-3AACB5D75EA1}">
 																	<Language>SFX</Language>
 																	<AudioFile>sfx_player_vine_ability_03.wav</AudioFile>
 																	<MediaIDList>
@@ -1553,29 +1553,7 @@
 																</AudioFileSource>
 															</ChildrenList>
 															<ActiveSourceList>
-																<ActiveSource Name="sfx_player_vine_ability_03" ID="{F048D46B-1A18-471A-9899-68A48675FFCD}" Platform="Linked"/>
-															</ActiveSourceList>
-														</Sound>
-														<Sound Name="sfx_player_vine_abillity_04" ID="{19B03C76-A016-4654-A27B-C64F4CA057FB}" ShortID="894908948">
-															<ReferenceList>
-																<Reference Name="Conversion">
-																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
-																</Reference>
-																<Reference Name="OutputBus">
-																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-																</Reference>
-															</ReferenceList>
-															<ChildrenList>
-																<AudioFileSource Name="sfx_player_vine_abillity_04" ID="{15225030-8237-4A66-88CE-6C3B7B4C7B13}">
-																	<Language>SFX</Language>
-																	<AudioFile>sfx_player_vine_abillity_04.wav</AudioFile>
-																	<MediaIDList>
-																		<MediaID ID="870633071"/>
-																	</MediaIDList>
-																</AudioFileSource>
-															</ChildrenList>
-															<ActiveSourceList>
-																<ActiveSource Name="sfx_player_vine_abillity_04" ID="{15225030-8237-4A66-88CE-6C3B7B4C7B13}" Platform="Linked"/>
+																<ActiveSource Name="sfx_player_vine_ability_03" ID="{BD3982E7-5162-4BB5-87EC-3AACB5D75EA1}" Platform="Linked"/>
 															</ActiveSourceList>
 														</Sound>
 													</ChildrenList>
