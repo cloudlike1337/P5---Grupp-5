@@ -18,12 +18,8 @@
 							<Position X="0" Y="2"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="SFX_Ability_Unlocked" ID="{CCF1CFBD-CF5A-406C-92BF-676051D70E26}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<ObjectRef Name="Play_Walls_Lowering" ID="{E114B73B-B19E-48D6-8859-2811309448FF}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="0" Y="3"/>
-						</Module>
-						<Module>
-							<ObjectRef Name="SFX_Player_Level_Up" ID="{CEA77EB7-29F5-4FCA-AF1C-8F9E53E984BB}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
-							<Position X="0" Y="4"/>
 						</Module>
 						<Module>
 							<ObjectRef Name="Initialize_Music_System" ID="{D5328475-3A7A-4F8E-904A-BC3E26956906}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
@@ -36,6 +32,14 @@
 						<Module>
 							<ObjectRef Name="Pause_Music_System" ID="{0ACD2323-E556-46D9-9CE7-7A7582725DB4}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="1" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_Level_Up" ID="{CEA77EB7-29F5-4FCA-AF1C-8F9E53E984BB}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<Position X="1" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Ability_Unlocked" ID="{CCF1CFBD-CF5A-406C-92BF-676051D70E26}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<Position X="1" Y="4"/>
 						</Module>
 						<Module>
 							<ObjectRef Name="Set_Music_To_Boss_Fight" ID="{C642B624-8B50-41A2-AD74-BA4CDDEA5AC4}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>

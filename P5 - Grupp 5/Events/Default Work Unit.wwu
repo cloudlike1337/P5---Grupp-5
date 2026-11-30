@@ -375,13 +375,13 @@
 														</Reference>
 													</ReferenceList>
 												</Action>
-												<Action Name="" ID="{C1E0F358-0149-4B3E-971A-DA1475CA0C59}" ShortID="358395630">
+												<Action Name="" ID="{554AB26D-4E5F-41BA-8806-77E665EAFB7B}" ShortID="327515165">
 													<PropertyList>
-														<Property Name="ActionType" Type="int16" Value="23"/>
+														<Property Name="ActionType" Type="int16" Value="22"/>
 													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Target">
-															<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+															<ObjectRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
 														</Reference>
 													</ReferenceList>
 												</Action>
@@ -393,6 +393,16 @@
 													<ReferenceList>
 														<Reference Name="Target">
 															<ObjectRef Name="SFX_Walls_Lowering" ID="{E1862F1A-0E1B-47AB-B688-158D22B10E51}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+												<Action Name="" ID="{1741080E-2865-4278-965A-5C4E94D3E8F0}" ShortID="891170805">
+													<PropertyList>
+														<Property Name="ActionType" Type="int16" Value="22"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
 														</Reference>
 													</ReferenceList>
 												</Action>
@@ -806,6 +816,16 @@
 												<Property Name="ActionType" Type="int16" Value="3"/>
 											</PropertyList>
 											<ReferenceList/>
+										</Action>
+										<Action Name="" ID="{8C51ABF0-F96A-4193-93D6-806522F9F618}" ShortID="336152821">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="22"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+												</Reference>
+											</ReferenceList>
 										</Action>
 										<Action Name="" ID="{47468FD5-0C96-40EF-BB37-042B5C735137}" ShortID="672048645">
 											<PropertyList>

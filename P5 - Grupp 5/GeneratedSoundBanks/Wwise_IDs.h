@@ -84,6 +84,18 @@ namespace AK
 
     namespace STATES
     {
+        namespace COMBATSTATE
+        {
+            static const AkUniqueID GROUP = 1071758680U;
+
+            namespace STATE
+            {
+                static const AkUniqueID COMBAT = 2764240573U;
+                static const AkUniqueID EXPLORATION = 2582085496U;
+                static const AkUniqueID NONE = 748895195U;
+            } // namespace STATE
+        } // namespace COMBATSTATE
+
         namespace GAMESTATE
         {
             static const AkUniqueID GROUP = 4091656514U;

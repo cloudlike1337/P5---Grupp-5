@@ -8091,6 +8091,32 @@
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
+															<StateInfo>
+																<StateGroupList>
+																	<StateGroupInfo>
+																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
+																		<StateGroupInfo Name="" ID="{BB471815-B326-4E08-934F-7DA6837834CC}" ShortID="416603495"/>
+																	</StateGroupInfo>
+																</StateGroupList>
+																<CustomStateList>
+																	<CustomState>
+																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
+																		<CustomState Name="" ID="{E969A2AC-0F19-43A4-AB30-8400143CD078}" ShortID="153208839"/>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+																		<CustomState Name="" ID="{E8F5FC3F-4E1B-4FBB-BD31-5898B8F9E160}" ShortID="1056946457">
+																			<PropertyList>
+																				<Property Name="Volume" Type="Real64" Value="-200"/>
+																			</PropertyList>
+																		</CustomState>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
+																		<CustomState Name="" ID="{792693DF-752C-4EBC-BF08-08D55F6B6C24}" ShortID="37780152"/>
+																	</CustomState>
+																</CustomStateList>
+															</StateInfo>
 															<ObjectLists>
 																<ObjectList Name="Sequences">
 																	<MusicTrackSequence Name="" ID="{8B594D60-30A9-4F3C-B8A5-7BA21F8CEE82}">
@@ -8296,6 +8322,32 @@
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
+															<StateInfo>
+																<StateGroupList>
+																	<StateGroupInfo>
+																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
+																		<StateGroupInfo Name="" ID="{96094C75-E02D-44EA-8771-64CB6E1C27EB}" ShortID="550094714"/>
+																	</StateGroupInfo>
+																</StateGroupList>
+																<CustomStateList>
+																	<CustomState>
+																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
+																		<CustomState Name="" ID="{7CBC70F2-F44B-4AAA-B79A-5FFCB1E16128}" ShortID="767416790"/>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+																		<CustomState Name="" ID="{A68B6F09-5B04-49BA-BD75-4657B1285681}" ShortID="659085282">
+																			<PropertyList>
+																				<Property Name="Volume" Type="Real64" Value="-200"/>
+																			</PropertyList>
+																		</CustomState>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
+																		<CustomState Name="" ID="{624935DB-B578-4D68-8D94-307267BED3B3}" ShortID="241707066"/>
+																	</CustomState>
+																</CustomStateList>
+															</StateInfo>
 															<ObjectLists>
 																<ObjectList Name="Sequences">
 																	<MusicTrackSequence Name="" ID="{313E2B36-C344-4E03-904C-7E06FEFED297}">
@@ -8567,6 +8619,32 @@
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
+															<StateInfo>
+																<StateGroupList>
+																	<StateGroupInfo>
+																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
+																		<StateGroupInfo Name="" ID="{CF2405F3-20AF-4328-8600-22CD9BEC3B0F}" ShortID="667731978"/>
+																	</StateGroupInfo>
+																</StateGroupList>
+																<CustomStateList>
+																	<CustomState>
+																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
+																		<CustomState Name="" ID="{8C4B8CC8-FC47-45B9-81B1-8D283A830673}" ShortID="408834183"/>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+																		<CustomState Name="" ID="{7DC48181-0145-469F-A094-2D18156781C9}" ShortID="914761850">
+																			<PropertyList>
+																				<Property Name="Volume" Type="Real64" Value="-200"/>
+																			</PropertyList>
+																		</CustomState>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
+																		<CustomState Name="" ID="{9B93EFAA-475A-4D46-8EA9-9D520F31992A}" ShortID="296420433"/>
+																	</CustomState>
+																</CustomStateList>
+															</StateInfo>
 															<ObjectLists>
 																<ObjectList Name="Sequences">
 																	<MusicTrackSequence Name="" ID="{9789BEBB-6CA1-493C-B94F-0B55C611222C}">
@@ -8812,6 +8890,32 @@
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
+															<StateInfo>
+																<StateGroupList>
+																	<StateGroupInfo>
+																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
+																		<StateGroupInfo Name="" ID="{5116E7C6-8B3F-4D85-8963-6A8F724AAFAA}" ShortID="242163211"/>
+																	</StateGroupInfo>
+																</StateGroupList>
+																<CustomStateList>
+																	<CustomState>
+																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
+																		<CustomState Name="" ID="{A6BDD59E-4119-48ED-98F5-D43177AB5B03}" ShortID="35312954"/>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+																		<CustomState Name="" ID="{F7BB6314-F728-492B-AFA0-8487FF7B6454}" ShortID="450285111">
+																			<PropertyList>
+																				<Property Name="Volume" Type="Real64" Value="-200"/>
+																			</PropertyList>
+																		</CustomState>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
+																		<CustomState Name="" ID="{1379EA63-A572-4025-AEC6-026F3D9B5C1C}" ShortID="88433521"/>
+																	</CustomState>
+																</CustomStateList>
+															</StateInfo>
 															<ObjectLists>
 																<ObjectList Name="Sequences">
 																	<MusicTrackSequence Name="" ID="{A8AA759B-23ED-40D8-B084-C20FD5385549}">
@@ -8987,6 +9091,32 @@
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
+															<StateInfo>
+																<StateGroupList>
+																	<StateGroupInfo>
+																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
+																		<StateGroupInfo Name="" ID="{DC257C7A-9497-40D4-9CFF-ABD46F4F1E2F}" ShortID="310399562"/>
+																	</StateGroupInfo>
+																</StateGroupList>
+																<CustomStateList>
+																	<CustomState>
+																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
+																		<CustomState Name="" ID="{1CDFBC43-D21C-4847-82A2-AA7E7ABBFE82}" ShortID="1048090682"/>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+																		<CustomState Name="" ID="{BA1F0248-6EB4-4BBC-95C6-F224E75F2C73}" ShortID="780723695">
+																			<PropertyList>
+																				<Property Name="Volume" Type="Real64" Value="-200"/>
+																			</PropertyList>
+																		</CustomState>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
+																		<CustomState Name="" ID="{CB178961-D9B2-4A2B-96A6-6539733D4477}" ShortID="122193732"/>
+																	</CustomState>
+																</CustomStateList>
+															</StateInfo>
 															<ObjectLists>
 																<ObjectList Name="Sequences">
 																	<MusicTrackSequence Name="" ID="{903433CF-27E9-41E9-84EE-0DFA87759413}">
@@ -9085,6 +9215,32 @@
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
+															<StateInfo>
+																<StateGroupList>
+																	<StateGroupInfo>
+																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
+																		<StateGroupInfo Name="" ID="{88EAC753-C8C9-42AF-9908-6BB14B3153A4}" ShortID="509682090"/>
+																	</StateGroupInfo>
+																</StateGroupList>
+																<CustomStateList>
+																	<CustomState>
+																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
+																		<CustomState Name="" ID="{ECB42B02-CF9A-4448-938F-E3C6F9D5BBB5}" ShortID="435515747"/>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+																		<CustomState Name="" ID="{4A73A3CA-8B8B-44F7-A567-8D7864358CF3}" ShortID="1046646251">
+																			<PropertyList>
+																				<Property Name="Volume" Type="Real64" Value="-200"/>
+																			</PropertyList>
+																		</CustomState>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
+																		<CustomState Name="" ID="{C1695BD6-7FD5-4F39-990E-55758FDF64E6}" ShortID="193665220"/>
+																	</CustomState>
+																</CustomStateList>
+															</StateInfo>
 															<ObjectLists>
 																<ObjectList Name="Sequences">
 																	<MusicTrackSequence Name="" ID="{6F70E9B8-6010-4F0A-882C-38465E590804}">
@@ -16543,6 +16699,13 @@
 													</Reference>
 												</ReferenceList>
 											</PluginInnerObject>
+											<PluginInnerObject Name="" ID="{B8390168-2EC7-4203-99F3-09ACD5ED8A48}" PluginName="MusicArgumentsSlot" CompanyID="0" PluginID="89">
+												<ReferenceList>
+													<Reference Name="Argument">
+														<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+													</Reference>
+												</ReferenceList>
+											</PluginInnerObject>
 										</ObjectList>
 										<ObjectList Name="Entries">
 											<MultiSwitchEntry Name="" ID="{CAE806AC-6D45-498C-BB64-E1BC19E5C1A5}">
@@ -16571,6 +16734,13 @@
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
 																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{80A2BED0-37E5-44A7-A003-C879BBEA703D}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
@@ -16606,6 +16776,13 @@
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{9BC11B3D-38AC-44B4-AD1C-8D993F248E2B}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
 													</ObjectList>
 												</ObjectLists>
 											</MultiSwitchEntry>
@@ -16635,6 +16812,13 @@
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
 																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{389B3AF8-6EE9-4649-A0F4-FFA29D97E95A}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
@@ -16670,6 +16854,13 @@
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{22A6119D-4391-4DBE-A98A-AF2168169171}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
 													</ObjectList>
 												</ObjectLists>
 											</MultiSwitchEntry>
@@ -16699,6 +16890,13 @@
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
 																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{642C8F6C-44D0-443A-8E7E-BCCFADF0E913}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>

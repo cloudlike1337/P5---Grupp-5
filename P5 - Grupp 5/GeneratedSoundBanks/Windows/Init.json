@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{AB130F3B-118F-2D81-FC94-8D4E4CB21BF6}",
+    "Hash": "{E82AE08B-B894-C911-5D5C-BEC75C95630E}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -328,6 +328,32 @@
         "Name": "MainMenu",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\MainMenu",
         "GUID": "{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}"
+       }
+      ]
+     },
+     {
+      "Id": "1071758680",
+      "Name": "CombatState",
+      "ObjectPath": "\\States\\Default Work Unit\\CombatState",
+      "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}",
+      "States": [
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\CombatState\\None",
+        "GUID": "{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"
+       },
+       {
+        "Id": "2582085496",
+        "Name": "Exploration",
+        "ObjectPath": "\\States\\Default Work Unit\\CombatState\\Exploration",
+        "GUID": "{A65E5550-6FAC-4205-B003-DE460AC4D628}"
+       },
+       {
+        "Id": "2764240573",
+        "Name": "Combat",
+        "ObjectPath": "\\States\\Default Work Unit\\CombatState\\Combat",
+        "GUID": "{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"
        }
       ]
      },
@@ -923,6 +949,6 @@
     ]
    }
   ],
-  "FileHash": "{3A9EE8D4-FAE3-4E4A-BEF7-EC120E5BF60D}"
+  "FileHash": "{F2608902-081C-1407-AC11-37F536169775}"
  }
 }
