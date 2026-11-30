@@ -2828,31 +2828,6 @@
 														<ActiveSource Name="Boss_boss changes phase" ID="{23DE71C1-3998-432C-B154-45C3DF9A8C2C}" Platform="Linked"/>
 													</ActiveSourceList>
 												</Sound>
-												<Sound Name="SFX_Boss_Death" ID="{E4DCCCAB-F2D4-42DA-83EF-1D5A4A58458A}" ShortID="32343235">
-													<ReferenceList>
-														<Reference Name="Conversion">
-															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
-														</Reference>
-														<Reference Name="OutputBus">
-															<ObjectRef Name="Enemy_Bus" ID="{2AF1ADF7-7470-44FF-B3A6-2E39CF186F39}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-														</Reference>
-														<Reference Name="UserAuxSend0">
-															<ObjectRef Name="Boss_Reverb" ID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-														</Reference>
-													</ReferenceList>
-													<ChildrenList>
-														<AudioFileSource Name="Boss_boss death destroyed" ID="{D0A13B80-E89B-4BFF-A8F4-49D507365C6F}">
-															<Language>SFX</Language>
-															<AudioFile>Boss_boss death destroyed.wav</AudioFile>
-															<MediaIDList>
-																<MediaID ID="243430538"/>
-															</MediaIDList>
-														</AudioFileSource>
-													</ChildrenList>
-													<ActiveSourceList>
-														<ActiveSource Name="Boss_boss death destroyed" ID="{D0A13B80-E89B-4BFF-A8F4-49D507365C6F}" Platform="Linked"/>
-													</ActiveSourceList>
-												</Sound>
 												<Sound Name="SFX_Boss_AOE_Warning" ID="{ED301C9E-62D0-4D92-BFA3-1F6CFB8CBEAE}" ShortID="32889116">
 													<PropertyList>
 														<Property Name="MaxSoundPerInstance" Type="int16">
@@ -2895,45 +2870,6 @@
 													</ChildrenList>
 													<ActiveSourceList>
 														<ActiveSource Name="sfx_boss_AOE_warning" ID="{3EAE8437-9D7B-4FF9-A451-89363399EE9E}" Platform="Linked"/>
-													</ActiveSourceList>
-												</Sound>
-												<Sound Name="SFX_Boss_AOE_Attack" ID="{F1838650-0AD3-43E0-AAA1-47FFFFF1F990}" ShortID="802879868">
-													<PropertyList>
-														<Property Name="MaxSoundPerInstance" Type="int16">
-															<ValueList>
-																<Value>1</Value>
-															</ValueList>
-														</Property>
-														<Property Name="UseMaxSoundPerInstance" Type="bool">
-															<ValueList>
-																<Value>True</Value>
-															</ValueList>
-														</Property>
-														<Property Name="Volume" Type="Real64">
-															<ValueList>
-																<Value>9</Value>
-															</ValueList>
-														</Property>
-													</PropertyList>
-													<ReferenceList>
-														<Reference Name="Conversion">
-															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
-														</Reference>
-														<Reference Name="OutputBus">
-															<ObjectRef Name="Enemy_Bus" ID="{2AF1ADF7-7470-44FF-B3A6-2E39CF186F39}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-														</Reference>
-													</ReferenceList>
-													<ChildrenList>
-														<AudioFileSource Name="Soundly Voice Designer, Abbi 10" ID="{7D649417-DC95-4202-8431-88670250E5F8}">
-															<Language>SFX</Language>
-															<AudioFile>Soundly Voice Designer, Abbi 10.wav</AudioFile>
-															<MediaIDList>
-																<MediaID ID="793785320"/>
-															</MediaIDList>
-														</AudioFileSource>
-													</ChildrenList>
-													<ActiveSourceList>
-														<ActiveSource Name="Soundly Voice Designer, Abbi 10" ID="{7D649417-DC95-4202-8431-88670250E5F8}" Platform="Linked"/>
 													</ActiveSourceList>
 												</Sound>
 												<RandomSequenceContainer Name="SFX_Boss_Scream" ID="{D052D5C0-7A87-487C-A431-941F44053AC7}" ShortID="194402149">
@@ -3042,34 +2978,6 @@
 														</Sound>
 													</ChildrenList>
 												</RandomSequenceContainer>
-												<Sound Name="SFX_Boss_Idle_Loop" ID="{0C1ED881-B9EB-4DB0-A930-0ECFD797F136}" ShortID="692170694">
-													<PropertyList>
-														<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
-													</PropertyList>
-													<ReferenceList>
-														<Reference Name="Conversion">
-															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
-														</Reference>
-														<Reference Name="OutputBus">
-															<ObjectRef Name="Enemy_Bus" ID="{2AF1ADF7-7470-44FF-B3A6-2E39CF186F39}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-														</Reference>
-														<Reference Name="UserAuxSend0">
-															<ObjectRef Name="Boss_Reverb" ID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-														</Reference>
-													</ReferenceList>
-													<ChildrenList>
-														<AudioFileSource Name="Soundly Voice Designer, Abbi 27" ID="{1DDC6EB4-479B-441D-9BE8-D18B414C854F}">
-															<Language>SFX</Language>
-															<AudioFile>Soundly Voice Designer, Abbi 27.wav</AudioFile>
-															<MediaIDList>
-																<MediaID ID="76478554"/>
-															</MediaIDList>
-														</AudioFileSource>
-													</ChildrenList>
-													<ActiveSourceList>
-														<ActiveSource Name="Soundly Voice Designer, Abbi 27" ID="{1DDC6EB4-479B-441D-9BE8-D18B414C854F}" Platform="Linked"/>
-													</ActiveSourceList>
-												</Sound>
 												<RandomSequenceContainer Name="SFX_Boss_Take_Damage" ID="{3B74A1D4-DB13-4A88-B7F1-8C49E59398A3}" ShortID="178966775">
 													<ReferenceList>
 														<Reference Name="Conversion">
@@ -3318,6 +3226,131 @@
 														<ActiveSource Name="Boss_Weak_State_01" ID="{655E3C97-BD3B-4539-AA48-A3FC0852C244}" Platform="Linked"/>
 													</ActiveSourceList>
 												</Sound>
+												<Sound Name="SFX_Boss_Death" ID="{97F5883D-6CE2-491C-A67D-27E6CF237F07}" ShortID="522770176">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Enemy_Bus" ID="{2AF1ADF7-7470-44FF-B3A6-2E39CF186F39}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="Boss Death01" ID="{891A9BBA-29A2-47BE-9CB3-C799DFACD4EC}">
+															<Language>SFX</Language>
+															<AudioFile>Boss Death01.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="184031719"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="Boss Death01" ID="{891A9BBA-29A2-47BE-9CB3-C799DFACD4EC}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<Sound Name="Boss_Idle_Loop" ID="{E5E9DA97-C6A0-4AED-AD35-18DF90FAD01B}" ShortID="686712889">
+													<PropertyList>
+														<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Enemy_Bus" ID="{2AF1ADF7-7470-44FF-B3A6-2E39CF186F39}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<AudioFileSource Name="Boss_Idle_Loop01" ID="{ED91033D-A32E-4026-8692-A6EA99560F5B}">
+															<Language>SFX</Language>
+															<AudioFile>Boss_Idle_Loop01.wav</AudioFile>
+															<MediaIDList>
+																<MediaID ID="686884875"/>
+															</MediaIDList>
+														</AudioFileSource>
+													</ChildrenList>
+													<ActiveSourceList>
+														<ActiveSource Name="Boss_Idle_Loop01" ID="{ED91033D-A32E-4026-8692-A6EA99560F5B}" Platform="Linked"/>
+													</ActiveSourceList>
+												</Sound>
+												<RandomSequenceContainer Name="SFX_Boss_AOE_Attack_Cast" ID="{5059F9EF-00FC-4569-97E7-BF8A3D2C1A81}" ShortID="1549354">
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Enemy_Bus" ID="{2AF1ADF7-7470-44FF-B3A6-2E39CF186F39}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<Sound Name="Boss_AOE_Attack_Cast01" ID="{B03B4B15-4050-4A03-A49B-98ECF3CA24ED}" ShortID="623750927">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="Boss_AOE_Attack_Cast01" ID="{A8186D2B-9249-449D-8B5D-8C2428CAC62A}">
+																	<Language>SFX</Language>
+																	<AudioFile>Boss_AOE_Attack_Cast01.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="278092720"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="Boss_AOE_Attack_Cast01" ID="{A8186D2B-9249-449D-8B5D-8C2428CAC62A}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="Boss_AOE_Attack_Cast02" ID="{67494945-4622-47B1-B17E-B9222011721A}" ShortID="854036020">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="Boss_AOE_Attack_Cast02" ID="{BEB4D780-EA76-48EF-BFA6-81E2CEAA4148}">
+																	<Language>SFX</Language>
+																	<AudioFile>Boss_AOE_Attack_Cast02.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="909039309"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="Boss_AOE_Attack_Cast02" ID="{BEB4D780-EA76-48EF-BFA6-81E2CEAA4148}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="Boss_AOE_Attack_Cast03" ID="{A96541E0-5B09-4DA7-A025-052F5D0F9974}" ShortID="935548787">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="Boss_AOE_Attack_Cast03" ID="{025371E0-7C4B-4CEC-B0DC-99398ACBCBF1}">
+																	<Language>SFX</Language>
+																	<AudioFile>Boss_AOE_Attack_Cast03.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="817286456"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="Boss_AOE_Attack_Cast03" ID="{025371E0-7C4B-4CEC-B0DC-99398ACBCBF1}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+													</ChildrenList>
+												</RandomSequenceContainer>
 											</ChildrenList>
 										</Folder>
 									</ChildrenList>
