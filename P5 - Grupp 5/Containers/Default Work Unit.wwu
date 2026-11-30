@@ -16384,7 +16384,7 @@
 										</MusicSwitchContainer>
 										<MusicSegment Name="Combat_Stinger" ID="{C61E1B31-238B-4774-8B33-02E52D701C24}" ShortID="675473491">
 											<PropertyList>
-												<Property Name="EndPosition" Type="Real64" Value="15130.4347826087"/>
+												<Property Name="EndPosition" Type="Real64" Value="15440.2192938942"/>
 												<Property Name="OverrideClockSettings" Type="bool" Value="True"/>
 												<Property Name="Tempo" Type="Real64" Value="84"/>
 											</PropertyList>
@@ -16429,10 +16429,11 @@
 																	<ObjectList Name="Clips">
 																		<MusicClip Name="Music_Stinger_Combat_Walls_Rising" ID="{1983E712-6AF5-4D3F-9BB6-DD8786545DA0}">
 																			<PropertyList>
-																				<Property Name="BeginTrimOffset" Type="Real64" Value="1428.57142857143"/>
-																				<Property Name="EndTrimOffset" Type="Real64" Value="12857.1458333333"/>
-																				<Property Name="FadeInDuration" Type="Real64" Value="1433.47256792962"/>
+																				<Property Name="BeginTrimOffset" Type="Real64" Value="1.7608137170555E-12"/>
+																				<Property Name="EndTrimOffset" Type="Real64" Value="9285.71428571427"/>
+																				<Property Name="FadeInDuration" Type="Real64" Value="77.3590011351341"/>
 																				<Property Name="FadeOutDuration" Type="Real64" Value="4278.36427966686"/>
+																				<Property Name="PlayAt" Type="Real64" Value="2142.85714285714"/>
 																			</PropertyList>
 																			<AudioSourceRef Name="Music_Stinger_Combat_Walls_Rising" ID="{3FBF3C7E-A6AE-46B7-A1DB-2F58D1B3D3B3}"/>
 																			<PropertyCurveList>
@@ -16443,12 +16444,12 @@
 																						</PropertyList>
 																						<PointList>
 																							<Point>
-																								<XPos>1.42857</XPos>
+																								<XPos>0</XPos>
 																								<YPos>0</YPos>
 																								<Flags>5</Flags>
 																							</Point>
 																							<Point>
-																								<XPos>12.8571458333333</XPos>
+																								<XPos>9.28571</XPos>
 																								<YPos>0</YPos>
 																								<Flags>37</Flags>
 																							</Point>
@@ -16462,12 +16463,12 @@
 																						</PropertyList>
 																						<PointList>
 																							<Point>
-																								<XPos>1.42857</XPos>
+																								<XPos>0</XPos>
 																								<YPos>0</YPos>
 																								<Flags>5</Flags>
 																							</Point>
 																							<Point>
-																								<XPos>12.8571458333333</XPos>
+																								<XPos>9.28571</XPos>
 																								<YPos>0</YPos>
 																								<Flags>37</Flags>
 																							</Point>
@@ -16481,12 +16482,12 @@
 																						</PropertyList>
 																						<PointList>
 																							<Point>
-																								<XPos>1.42857</XPos>
+																								<XPos>0</XPos>
 																								<YPos>0</YPos>
 																								<Flags>5</Flags>
 																							</Point>
 																							<Point>
-																								<XPos>12.8571458333333</XPos>
+																								<XPos>9.28571</XPos>
 																								<YPos>0</YPos>
 																								<Flags>37</Flags>
 																							</Point>

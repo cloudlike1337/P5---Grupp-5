@@ -229,7 +229,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	922979172	sfx_player_footsteps_flesh_06	.cache\7F\{7F62F98A-FF5A-7646-C3AE-448B66AA0618}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Movement\Footstep_Switch_Container\Player_Footstep_Flesh\sfx_player_footsteps_flesh_06		4977
 	926754824	SFX_Warning_Sound	.cache\2E\{2EC4DF4C-B38D-4C99-F164-5BB0651FFFAF}.wem		\Containers\Default Work Unit\Audio\SFX\UI\SFX_Warning_Sound		21085
 	927526906	SFX_Torch_Burning_Loop	.cache\6F\{6FE4BF2D-107B-C771-2A18-96885E4F6921}.wem		\Containers\Default Work Unit\Audio\SFX\Environment\SFX_Torch_Burning_Loop		263272
-	944053499	Music_Stinger_Combat_Walls_Rising	.cache\16\{16AD54E0-3760-41BD-E814-6F3E7C1A6ADC}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Combat_Stinger\Music_Stinger_Combat_Walls_Rising		165691
+	944053499	Music_Stinger_Combat_Walls_Rising	.cache\02\{0276F014-4ED3-9F99-12B5-A2D38FDCA98D}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Combat_Stinger\Music_Stinger_Combat_Walls_Rising		129748
 	949620612	Enemy_Ranged_Walk_03	.cache\D9\{D999AE75-7056-21E6-0EA7-78F60546C944}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Ranged\SFX_Ranged_Enemy_Footstep\Enemy_Ranged_Walk_03		12228
 	951977194	SFX_Checkpoint_Reached	.cache\59\{59F5E3AD-64C9-84E0-282F-987B884B084A}.wem		\Containers\Default Work Unit\Audio\SFX\UI\SFX_Checkpoint_Reached		27590
 	953585317	Enemy_Ranged_Attack_04	.cache\EC\{ECD77E67-A63E-0396-FF3B-19C56D8C9F1B}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Ranged\SFX_Ranged_Enemy_AOE_Attack\Enemy_Ranged_Attack_04		16073

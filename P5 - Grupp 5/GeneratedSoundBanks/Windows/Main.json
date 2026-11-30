@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{212686F4-6DA8-9364-420C-C7CF4AB1876B}",
+    "Hash": "{C235E87A-D5AF-F2F9-247C-12E9A0F9958E}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -1461,7 +1461,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Music_Stinger_Combat_Walls_Rising.wav",
-      "CachePath": "16/{16AD54E0-3760-41BD-E814-6F3E7C1A6ADC}.wem"
+      "CachePath": "02/{0276F014-4ED3-9F99-12B5-A2D38FDCA98D}.wem"
      },
      {
       "Id": "949620612",
@@ -3830,6 +3830,6 @@
     ]
    }
   ],
-  "FileHash": "{DC8388F7-C095-62F5-1BEE-920EE53C9013}"
+  "FileHash": "{01095E81-ECC6-321A-ECD1-D9ECC243318C}"
  }
 }

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{212686F4-6DA8-9364-420C-C7CF4AB1876B}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{C235E87A-D5AF-F2F9-247C-12E9A0F9958E}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -752,7 +752,7 @@
 				</File>
 				<File Id="944053499" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Music_Stinger_Combat_Walls_Rising.wav</ShortName>
-					<CachePath>16/{16AD54E0-3760-41BD-E814-6F3E7C1A6ADC}.wem</CachePath>
+					<CachePath>02/{0276F014-4ED3-9F99-12B5-A2D38FDCA98D}.wem</CachePath>
 				</File>
 				<File Id="949620612" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Walk_03.wav</ShortName>
@@ -1587,5 +1587,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{1D9C2719-514A-7857-2372-8D7496AB026E}</FileHash>
+	<FileHash>{7D919D10-3F3C-E3F5-AFC1-C395EC227AD5}</FileHash>
 </SoundBanksInfo>
