@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{0CE14415-8E72-45A2-3C06-922C3CF7C1D7}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{212686F4-6DA8-9364-420C-C7CF4AB1876B}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -1204,6 +1204,7 @@
 					<MediaRefs>
 						<MediaRef Id="142199530"/>
 						<MediaRef Id="187459551"/>
+						<MediaRef Id="280601004"/>
 					</MediaRefs>
 					<AuxBusRefs>
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
@@ -1491,6 +1492,9 @@
 					<MediaRefs>
 						<MediaRef Id="519428921"/>
 					</MediaRefs>
+					<ActionSetSwitch>
+						<ActionSetSwitchEntry GroupId="1255199230" Id="1622949420" Name="Phase_3" ObjectPath="\Switches\Default Work Unit\LevelPhase\Phase_3" GUID="{70B60F14-35EC-446F-B8C1-65062F980D11}"/>
+					</ActionSetSwitch>
 					<ActionTrigger>
 						<ActionTriggerEntry Id="1138576356" Name="Stinger_Walls_Rising" ObjectPath="\Triggers\Default Work Unit\Stinger_Walls_Rising" GUID="{3AE5C70C-32AC-42E0-A213-14F0B5FA73AB}"/>
 					</ActionTrigger>
@@ -1583,5 +1587,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{7DD00D46-443F-D960-7D3F-0973C9D0BDC6}</FileHash>
+	<FileHash>{1D9C2719-514A-7857-2372-8D7496AB026E}</FileHash>
 </SoundBanksInfo>

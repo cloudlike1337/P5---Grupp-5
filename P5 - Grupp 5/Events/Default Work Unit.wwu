@@ -375,6 +375,16 @@
 														</Reference>
 													</ReferenceList>
 												</Action>
+												<Action Name="" ID="{C1E0F358-0149-4B3E-971A-DA1475CA0C59}" ShortID="358395630">
+													<PropertyList>
+														<Property Name="ActionType" Type="int16" Value="23"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
 											</ChildrenList>
 										</Event>
 										<Event Name="Play_Walls_Lowering" ID="{E114B73B-B19E-48D6-8859-2811309448FF}">
