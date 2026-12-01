@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{225361A1-8C16-3ADC-E5DD-D709ECF2ABF0}",
+    "Hash": "{96EACE72-D383-EC26-5881-F66476BD4AD9}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -165,6 +165,14 @@
       "CachePath": "7A/{7A427C0E-6573-3F6C-01AB-0C2938686D1E}.wem"
      },
      {
+      "Id": "101479101",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Brass_Fras_2_115_bpm_4_4_1.wav",
+      "CachePath": "BF/{BF366B89-AB67-AF47-81D1-1FDF37008F93}.wem"
+     },
+     {
       "Id": "107734003",
       "Language": "SFX",
       "Streaming": "true",
@@ -271,6 +279,14 @@
       "Location": "Memory",
       "ShortName": "Enemy_Ranged_Walk_01.wav",
       "CachePath": "A3/{A34EBDAF-D216-C41D-B664-39A78D7680F1}.wem"
+     },
+     {
+      "Id": "167736622",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Brass_Fras_3_115_bpm_4_4.wav",
+      "CachePath": "FE/{FE15519C-9130-2B26-AA61-B190FD081A54}.wem"
      },
      {
       "Id": "169549084",
@@ -491,7 +507,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Boss_AOE_Attack_Cast01.wav",
-      "CachePath": "CB/{CB6C07BB-8995-D58F-4518-3E774372BBDF}.wem"
+      "CachePath": "1C/{1C11BAE4-F5FD-0A01-E442-044C76BB118D}.wem"
      },
      {
       "Id": "280601004",
@@ -500,6 +516,14 @@
       "Location": "Memory",
       "ShortName": "sfx_enemy_take_damage.wav",
       "CachePath": "6B/{6B4DD57B-E66B-9190-EF35-04FDCA851291}.wem"
+     },
+     {
+      "Id": "281390166",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Brass_Fras_1_115_bpm_4_4.wav",
+      "CachePath": "D9/{D94AAEE4-3875-E39B-485C-37204A7F7635}.wem"
      },
      {
       "Id": "285235228",
@@ -964,6 +988,14 @@
       "CachePath": "3A/{3AC86485-2AFB-7407-FFA3-C56D8571F1AC}.wem"
      },
      {
+      "Id": "572314337",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "sfx_heal_fruit_fall_on_ground_03.wav",
+      "CachePath": "7A/{7A6D284D-FDE1-2C49-C311-5D6161DF40FD}.wem"
+     },
+     {
       "Id": "572840282",
       "Language": "SFX",
       "Streaming": "false",
@@ -1210,6 +1242,15 @@
       "CachePath": "E9/{E929FE95-F211-0991-60D7-F698FAB48CCA}.wem"
      },
      {
+      "Id": "705176322",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "Bassoon_Fras_2_115_bpm_4_4.wav",
+      "Path": "Media/705176322.wem",
+      "CachePath": "54/{54D11629-AD37-EC1C-1164-0C21695C5F1F}.wem"
+     },
+     {
       "Id": "707042199",
       "Language": "SFX",
       "Streaming": "false",
@@ -1349,6 +1390,15 @@
       "CachePath": "63/{6355BA9B-B3C8-0561-A865-FC2371E0DC01}.wem"
      },
      {
+      "Id": "804639612",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "Bassoon_Fras_1_115_bpm_4_4.wav",
+      "Path": "Media/804639612.wem",
+      "CachePath": "CC/{CC04BAC5-AF20-9654-4B4E-55404ECE9FA6}.wem"
+     },
+     {
       "Id": "817066489",
       "Language": "SFX",
       "Streaming": "true",
@@ -1363,7 +1413,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Boss_AOE_Attack_Cast03.wav",
-      "CachePath": "B0/{B0BF7DF7-6261-489F-8AA7-C8294B8835F8}.wem"
+      "CachePath": "4E/{4EE83491-6C48-A78B-744A-881898851D6D}.wem"
      },
      {
       "Id": "818765956",
@@ -1597,7 +1647,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "Boss_AOE_Attack_Cast02.wav",
-      "CachePath": "E3/{E39AC9E9-A61A-596C-5A71-BD88F103BD28}.wem"
+      "CachePath": "78/{7874A91B-7AE9-D7CA-8580-CB575F2D560C}.wem"
      },
      {
       "Id": "918166768",
@@ -2034,7 +2084,13 @@
                       "Id": "96983337"
                      },
                      {
+                      "Id": "101479101"
+                     },
+                     {
                       "Id": "127462967"
+                     },
+                     {
+                      "Id": "167736622"
                      },
                      {
                       "Id": "181680646"
@@ -2047,6 +2103,9 @@
                      },
                      {
                       "Id": "277749236"
+                     },
+                     {
+                      "Id": "281390166"
                      },
                      {
                       "Id": "402599882"
@@ -2094,6 +2153,9 @@
                       "Id": "637886474"
                      },
                      {
+                      "Id": "705176322"
+                     },
+                     {
                       "Id": "708076404"
                      },
                      {
@@ -2101,6 +2163,9 @@
                      },
                      {
                       "Id": "784528339"
+                     },
+                     {
+                      "Id": "804639612"
                      },
                      {
                       "Id": "817066489"
@@ -2154,7 +2219,13 @@
                       "Id": "96983337"
                      },
                      {
+                      "Id": "101479101"
+                     },
+                     {
                       "Id": "127462967"
+                     },
+                     {
+                      "Id": "167736622"
                      },
                      {
                       "Id": "181680646"
@@ -2164,6 +2235,9 @@
                      },
                      {
                       "Id": "277749236"
+                     },
+                     {
+                      "Id": "281390166"
                      },
                      {
                       "Id": "299421971"
@@ -2214,6 +2288,9 @@
                       "Id": "637886474"
                      },
                      {
+                      "Id": "705176322"
+                     },
+                     {
                       "Id": "708076404"
                      },
                      {
@@ -2221,6 +2298,9 @@
                      },
                      {
                       "Id": "784528339"
+                     },
+                     {
+                      "Id": "804639612"
                      },
                      {
                       "Id": "817066489"
@@ -2274,7 +2354,13 @@
                       "Id": "96983337"
                      },
                      {
+                      "Id": "101479101"
+                     },
+                     {
                       "Id": "127462967"
+                     },
+                     {
+                      "Id": "167736622"
                      },
                      {
                       "Id": "181680646"
@@ -2337,6 +2423,9 @@
                       "Id": "669123136"
                      },
                      {
+                      "Id": "705176322"
+                     },
+                     {
                       "Id": "708076404"
                      },
                      {
@@ -2344,6 +2433,9 @@
                      },
                      {
                       "Id": "784528339"
+                     },
+                     {
+                      "Id": "804639612"
                      },
                      {
                       "Id": "817066489"
@@ -2796,20 +2888,10 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Boss\\Play_Boss_AOE_Attack",
       "GUID": "{60A83385-9DDA-4F09-9929-057C2EC8851E}",
       "Color": "2",
+      "MaxAttenuation": "0",
       "DurationType": "OneShot",
-      "DurationMin": "2.6595833",
-      "DurationMax": "2.91025",
-      "MediaRefs": [
-       {
-        "Id": "278092720"
-       },
-       {
-        "Id": "817286456"
-       },
-       {
-        "Id": "909039309"
-       }
-      ]
+      "DurationMin": "0",
+      "DurationMax": "0"
      },
      {
       "Id": "4219410224",
@@ -2818,11 +2900,29 @@
       "GUID": "{C4F24378-E52C-4FC3-9073-66879A55C468}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "1.84001",
-      "DurationMax": "1.84001",
+      "DurationMin": "2.3963933",
+      "DurationMax": "2.51198",
       "MediaRefs": [
        {
+        "Id": "278092720"
+       },
+       {
         "Id": "294735641"
+       },
+       {
+        "Id": "817286456"
+       },
+       {
+        "Id": "909039309"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "1416253857",
+        "Name": "Boss_Reverb",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Boss_Reverb",
+        "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
+        "Color": "4"
        }
       ]
      },
@@ -2862,6 +2962,15 @@
       "MediaRefs": [
        {
         "Id": "184031719"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "1416253857",
+        "Name": "Boss_Reverb",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Boss_Reverb",
+        "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
+        "Color": "4"
        }
       ]
      },
@@ -2923,6 +3032,15 @@
       "MediaRefs": [
        {
         "Id": "686884875"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "1416253857",
+        "Name": "Boss_Reverb",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Boss_Reverb",
+        "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
+        "Color": "4"
        }
       ]
      },
@@ -3355,9 +3473,12 @@
       "GUID": "{E484288C-A721-4D57-9447-6373B7D0EA46}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0.9718125",
+      "DurationMin": "0.96966666",
       "DurationMax": "0.97541666",
       "MediaRefs": [
+       {
+        "Id": "572314337"
+       },
        {
         "Id": "880458391"
        },
@@ -3504,9 +3625,37 @@
       "GUID": "{FB47FA47-2DBD-46BE-80B0-CC06D73B4029}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "0.16828296",
+      "DurationMin": "0.16539195",
       "DurationMax": "0.41468686",
       "SwitchContainers": [
+       {
+        "SwitchValue": {
+         "GroupType": "Switch",
+         "GroupId": "3287431056",
+         "Id": "1510358672",
+         "GUID": "{D49B6C19-AE4C-4C80-B27C-38E4BDEF6214}"
+        },
+        "MediaRefs": [
+         {
+          "Id": "11886547"
+         },
+         {
+          "Id": "92054845"
+         },
+         {
+          "Id": "145896481"
+         },
+         {
+          "Id": "397979913"
+         },
+         {
+          "Id": "906769287"
+         },
+         {
+          "Id": "1005779537"
+         }
+        ]
+       },
        {
         "SwitchValue": {
          "GroupType": "Switch",
@@ -3650,8 +3799,8 @@
       "GUID": "{D7A270D9-61CC-4BC6-90CF-287E7DAE1948}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "6.5",
-      "DurationMax": "6.5",
+      "DurationMin": "7",
+      "DurationMax": "7",
       "MediaRefs": [
        {
         "Id": "611567304"
@@ -4274,6 +4423,6 @@
     ]
    }
   ],
-  "FileHash": "{EAFF1BB4-F310-73A9-4242-8CB58868E947}"
+  "FileHash": "{706E24EF-6968-5D50-D450-3B2F333E0D8C}"
  }
 }

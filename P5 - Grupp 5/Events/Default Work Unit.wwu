@@ -73,6 +73,13 @@
 														</Reference>
 													</ReferenceList>
 												</Action>
+												<Action Name="" ID="{67FF1199-4952-46E4-A7B0-5210403CB505}" ShortID="914884686">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Boss_AOE_Attack_Cast" ID="{5059F9EF-00FC-4569-97E7-BF8A3D2C1A81}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
 											</ChildrenList>
 										</Event>
 										<Event Name="Play_Boss_AOE_Attack" ID="{60A83385-9DDA-4F09-9929-057C2EC8851E}">
@@ -83,15 +90,6 @@
 													</ValueList>
 												</Property>
 											</PropertyList>
-											<ChildrenList>
-												<Action Name="" ID="{58C65F66-4356-43AE-BA3B-1029910F6284}" ShortID="361727734">
-													<ReferenceList>
-														<Reference Name="Target">
-															<ObjectRef Name="SFX_Boss_AOE_Attack_Cast" ID="{5059F9EF-00FC-4569-97E7-BF8A3D2C1A81}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
-														</Reference>
-													</ReferenceList>
-												</Action>
-											</ChildrenList>
 										</Event>
 										<Event Name="Play_Boss_Take_Damage" ID="{D5F1D162-6C83-49EB-A996-958F87206FE0}">
 											<ChildrenList>

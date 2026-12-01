@@ -456,11 +456,6 @@
 														<RandomSequenceContainer Name="Player_Footstep_Roots" ID="{BCC7AA14-233C-470F-95CD-7CBA559CE866}" ShortID="924040696">
 															<PropertyList>
 																<Property Name="3DSpatialization" Type="int16" Value="2"/>
-																<Property Name="Inclusion" Type="bool">
-																	<ValueList>
-																		<Value>False</Value>
-																	</ValueList>
-																</Property>
 																<Property Name="Pitch" Type="int32">
 																	<ModifierList>
 																		<ModifierInfo>
@@ -3196,6 +3191,16 @@
 												<Sound Name="Boss_Weak_State_01" ID="{4372C620-B920-4CBF-A249-E2E205038068}" ShortID="590277168">
 													<PropertyList>
 														<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+														<Property Name="MaxSoundPerInstance" Type="int16">
+															<ValueList>
+																<Value>1</Value>
+															</ValueList>
+														</Property>
+														<Property Name="UseMaxSoundPerInstance" Type="bool">
+															<ValueList>
+																<Value>True</Value>
+															</ValueList>
+														</Property>
 													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
@@ -3222,12 +3227,22 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="SFX_Boss_Death" ID="{97F5883D-6CE2-491C-A67D-27E6CF237F07}" ShortID="522770176">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 														</Reference>
 														<Reference Name="OutputBus">
 															<ObjectRef Name="Enemy_Bus" ID="{2AF1ADF7-7470-44FF-B3A6-2E39CF186F39}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+														</Reference>
+														<Reference Name="UserAuxSend0">
+															<ObjectRef Name="Boss_Reverb" ID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
 														</Reference>
 													</ReferenceList>
 													<ChildrenList>
@@ -3254,6 +3269,9 @@
 														<Reference Name="OutputBus">
 															<ObjectRef Name="Enemy_Bus" ID="{2AF1ADF7-7470-44FF-B3A6-2E39CF186F39}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
 														</Reference>
+														<Reference Name="UserAuxSend0">
+															<ObjectRef Name="Boss_Reverb" ID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+														</Reference>
 													</ReferenceList>
 													<ChildrenList>
 														<AudioFileSource Name="Boss_Idle_Loop01" ID="{ED91033D-A32E-4026-8692-A6EA99560F5B}">
@@ -3269,12 +3287,22 @@
 													</ActiveSourceList>
 												</Sound>
 												<RandomSequenceContainer Name="SFX_Boss_AOE_Attack_Cast" ID="{5059F9EF-00FC-4569-97E7-BF8A3D2C1A81}" ShortID="1549354">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>6</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 														</Reference>
 														<Reference Name="OutputBus">
 															<ObjectRef Name="Enemy_Bus" ID="{2AF1ADF7-7470-44FF-B3A6-2E39CF186F39}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+														</Reference>
+														<Reference Name="UserAuxSend0">
+															<ObjectRef Name="Boss_Reverb" ID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
 														</Reference>
 													</ReferenceList>
 													<ChildrenList>
@@ -3289,6 +3317,11 @@
 															</ReferenceList>
 															<ChildrenList>
 																<AudioFileSource Name="Boss_AOE_Attack_Cast01" ID="{A8186D2B-9249-449D-8B5D-8C2428CAC62A}">
+																	<PropertyList>
+																		<Property Name="FadeInDuration" Type="Real64" Value="0.16799"/>
+																		<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																		<Property Name="TrimBegin" Type="Real64" Value="0.26319"/>
+																	</PropertyList>
 																	<Language>SFX</Language>
 																	<AudioFile>Boss_AOE_Attack_Cast01.wav</AudioFile>
 																	<MediaIDList>
@@ -3311,6 +3344,11 @@
 															</ReferenceList>
 															<ChildrenList>
 																<AudioFileSource Name="Boss_AOE_Attack_Cast02" ID="{BEB4D780-EA76-48EF-BFA6-81E2CEAA4148}">
+																	<PropertyList>
+																		<Property Name="LoopBegin" Type="Real64" Value="0.28085"/>
+																		<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																		<Property Name="TrimBegin" Type="Real64" Value="0.25777"/>
+																	</PropertyList>
 																	<Language>SFX</Language>
 																	<AudioFile>Boss_AOE_Attack_Cast02.wav</AudioFile>
 																	<MediaIDList>
@@ -3333,6 +3371,12 @@
 															</ReferenceList>
 															<ChildrenList>
 																<AudioFileSource Name="Boss_AOE_Attack_Cast03" ID="{025371E0-7C4B-4CEC-B0DC-99398ACBCBF1}">
+																	<PropertyList>
+																		<Property Name="FadeInDuration" Type="Real64" Value="0.1532"/>
+																		<Property Name="LoopBegin" Type="Real64" Value="0.4289"/>
+																		<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+																		<Property Name="TrimBegin" Type="Real64" Value="0.39827"/>
+																	</PropertyList>
 																	<Language>SFX</Language>
 																	<AudioFile>Boss_AOE_Attack_Cast03.wav</AudioFile>
 																	<MediaIDList>
@@ -4915,6 +4959,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="SFX_Player_Level_Up" ID="{CEA77EB7-29F5-4FCA-AF1C-8F9E53E984BB}" ShortID="166473674">
+											<PropertyList>
+												<Property Name="InitialDelay" Type="Real64">
+													<ValueList>
+														<Value>0.5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -5096,13 +5147,6 @@
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="sfx_heal_fruit_fall_on_ground_03" ID="{C0B8ED8D-4506-4693-B8AE-D0FE83224E4C}" ShortID="423270725">
-													<PropertyList>
-														<Property Name="Inclusion" Type="bool">
-															<ValueList>
-																<Value>False</Value>
-															</ValueList>
-														</Property>
-													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -9851,6 +9895,13 @@
 											</ChildrenList>
 										</MusicPlaylistContainer>
 										<MusicSwitchContainer Name="Boss_Phases" ID="{1779DA6F-4522-4858-96AF-85B02F453663}" ShortID="1022308463">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -10099,11 +10150,6 @@
 																</MusicTrack>
 																<MusicTrack Name="Bassoon" ID="{FF36AA13-F93D-4DDD-8A33-F30C925429DA}" ShortID="700790626">
 																	<PropertyList>
-																		<Property Name="Inclusion" Type="bool">
-																			<ValueList>
-																				<Value>False</Value>
-																			</ValueList>
-																		</Property>
 																		<Property Name="IsStreamingEnabled" Type="bool">
 																			<ValueList>
 																				<Value>True</Value>
@@ -11777,11 +11823,6 @@
 																</MusicTrack>
 																<MusicTrack Name="Brass_Phrases" ID="{1D1A2919-8370-480A-AB3B-5F0FD5F379BB}" ShortID="669766303">
 																	<PropertyList>
-																		<Property Name="Inclusion" Type="bool">
-																			<ValueList>
-																				<Value>False</Value>
-																			</ValueList>
-																		</Property>
 																		<Property Name="MusicTrackType" Type="int16" Value="1"/>
 																	</PropertyList>
 																	<ReferenceList>
@@ -12138,11 +12179,6 @@
 																</MusicTrack>
 																<MusicTrack Name="Bassoon" ID="{B046EAE5-1A27-4342-A95B-CF247816C82D}" ShortID="295786989">
 																	<PropertyList>
-																		<Property Name="Inclusion" Type="bool">
-																			<ValueList>
-																				<Value>False</Value>
-																			</ValueList>
-																		</Property>
 																		<Property Name="IsStreamingEnabled" Type="bool">
 																			<ValueList>
 																				<Value>True</Value>
@@ -13426,11 +13462,6 @@
 																</MusicTrack>
 																<MusicTrack Name="Brass_Phrases" ID="{1B5ED27E-91D0-4011-8A30-1E6876DEA62D}" ShortID="715499734">
 																	<PropertyList>
-																		<Property Name="Inclusion" Type="bool">
-																			<ValueList>
-																				<Value>False</Value>
-																			</ValueList>
-																		</Property>
 																		<Property Name="MusicTrackType" Type="int16" Value="1"/>
 																	</PropertyList>
 																	<ReferenceList>
@@ -14545,11 +14576,6 @@
 																</MusicTrack>
 																<MusicTrack Name="Bassoon" ID="{48FC2794-C4A8-4C8D-A08A-3E7D84C2641D}" ShortID="90443348">
 																	<PropertyList>
-																		<Property Name="Inclusion" Type="bool">
-																			<ValueList>
-																				<Value>False</Value>
-																			</ValueList>
-																		</Property>
 																		<Property Name="IsStreamingEnabled" Type="bool">
 																			<ValueList>
 																				<Value>True</Value>
@@ -16060,11 +16086,6 @@
 																</MusicTrack>
 																<MusicTrack Name="Brass_Phrases" ID="{765701D4-83E9-4A83-B096-395AE93B66C3}" ShortID="802966624">
 																	<PropertyList>
-																		<Property Name="Inclusion" Type="bool">
-																			<ValueList>
-																				<Value>False</Value>
-																			</ValueList>
-																		</Property>
 																		<Property Name="MusicTrackType" Type="int16" Value="1"/>
 																	</PropertyList>
 																	<ReferenceList>
