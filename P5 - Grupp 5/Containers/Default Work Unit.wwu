@@ -2079,11 +2079,6 @@
 												<Sound Name="SFX_Popcorn_Enemy_Take_Damage" ID="{4A6E6D34-A8D2-4B7E-A979-1774A505DC38}" ShortID="282185085">
 													<PropertyList>
 														<Property Name="3DSpatialization" Type="int16" Value="2"/>
-														<Property Name="Inclusion" Type="bool">
-															<ValueList>
-																<Value>False</Value>
-															</ValueList>
-														</Property>
 													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Attenuation">
@@ -3424,11 +3419,6 @@
 													<PropertyList>
 														<Property Name="3DPosition" Type="int16" Value="2"/>
 														<Property Name="3DSpatialization" Type="int16" Value="1"/>
-														<Property Name="Inclusion" Type="bool">
-															<ValueList>
-																<Value>False</Value>
-															</ValueList>
-														</Property>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
 																<Value>6</Value>
@@ -3649,11 +3639,6 @@
 													<PropertyList>
 														<Property Name="3DPosition" Type="int16" Value="2"/>
 														<Property Name="3DSpatialization" Type="int16" Value="1"/>
-														<Property Name="Inclusion" Type="bool">
-															<ValueList>
-																<Value>False</Value>
-															</ValueList>
-														</Property>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
 																<Value>6</Value>
@@ -3779,11 +3764,6 @@
 													<PropertyList>
 														<Property Name="3DPosition" Type="int16" Value="2"/>
 														<Property Name="3DSpatialization" Type="int16" Value="1"/>
-														<Property Name="Inclusion" Type="bool">
-															<ValueList>
-																<Value>False</Value>
-															</ValueList>
-														</Property>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
 																<Value>6</Value>
@@ -4090,11 +4070,6 @@
 													<PropertyList>
 														<Property Name="3DPosition" Type="int16" Value="2"/>
 														<Property Name="3DSpatialization" Type="int16" Value="1"/>
-														<Property Name="Inclusion" Type="bool">
-															<ValueList>
-																<Value>False</Value>
-															</ValueList>
-														</Property>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
 																<Value>6</Value>
@@ -4419,11 +4394,6 @@
 												</Sound>
 												<Sound Name="SFX_Ambience_Level_2_Wood_Chimes_Loop" ID="{208618A9-9778-4FCA-87EE-24745C7176CE}" ShortID="908804829">
 													<PropertyList>
-														<Property Name="Inclusion" Type="bool">
-															<ValueList>
-																<Value>False</Value>
-															</ValueList>
-														</Property>
 														<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 													</PropertyList>
 													<ReferenceList>
@@ -4457,11 +4427,6 @@
 													<PropertyList>
 														<Property Name="3DPosition" Type="int16" Value="2"/>
 														<Property Name="3DSpatialization" Type="int16" Value="1"/>
-														<Property Name="Inclusion" Type="bool">
-															<ValueList>
-																<Value>False</Value>
-															</ValueList>
-														</Property>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
 																<Value>6</Value>
@@ -5286,11 +5251,6 @@
 									<ChildrenList>
 										<MusicPlaylistContainer Name="Boss" ID="{2D205B35-2AB9-46BF-ACAC-50C14B701B8A}" ShortID="624256067">
 											<PropertyList>
-												<Property Name="Inclusion" Type="bool">
-													<ValueList>
-														<Value>False</Value>
-													</ValueList>
-												</Property>
 												<Property Name="Tempo" Type="Real64" Value="115"/>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
@@ -5347,11 +5307,6 @@
 												<MusicSegment Name="Boss_Segment" ID="{7055A34B-DA61-444E-9823-62768D452388}" ShortID="548509943">
 													<PropertyList>
 														<Property Name="EndPosition" Type="Real64" Value="611824.472262729"/>
-														<Property Name="Inclusion" Type="bool">
-															<ValueList>
-																<Value>False</Value>
-															</ValueList>
-														</Property>
 													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
@@ -7346,11 +7301,6 @@
 										</MusicPlaylistContainer>
 										<MusicPlaylistContainer Name="Level_2" ID="{138992B7-7F13-4682-A8E2-6F24B60F1814}" ShortID="1038455205">
 											<PropertyList>
-												<Property Name="Inclusion" Type="bool">
-													<ValueList>
-														<Value>False</Value>
-													</ValueList>
-												</Property>
 												<Property Name="MaxSoundPerInstance" Type="int16">
 													<ValueList>
 														<Value>1</Value>
@@ -8076,7 +8026,6 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList/>
 																	</MusicTrackSequence>
 																	<MusicTrackSequence Name="" ID="{D826F58E-2A08-4D5F-8328-D9E619672A15}">
 																		<ObjectLists>

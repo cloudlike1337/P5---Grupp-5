@@ -26,6 +26,7 @@
 					</ValueList>
 				</Property>
 				<Property Name="GenerateSoundBankXML" Type="bool" Value="True"/>
+				<Property Name="LicenseKey" Type="string" Value="PHByb2plY3QgaWQ9IjI0NTY4IiBtYXNrPSJVR1pTNjYyMiIgZW5jPSIwIj48bGljZW5zZSBpZD0iMSIgbmFtZT0iV3dpc2UiIHR5cGU9IjMiIHBsYXRmb3Jtcz0iMTAiIGV4cGlyZXM9IjIwMjctMDMtMDEiICAvPjxsaWNlbnNlIGlkPSIyMSIgbmFtZT0iTWFpbnRlbmFuY2UiIHR5cGU9IjMiIHBsYXRmb3Jtcz0iMTAiIGV4cGlyZXM9IjIwMjctMDMtMDEiICAvPjxsaWNlbnNlIGlkPSI3MCIgbmFtZT0iSW5kaWUgTGljZW5zZSIgdHlwZT0iMyIgcGxhdGZvcm1zPSIxMCIgZXhwaXJlcz0iMjAyNy0wMy0wMSIgIC8+PC9wcm9qZWN0Pg==|Jo4DJkY090tIpJYbmbvWGhEzWn+PYqQtfxwWtkSzzJL3Ti+KOgUenmfSS6UpzHTXuZKVx5BHb+4zesj4upNs/H5DrLH4et5KUWP6vVPLRRRxeNmKYF5ZupAQo0PqAHuaxyRlVkZtmIS1EoLuYhpr+u5KbpSpmox77N23XEHyDLodS/FadypMuWoQgPbRwB4c8qi8x6o+W9X+Z3aJitFJmMSxQ6DNn2k/a09o5LvyaRJhtPoZTebynOeD/PevGgEPxerWsZ1fq5dsjcXq+lYdItLwqoXwjlNfwGDYEM54O2x/YpRFuDgpSgHf1YtnzYU+FIWkE7jxqCUakl0CcZ0MNw=="/>
 				<Property Name="SoundBankGenerateHeaderFile" Type="bool" Value="True"/>
 				<Property Name="SoundBankHeaderFilePath" Type="string" Value="GeneratedSoundBanks"/>
 				<Property Name="SoundBankPaths" Type="string">

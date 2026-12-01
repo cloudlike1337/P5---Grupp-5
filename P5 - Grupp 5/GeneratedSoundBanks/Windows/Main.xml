@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{4E327EFD-9EC2-0592-4128-77E49CD8FBB1}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{225361A1-8C16-3ADC-E5DD-D709ECF2ABF0}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -19,6 +19,10 @@
 					<ShortName>sfx_player_footsteps_wood_02.wav</ShortName>
 					<CachePath>30/{30C30A5A-909F-BD16-7D16-8D7A6F180EE3}.wem</CachePath>
 				</File>
+				<File Id="12455639" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_bird_04.wav</ShortName>
+					<CachePath>FB/{FB937D73-2DB6-4E6C-50F1-D4AA009459A1}.wem</CachePath>
+				</File>
 				<File Id="16752158" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_Death_03.wav</ShortName>
 					<CachePath>07/{072C7CB6-61DF-CFA9-7CFF-DA5A1E27C70C}.wem</CachePath>
@@ -35,9 +39,17 @@
 					<ShortName>sfx_footsteps_grass_03.wav</ShortName>
 					<CachePath>BA/{BAE07048-2502-09FA-65F7-DA4956DDF321}.wem</CachePath>
 				</File>
+				<File Id="46055768" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>lvl2_violin_pad_01.wav</ShortName>
+					<CachePath>4B/{4BDF7F7B-E767-C22A-E275-BBBDF2E959E3}.wem</CachePath>
+				</File>
 				<File Id="55857974" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Attack_05.wav</ShortName>
 					<CachePath>DB/{DB78B684-4957-722D-48A3-EC4D5A3E149B}.wem</CachePath>
+				</File>
+				<File Id="58710937" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_bird_02.wav</ShortName>
+					<CachePath>BA/{BA19B690-F607-3065-CC59-21C3B324B9D1}.wem</CachePath>
 				</File>
 				<File Id="61264114" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Lvl1_Celli_Sus_Sord.wav</ShortName>
@@ -57,6 +69,10 @@
 				<File Id="79956619" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Boss_VO_2_05.wav</ShortName>
 					<CachePath>63/{63F48751-EFE7-69D4-4A1E-1E99654EB4FB}.wem</CachePath>
+				</File>
+				<File Id="89316781" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_swamp_05.wav</ShortName>
+					<CachePath>A5/{A5150431-4245-8967-351B-D1582AB6A025}.wem</CachePath>
 				</File>
 				<File Id="92054845" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_footsteps_wood_06.wav</ShortName>
@@ -85,6 +101,11 @@
 					<Path>Media/127462967.wem</Path>
 					<CachePath>99/{996AF262-7834-AE9E-768A-30BBA6AE6C52}.wem</CachePath>
 				</File>
+				<File Id="132421368" Language="SFX" Streaming="true" Location="Loose">
+					<ShortName>music_lvl2_komp_phase_2.wav</ShortName>
+					<Path>Media/132421368.wem</Path>
+					<CachePath>1C/{1C3E7F19-D2E3-A8A3-98AC-8D38D21D279A}.wem</CachePath>
+				</File>
 				<File Id="134170183" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Boss_VO_2_02.wav</ShortName>
 					<CachePath>44/{4405F104-B6EC-35D5-9EAE-02FACBD62F95}.wem</CachePath>
@@ -109,6 +130,10 @@
 				<File Id="151501028" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Summoner_Attack_04.wav</ShortName>
 					<CachePath>87/{87641162-B9E0-4573-1088-D649781668D2}.wem</CachePath>
+				</File>
+				<File Id="155366661" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_branches_06.wav</ShortName>
+					<CachePath>67/{677F5B25-1C82-AE2D-65B1-C24D080EE3DB}.wem</CachePath>
 				</File>
 				<File Id="162339100" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Walk_01.wav</ShortName>
@@ -147,6 +172,10 @@
 					<ShortName>Boss Death01.wav</ShortName>
 					<CachePath>A0/{A031875C-5828-7630-AA1B-AFCE017C83A6}.wem</CachePath>
 				</File>
+				<File Id="187407118" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_cursed_swamp_04.wav</ShortName>
+					<CachePath>AD/{AD4EE3C5-294E-EF99-81BC-7EA689E8D414}.wem</CachePath>
+				</File>
 				<File Id="187459551" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Boss_VO_2_06.wav</ShortName>
 					<CachePath>4F/{4F9584F1-0C9B-E6AD-2060-0AB1F6137148}.wem</CachePath>
@@ -155,6 +184,10 @@
 					<ShortName>Harp_Fras_115_bpm_4_4.wav</ShortName>
 					<Path>Media/193162057.wem</Path>
 					<CachePath>0A/{0AA50338-6421-E2C2-9611-A11B880E4551}.wem</CachePath>
+				</File>
+				<File Id="198394824" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_cursed_swamp_05.wav</ShortName>
+					<CachePath>2F/{2F056EC1-7220-0ADE-A80E-5EEF9F0DA7E2}.wem</CachePath>
 				</File>
 				<File Id="201041031" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_death.wav</ShortName>
@@ -184,6 +217,14 @@
 				<File Id="249502856" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Attack_02.wav</ShortName>
 					<CachePath>EC/{ECE91AC4-355A-2201-5F3C-83D6E1E0E0F3}.wem</CachePath>
+				</File>
+				<File Id="251652697" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_swamp_03.wav</ShortName>
+					<CachePath>B7/{B77BF946-E400-2A18-1C0A-3E22F0452385}.wem</CachePath>
+				</File>
+				<File Id="251761951" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>lvl2_bells_pad_03.wav</ShortName>
+					<CachePath>12/{125A34F7-FB99-4D94-D8E5-593625238ABF}.wem</CachePath>
 				</File>
 				<File Id="252983951" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_footsteps_flesh_08.wav</ShortName>
@@ -237,6 +278,10 @@
 					<Path>Media/299421971.wem</Path>
 					<CachePath>A3/{A3FAF3A6-9E50-13B3-9F4B-ECDF0E6E43DB}.wem</CachePath>
 				</File>
+				<File Id="311552003" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_swamp_01.wav</ShortName>
+					<CachePath>89/{8982385E-6233-21FE-D96C-C7AC3A505A77}.wem</CachePath>
+				</File>
 				<File Id="327692223" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_Attack_01.wav</ShortName>
 					<CachePath>6F/{6FA4CF48-B2F7-E7A5-656D-44753636C080}.wem</CachePath>
@@ -252,6 +297,10 @@
 				<File Id="339896044" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_Death_02.wav</ShortName>
 					<CachePath>B1/{B12EEB38-9E34-F217-DB34-56D64BEA055E}.wem</CachePath>
+				</File>
+				<File Id="349873581" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_cursed_swamp_02.wav</ShortName>
+					<CachePath>21/{21983798-78CE-E6E9-5CA6-6BEE1B5F61F9}.wem</CachePath>
 				</File>
 				<File Id="352129828" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_footsteps_flesh_05.wav</ShortName>
@@ -271,10 +320,18 @@
 					<ShortName>sfx_player_footsteps_wood_03.wav</ShortName>
 					<CachePath>85/{8588108B-122E-A1ED-E2AD-8086CBEDD61A}.wem</CachePath>
 				</File>
+				<File Id="402255390" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>lvl2_ethiopian_pad_03.wav</ShortName>
+					<CachePath>37/{373673A4-0549-CE62-26E8-D38E7C93FD2C}.wem</CachePath>
+				</File>
 				<File Id="402599882" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Fras_1_115_bpm_4_4.wav</ShortName>
 					<Path>Media/402599882.wem</Path>
 					<CachePath>1F/{1F172612-F90E-9878-029F-BADC504D0B8D}.wem</CachePath>
+				</File>
+				<File Id="407653392" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_branches_01.wav</ShortName>
+					<CachePath>65/{655E671C-9769-DD6B-DC35-6FDEBB6E714F}.wem</CachePath>
 				</File>
 				<File Id="410237599" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Fras_8_115_bpm_4_4.wav</ShortName>
@@ -307,10 +364,18 @@
 					<ShortName>SFX_Ambience_Level_2_Splashes_Loop.wav</ShortName>
 					<CachePath>13/{13065013-FB31-ADF0-5961-DFECDF07B5AB}.wem</CachePath>
 				</File>
+				<File Id="472672620" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>lvl2_violin_pad_03.wav</ShortName>
+					<CachePath>DB/{DB312122-2C10-A995-BA7C-8A779CD80BF0}.wem</CachePath>
+				</File>
 				<File Id="480085336" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Lvl1_ViolinFX_Pad.wav</ShortName>
 					<Path>Media/480085336.wem</Path>
 					<CachePath>71/{71831ECE-A014-BD4F-DDA2-1C391FE27127}.wem</CachePath>
+				</File>
+				<File Id="482193357" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_branches_07.wav</ShortName>
+					<CachePath>FC/{FCA2D1CE-6E95-2053-6E9B-0CC000883DEE}.wem</CachePath>
 				</File>
 				<File Id="482808002" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Eric_Pug_Riser_115_bpm_4_4.wav</ShortName>
@@ -325,6 +390,11 @@
 					<ShortName>Brass_Leads_115_bpm_4_4.wav</ShortName>
 					<Path>Media/484300380.wem</Path>
 					<CachePath>BD/{BD4AFC11-D632-97AC-783C-E0150238C7C6}.wem</CachePath>
+				</File>
+				<File Id="485202166" Language="SFX" Streaming="true" Location="Loose">
+					<ShortName>music_lvl2_komp_phase_3.wav</ShortName>
+					<Path>Media/485202166.wem</Path>
+					<CachePath>02/{026B90AC-5C47-C205-3E4D-B70A68EDD674}.wem</CachePath>
 				</File>
 				<File Id="487269058" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Horror_Violins_Picking_Mess_115_bpm_4_4.wav</ShortName>
@@ -343,6 +413,10 @@
 				<File Id="495955527" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_dash_intro.wav</ShortName>
 					<CachePath>C8/{C8985FA6-5FBB-9987-A7BD-86C790DAD676}.wem</CachePath>
+				</File>
+				<File Id="496961361" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>lvl2_ethiopian_pad_02.wav</ShortName>
+					<CachePath>A3/{A3D70A60-0E47-3C49-B86F-32E66FE314BD}.wem</CachePath>
 				</File>
 				<File Id="509703292" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_dash_loop.wav</ShortName>
@@ -406,6 +480,14 @@
 					<ShortName>Summoner_Death.wav</ShortName>
 					<CachePath>8B/{8BCEDDC9-3FEA-2B95-C793-98C422179FA3}.wem</CachePath>
 				</File>
+				<File Id="556168302" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_swamp_08.wav</ShortName>
+					<CachePath>E0/{E0B59593-9A3C-FF90-8206-D7FEFD4BAE57}.wem</CachePath>
+				</File>
+				<File Id="566576289" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_branches_05.wav</ShortName>
+					<CachePath>1B/{1BD944AE-C88F-A3CE-8647-8758F33CA1F9}.wem</CachePath>
+				</File>
 				<File Id="568299548" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Cello_Fras_4_115_bpm_4_4.wav</ShortName>
 					<Path>Media/568299548.wem</Path>
@@ -432,6 +514,10 @@
 					<ShortName>sfx_player_melee_attack_06.wav</ShortName>
 					<CachePath>A7/{A73EF32E-685E-ED31-B1A6-DC8077B5DB86}.wem</CachePath>
 				</File>
+				<File Id="607057949" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>music_lvl2_horror_phase_3.wav</ShortName>
+					<CachePath>F3/{F3444081-3FE7-1B03-AF7F-082D38B40DF6}.wem</CachePath>
+				</File>
 				<File Id="610344057" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Choir_Lead_1_115_bpm_4_4.wav</ShortName>
 					<Path>Media/610344057.wem</Path>
@@ -449,14 +535,26 @@
 					<ShortName>sfx_player_ranged_ability_04.wav</ShortName>
 					<CachePath>A2/{A2CC93A8-5ECC-2CE8-9251-4FD89713CF08}.wem</CachePath>
 				</File>
+				<File Id="622920933" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>lvl2_bells_pad_01.wav</ShortName>
+					<CachePath>5E/{5E801A12-C469-C4A7-6B7C-FC81860F6E91}.wem</CachePath>
+				</File>
 				<File Id="624112874" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Lvl1_Bass_Sus_Sord.wav</ShortName>
 					<Path>Media/624112874.wem</Path>
 					<CachePath>50/{5015B320-533F-DD7A-7037-3D934FA9087D}.wem</CachePath>
 				</File>
+				<File Id="627406204" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>lvl2_bells_pad_02.wav</ShortName>
+					<CachePath>60/{6020D6D3-7ED1-D837-3B24-A9F825F23DE2}.wem</CachePath>
+				</File>
 				<File Id="631050920" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Soundly Voice Designer, Abbi 13.wav</ShortName>
 					<CachePath>E6/{E68828D1-35B8-AB9D-A653-F7A901003064}.wem</CachePath>
+				</File>
+				<File Id="633662490" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_branches_04.wav</ShortName>
+					<CachePath>61/{61FABD8C-8550-D433-11D1-F4A426A93D85}.wem</CachePath>
 				</File>
 				<File Id="637886474" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Cello_Fras_2_115_bpm_4_4.wav</ShortName>
@@ -484,10 +582,18 @@
 					<ShortName>Summoner_Attack_02.wav</ShortName>
 					<CachePath>83/{8309BB51-ED4E-1DA2-C2BE-C000F3C22CF2}.wem</CachePath>
 				</File>
+				<File Id="683021478" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_swamp_06.wav</ShortName>
+					<CachePath>0A/{0A13573F-95D5-A90B-7FB0-DC6CCAEB7170}.wem</CachePath>
+				</File>
 				<File Id="685112412" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Lvl1_Shaker.wav</ShortName>
 					<Path>Media/685112412.wem</Path>
 					<CachePath>4B/{4BAB8944-0563-FA12-7911-EA7CE940F79D}.wem</CachePath>
+				</File>
+				<File Id="686110478" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_elk_02.wav</ShortName>
+					<CachePath>4E/{4E557AEF-6DB7-22AC-B260-35C276E312FF}.wem</CachePath>
 				</File>
 				<File Id="686884875" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Boss_Idle_Loop01.wav</ShortName>
@@ -502,9 +608,21 @@
 					<ShortName>sfx_player_heal_01.wav</ShortName>
 					<CachePath>E5/{E542F45B-5624-9955-F43D-58B377CED147}.wem</CachePath>
 				</File>
+				<File Id="696946437" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>lvl2_violin_pad_02.wav</ShortName>
+					<CachePath>97/{973693BD-E4ED-593C-6EB1-4AC76D7B6D8D}.wem</CachePath>
+				</File>
 				<File Id="700148494" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Attack_03.wav</ShortName>
 					<CachePath>22/{22B5CCE2-777B-B76D-BF58-B1C79221C18D}.wem</CachePath>
+				</File>
+				<File Id="702160197" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>lvl2_ethiopian_pad_01.wav</ShortName>
+					<CachePath>1A/{1AB3D3C2-5C16-C7B0-8B32-728DC6754CED}.wem</CachePath>
+				</File>
+				<File Id="704569683" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_bird_06.wav</ShortName>
+					<CachePath>E9/{E929FE95-F211-0991-60D7-F698FAB48CCA}.wem</CachePath>
 				</File>
 				<File Id="707042199" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX_Walls_Lowering.wav</ShortName>
@@ -519,6 +637,10 @@
 					<ShortName>Enemy_Ranged_Death03.wav</ShortName>
 					<CachePath>72/{72803426-93E7-16EF-6C8C-74A66430FE32}.wem</CachePath>
 				</File>
+				<File Id="712123991" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_swamp_04.wav</ShortName>
+					<CachePath>B0/{B0A9FF00-3B6D-22FC-B2DE-C075B3872EC3}.wem</CachePath>
+				</File>
 				<File Id="719679212" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX_Dialogue_Box_Appear.wav</ShortName>
 					<CachePath>81/{81BE847E-DDA9-8C01-2194-2D1BF26C33E6}.wem</CachePath>
@@ -530,6 +652,14 @@
 				<File Id="729662168" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_cleave_ability_01.wav</ShortName>
 					<CachePath>34/{348043F2-B46A-6121-8C3A-B58523DB6131}.wem</CachePath>
+				</File>
+				<File Id="729914545" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_bird_03.wav</ShortName>
+					<CachePath>FE/{FE5881E4-552E-33F6-EB15-38D5245FEE71}.wem</CachePath>
+				</File>
+				<File Id="732373603" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_elk_01.wav</ShortName>
+					<CachePath>D4/{D4F5869C-0DAB-E805-E7C2-D2F32403278D}.wem</CachePath>
 				</File>
 				<File Id="733830020" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_footsteps_grass_02.wav</ShortName>
@@ -556,6 +686,10 @@
 					<ShortName>Brass_Swells_115_bpm_4_4.wav</ShortName>
 					<Path>Media/784528339.wem</Path>
 					<CachePath>17/{17EEB041-F98F-1EA3-87E1-E20DD13043F2}.wem</CachePath>
+				</File>
+				<File Id="784629409" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_swamp_02.wav</ShortName>
+					<CachePath>30/{30E18D19-B75C-0A94-422D-3EF5578B6E75}.wem</CachePath>
 				</File>
 				<File Id="793808890" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Walk_04.wav</ShortName>
@@ -607,6 +741,10 @@
 					<ShortName>sfx_player_respawn.wav</ShortName>
 					<CachePath>CC/{CCE89AE5-8332-A52A-8FBA-8822B25FD771}.wem</CachePath>
 				</File>
+				<File Id="855286525" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_swamp_10.wav</ShortName>
+					<CachePath>4D/{4D9DF3D2-7C27-14DF-EB8A-C43DDC3EAF78}.wem</CachePath>
+				</File>
 				<File Id="855724915" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_cleave_ability_03.wav</ShortName>
 					<CachePath>3F/{3F8A3CD0-9290-6CB4-745A-719B1F1E4103}.wem</CachePath>
@@ -622,6 +760,10 @@
 				<File Id="877279286" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_WalkV2_02.wav</ShortName>
 					<CachePath>47/{47C1BD17-7C7A-F8E6-3BD2-9F58D6812EE4}.wem</CachePath>
+				</File>
+				<File Id="879045665" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_swamp_07.wav</ShortName>
+					<CachePath>C6/{C66E7AEF-6B72-E2BB-3E4B-AD3E23005239}.wem</CachePath>
 				</File>
 				<File Id="880458391" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_heal_fruit_fall_on_ground_02.wav</ShortName>
@@ -640,6 +782,10 @@
 					<ShortName>Popcorn_WalkV2_03.wav</ShortName>
 					<CachePath>33/{33021552-E073-7057-76BB-20F191CEDDB1}.wem</CachePath>
 				</File>
+				<File Id="888943405" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_cursed_swamp_01.wav</ShortName>
+					<CachePath>41/{411C26A3-2EF2-4FED-AE2E-F7FE41F683DA}.wem</CachePath>
+				</File>
 				<File Id="891185432" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Death02.wav</ShortName>
 					<CachePath>67/{67C5E594-C481-7184-76C0-AC9B7AE241FB}.wem</CachePath>
@@ -648,6 +794,10 @@
 					<ShortName>sfx_footsteps_grass_01.wav</ShortName>
 					<CachePath>1E/{1E64751A-0569-A4AB-A137-2DA9943189A0}.wem</CachePath>
 				</File>
+				<File Id="895163182" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_bird_01.wav</ShortName>
+					<CachePath>32/{3251BB94-6C92-075B-67F6-48859AA36A47}.wem</CachePath>
+				</File>
 				<File Id="897422003" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Walk_05.wav</ShortName>
 					<CachePath>19/{19B36118-18E7-BEB4-5EF1-A0A6CF98B448}.wem</CachePath>
@@ -655,6 +805,10 @@
 				<File Id="898166704" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_Attack_03.wav</ShortName>
 					<CachePath>C3/{C3A8A103-9474-D359-1EAB-AEAB9DE89AEC}.wem</CachePath>
+				</File>
+				<File Id="905876773" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_bird_05.wav</ShortName>
+					<CachePath>C0/{C03B134E-DF0B-13F1-FACA-D2771533728E}.wem</CachePath>
 				</File>
 				<File Id="906769287" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_footsteps_wood_04.wav</ShortName>
@@ -693,6 +847,10 @@
 					<ShortName>SFX_Torch Burning_Loop.wav</ShortName>
 					<CachePath>6F/{6FE4BF2D-107B-C771-2A18-96885E4F6921}.wem</CachePath>
 				</File>
+				<File Id="930928911" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>lvl2_music_steam.wav</ShortName>
+					<CachePath>1F/{1FC3E583-F10D-3813-21E6-447ECED49E2A}.wem</CachePath>
+				</File>
 				<File Id="933204981" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Violin_Fras_1_115_bpm_4_4.wav</ShortName>
 					<Path>Media/933204981.wem</Path>
@@ -727,6 +885,10 @@
 					<ShortName>sfx_player_footsteps_flesh_07.wav</ShortName>
 					<CachePath>65/{65BF54A4-DC76-74A6-92B1-CB552B9B6659}.wem</CachePath>
 				</File>
+				<File Id="960441896" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>SFX_Ambience_Level_2_Wood_Chimes_Loop.wav</ShortName>
+					<CachePath>1E/{1E7AE279-9215-0D8D-9FDA-47964A1758D7}.wem</CachePath>
+				</File>
 				<File Id="965461654" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_Death_04.wav</ShortName>
 					<CachePath>86/{86B3DE7B-1B2E-C407-3292-7E8534D55A73}.wem</CachePath>
@@ -740,6 +902,10 @@
 					<ShortName>Eric_Solo_2_115_bpm_4_4.wav</ShortName>
 					<Path>Media/971124998.wem</Path>
 					<CachePath>B6/{B6295410-C338-6E82-E6BB-97B992FA0F8D}.wem</CachePath>
+				</File>
+				<File Id="981048130" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_branches_03.wav</ShortName>
+					<CachePath>5D/{5D5B7D19-395A-D923-0CE6-D241B0CE3521}.wem</CachePath>
 				</File>
 				<File Id="1000892860" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_Attack_02.wav</ShortName>
@@ -775,6 +941,10 @@
 					<ShortName>sfx_menu_back.wav</ShortName>
 					<CachePath>5F/{5F5F010B-0553-DCEB-4C3E-6C8BE3DF9D09}.wem</CachePath>
 				</File>
+				<File Id="1050406248" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_swamp_09.wav</ShortName>
+					<CachePath>48/{48587425-5790-F873-FDBF-02613D32AA3C}.wem</CachePath>
+				</File>
 				<File Id="1050669357" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_heal_03.wav</ShortName>
 					<CachePath>AE/{AE58B38C-04E0-1CD9-4825-77E5AED0ADF2}.wem</CachePath>
@@ -787,9 +957,17 @@
 					<ShortName>sfx_player_melee_attack_04.wav</ShortName>
 					<CachePath>32/{32D33650-FD5D-7DFF-02EF-16A58B20FB0C}.wem</CachePath>
 				</File>
+				<File Id="1061455006" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_branches_02.wav</ShortName>
+					<CachePath>9E/{9ECBFAA2-76A8-50F5-2C71-8A7AB701A280}.wem</CachePath>
+				</File>
 				<File Id="1063836670" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_take_damage_03.wav</ShortName>
 					<CachePath>A9/{A963F732-7B24-27E3-8F69-305B9520B8D6}.wem</CachePath>
+				</File>
+				<File Id="1064688644" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>sfx_spotsound_cursed_swamp_03.wav</ShortName>
+					<CachePath>42/{4246BBC6-B9CA-9E56-140F-264F99DCDF9F}.wem</CachePath>
 				</File>
 				<File Id="1065365955" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Walk_02.wav</ShortName>
@@ -1034,7 +1212,26 @@
 									<Children>
 										<SwitchContainer>
 											<SwitchValue GroupType="Switch" GroupId="1255199230" Id="0" GUID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}"/>
-											<Children/>
+											<Children>
+												<SwitchContainer>
+													<SwitchValue GroupType="State" GroupId="1071758680" Id="0" GUID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
+													<MediaRefs>
+														<MediaRef Id="46055768"/>
+														<MediaRef Id="132421368"/>
+														<MediaRef Id="251761951"/>
+														<MediaRef Id="402255390"/>
+														<MediaRef Id="472672620"/>
+														<MediaRef Id="485202166"/>
+														<MediaRef Id="496961361"/>
+														<MediaRef Id="607057949"/>
+														<MediaRef Id="622920933"/>
+														<MediaRef Id="627406204"/>
+														<MediaRef Id="696946437"/>
+														<MediaRef Id="702160197"/>
+														<MediaRef Id="930928911"/>
+													</MediaRefs>
+												</SwitchContainer>
+											</Children>
 										</SwitchContainer>
 									</Children>
 								</SwitchContainer>
@@ -1079,15 +1276,52 @@
 				</Event>
 				<Event Id="2274326929" Name="Play_Ambience_Level_1" ObjectPath="\Events\Default Work Unit\Audio\SFX\Ambience\Play_Ambience_Level_1" GUID="{6A61915F-4F09-47FD-9136-D21EFA196623}" Color="2" DurationType="Infinite">
 					<MediaRefs>
+						<MediaRef Id="12455639"/>
+						<MediaRef Id="58710937"/>
+						<MediaRef Id="89316781"/>
 						<MediaRef Id="108390951"/>
+						<MediaRef Id="155366661"/>
+						<MediaRef Id="251652697"/>
+						<MediaRef Id="311552003"/>
+						<MediaRef Id="407653392"/>
+						<MediaRef Id="482193357"/>
+						<MediaRef Id="556168302"/>
+						<MediaRef Id="566576289"/>
+						<MediaRef Id="633662490"/>
+						<MediaRef Id="683021478"/>
+						<MediaRef Id="686110478"/>
+						<MediaRef Id="704569683"/>
+						<MediaRef Id="712123991"/>
+						<MediaRef Id="729914545"/>
+						<MediaRef Id="732373603"/>
+						<MediaRef Id="784629409"/>
+						<MediaRef Id="855286525"/>
+						<MediaRef Id="879045665"/>
+						<MediaRef Id="895163182"/>
+						<MediaRef Id="905876773"/>
+						<MediaRef Id="981048130"/>
+						<MediaRef Id="1050406248"/>
+						<MediaRef Id="1061455006"/>
 					</MediaRefs>
+					<AuxBusRefs>
+						<AuxBusRef Id="1690089400" Name="Ambience_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Ambience_Reverb" GUID="{395D1D43-9061-4C99-B672-E6EA66E6DC3C}" Color="4"/>
+					</AuxBusRefs>
 				</Event>
 				<Event Id="2274326930" Name="Play_Ambience_Level_2" ObjectPath="\Events\Default Work Unit\Audio\SFX\Ambience\Play_Ambience_Level_2" GUID="{2EFB3E02-6EC4-4816-8CC8-5C67A0AE919C}" Color="2" DurationType="Infinite">
 					<MediaRefs>
+						<MediaRef Id="187407118"/>
+						<MediaRef Id="198394824"/>
+						<MediaRef Id="349873581"/>
 						<MediaRef Id="464424974"/>
 						<MediaRef Id="469689034"/>
+						<MediaRef Id="888943405"/>
+						<MediaRef Id="960441896"/>
 						<MediaRef Id="1044930723"/>
+						<MediaRef Id="1064688644"/>
 					</MediaRefs>
+					<AuxBusRefs>
+						<AuxBusRef Id="1690089400" Name="Ambience_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Ambience_Reverb" GUID="{395D1D43-9061-4C99-B672-E6EA66E6DC3C}" Color="4"/>
+					</AuxBusRefs>
 				</Event>
 				<Event Id="227360424" Name="Play_Boss_AOE_Attack" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_AOE_Attack" GUID="{60A83385-9DDA-4F09-9929-057C2EC8851E}" Color="2" DurationType="OneShot" DurationMin="2.6595833" DurationMax="2.91025">
 					<MediaRefs>
@@ -1207,7 +1441,11 @@
 						<MediaRef Id="965461654"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="4214071090" Name="Play_Enemy_Popcorn_Take_Damage" ObjectPath="\Events\Default Work Unit\Audio\SFX\Enemy\Popcorn\Play_Enemy_Popcorn_Take_Damage" GUID="{A652FE6D-C807-4590-A9C5-A6C257FA01F9}" Color="2" MaxAttenuation="1600" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="4214071090" Name="Play_Enemy_Popcorn_Take_Damage" ObjectPath="\Events\Default Work Unit\Audio\SFX\Enemy\Popcorn\Play_Enemy_Popcorn_Take_Damage" GUID="{A652FE6D-C807-4590-A9C5-A6C257FA01F9}" Color="2" MaxAttenuation="1600" DurationType="OneShot" DurationMin="0.27528346" DurationMax="0.27528346">
+					<MediaRefs>
+						<MediaRef Id="280601004"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="3453525588" Name="Play_Enemy_Popcorn_Walk" ObjectPath="\Events\Default Work Unit\Audio\SFX\Enemy\Popcorn\Play_Enemy_Popcorn_Walk" GUID="{2CDFE5D2-C81E-4936-B2F6-4E1B8E354890}" Color="2" MaxAttenuation="1600" DurationType="OneShot" DurationMin="0.21666667" DurationMax="0.25670832">
 					<MediaRefs>
 						<MediaRef Id="121590885"/>
@@ -1553,5 +1791,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{2FC19699-0E47-B31E-9761-02B7CFA3EB12}</FileHash>
+	<FileHash>{5D7FA09E-7D89-3163-6636-E44AC9A08BB3}</FileHash>
 </SoundBanksInfo>
