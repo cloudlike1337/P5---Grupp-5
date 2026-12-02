@@ -1,3 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
 P5[[:space:]]-[[:space:]]Grupp[[:space:]]5/Originals/**/*.wav filter=lfs diff=lfs merge=lfs -text
+printf "\n*.bnk filter=lfs diff=lfs merge=lfs -text\n*.wem filter=lfs diff=lfs merge=lfs -text\n*.wav filter=lfs diff=lfs merge=lfs -text\n" >> .gitattributes
