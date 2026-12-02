@@ -1,2 +1,5 @@
 .DS_Store
 P5 - Grupp 5/.DS_Store
+echo "P5 - Grupp 5/.cache/" >> .gitignore
+echo "*.validationcache" >> .gitignore
+echo "*.wsettings" >> .gitignore
