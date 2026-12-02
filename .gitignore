@@ -3,3 +3,11 @@ P5 - Grupp 5/.DS_Store
 echo "P5 - Grupp 5/.cache/" >> .gitignore
 echo "*.validationcache" >> .gitignore
 echo "*.wsettings" >> .gitignore
+cat << 'EOF' >> .gitignore
+
+# Wwise cache and user settings
+**/.cache/
+*.validationcache
+*.wsettings
+*.akd
+EOF
