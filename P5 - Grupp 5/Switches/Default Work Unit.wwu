@@ -18,11 +18,11 @@
 						<Switch Name="Wood" ID="{2BF59763-69F0-49B3-B659-81DBCA28A6B5}"/>
 					</ChildrenList>
 				</SwitchGroup>
-				<SwitchGroup Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}">
+				<SwitchGroup Name="LevelPhase" ID="{5A3A131D-2992-4DC6-8965-ABC121062022}">
 					<ChildrenList>
-						<Switch Name="Phase_1" ID="{1998EDF1-EEC4-4C03-9EEF-713E0BF18FC1}"/>
-						<Switch Name="Phase_2" ID="{A7C74631-6448-4960-808E-F38B55EBF5C7}"/>
-						<Switch Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}"/>
+						<Switch Name="Phase_1" ID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}"/>
+						<Switch Name="Phase_2" ID="{DEDE47E0-6B05-4D87-869B-168D932ADAE7}"/>
+						<Switch Name="Phase_3" ID="{08705478-DD0C-4493-B003-C1D609AF0DD8}"/>
 					</ChildrenList>
 				</SwitchGroup>
 			</ChildrenList>

@@ -7519,7 +7519,6 @@
 														<MusicPlaylistItem Name="" ID="{3D714E1E-44AE-453C-AF3E-240D65BDBEDE}" ShortID="365830903">
 															<PropertyList>
 																<Property Name="LoopCount" Type="int16" Value="0"/>
-																<Property Name="PlayMode" Type="int16" Value="1"/>
 															</PropertyList>
 															<ChildrenList>
 																<MusicPlaylistItem Name="" ID="{3B653D2F-0B4F-44CF-9795-59B073414FCF}" ShortID="622297582">
@@ -7545,6 +7544,9 @@
 															</PropertyList>
 															<ChildrenList>
 																<MusicTransition Name="Transition" ID="{929A419F-B85E-4C2C-92BD-76D88A03A22D}">
+																	<PropertyList>
+																		<Property Name="PlayDestinationPreEntry" Type="bool" Value="False"/>
+																	</PropertyList>
 																	<TransitionInfo/>
 																</MusicTransition>
 															</ChildrenList>
@@ -7580,13 +7582,13 @@
 															</PropertyList>
 															<ReferenceList>
 																<Reference Name="DefaultSwitchOrState">
-																	<ObjectRef Name="Phase_1" ID="{1998EDF1-EEC4-4C03-9EEF-713E0BF18FC1}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																	<ObjectRef Name="Phase_2" ID="{DEDE47E0-6B05-4D87-869B-168D932ADAE7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="OutputBus">
 																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
 																</Reference>
 																<Reference Name="SwitchGroupOrStateGroup">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																	<ObjectRef Name="LevelPhase" ID="{5A3A131D-2992-4DC6-8965-ABC121062022}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="TransitionRoot">
 																	<Custom>
@@ -7596,7 +7598,31 @@
 																			</PropertyList>
 																			<ChildrenList>
 																				<MusicTransition Name="Transition" ID="{DF0616DB-E0AC-4A9B-8DC2-CB96E22F18BE}">
-																					<TransitionInfo/>
+																					<PropertyList>
+																						<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+																						<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+																						<Property Name="ExitSourceAt" Type="int16" Value="5"/>
+																					</PropertyList>
+																					<TransitionInfo>
+																						<SourceFadeOut>
+																							<MusicFade Name="Source Fade-out" ID="{A69210EB-67D2-4D17-BBDF-D0F302E9AB6D}">
+																								<PropertyList>
+																									<Property Name="FadeCurve" Type="int16" Value="3"/>
+																									<Property Name="FadeTime" Type="Real64" Value="1.2"/>
+																									<Property Name="FadeType" Type="int16" Value="1"/>
+																								</PropertyList>
+																							</MusicFade>
+																						</SourceFadeOut>
+																						<DestinationFadeIn>
+																							<MusicFade Name="Destination Fade-in" ID="{FA6279EA-D445-443D-9109-DE38179A5F8D}">
+																								<PropertyList>
+																									<Property Name="FadeCurve" Type="int16" Value="5"/>
+																									<Property Name="FadeOffset" Type="Real64" Value="-0.8"/>
+																									<Property Name="FadeTime" Type="Real64" Value="0.8"/>
+																								</PropertyList>
+																							</MusicFade>
+																						</DestinationFadeIn>
+																					</TransitionInfo>
 																				</MusicTransition>
 																			</ChildrenList>
 																			<TransitionInfo/>
@@ -7605,14 +7631,14 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="music_lvl2_komp_phase_2" ID="{C030993B-B0C2-4A08-860A-0E0C5A9271E3}">
+																<AudioFileSource Name="music_lvl2_komp_phase_2" ID="{DE320390-7F78-4E06-9B15-F048F64CBED2}">
 																	<Language>SFX</Language>
 																	<AudioFile>music_lvl2_komp_phase_2.wav</AudioFile>
 																	<MediaIDList>
 																		<MediaID ID="132421368"/>
 																	</MediaIDList>
 																</AudioFileSource>
-																<AudioFileSource Name="music_lvl2_komp_phase_3" ID="{920F6D50-5C89-496F-B3C6-A1CCE1A12E7B}">
+																<AudioFileSource Name="music_lvl2_komp_phase_3" ID="{28DDB81B-94F6-48C6-B3B4-C8F2CC776BA7}">
 																	<Language>SFX</Language>
 																	<AudioFile>music_lvl2_komp_phase_3.wav</AudioFile>
 																	<MediaIDList>
@@ -7625,40 +7651,47 @@
 																	<MusicTrackSequence Name="" ID="{E4D3C567-B511-45AB-8B5D-256DB7D404FB}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="music_lvl2_komp_phase_2" ID="{F2DA2830-1773-43E8-8D62-FD2C0B769D35}">
+																				<MusicClip Name="music_lvl2_komp_phase_2" ID="{389018DD-A124-4C6D-B371-A35AF07E6165}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1348.90499298602"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2636.4961226545"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="1117.66739348688"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="5702.23402330557"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="music_lvl2_komp_phase_2" ID="{C030993B-B0C2-4A08-860A-0E0C5A9271E3}"/>
+																					<AudioSourceRef Name="music_lvl2_komp_phase_2" ID="{DE320390-7F78-4E06-9B15-F048F64CBED2}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
 																		<ReferenceList>
 																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_2" ID="{A7C74631-6448-4960-808E-F38B55EBF5C7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																				<ObjectRef Name="Phase_2" ID="{DEDE47E0-6B05-4D87-869B-168D932ADAE7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																			</Reference>
 																		</ReferenceList>
 																	</MusicTrackSequence>
 																	<MusicTrackSequence Name="" ID="{4FBF8031-49AB-433D-9300-F2545CA0704E}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="music_lvl2_komp_phase_3" ID="{82FC06C1-8156-401A-B46F-78324C48CB38}">
+																				<MusicClip Name="music_lvl2_komp_phase_3" ID="{303E4419-2A8C-4E6E-8D84-7DDB50B931AE}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1226.27726635093"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2575.18225933696"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="914.455140125632"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="5609.02823961864"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="music_lvl2_komp_phase_3" ID="{920F6D50-5C89-496F-B3C6-A1CCE1A12E7B}"/>
+																					<AudioSourceRef Name="music_lvl2_komp_phase_3" ID="{28DDB81B-94F6-48C6-B3B4-C8F2CC776BA7}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
 																		<ReferenceList>
 																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																				<ObjectRef Name="Phase_3" ID="{08705478-DD0C-4493-B003-C1D609AF0DD8}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																			</Reference>
+																		</ReferenceList>
+																	</MusicTrackSequence>
+																	<MusicTrackSequence Name="" ID="{83B88302-1729-42C6-B661-C8858823495E}">
+																		<ReferenceList>
+																			<Reference Name="TrackSequenceSwitch">
+																				<ObjectRef Name="Phase_1" ID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																			</Reference>
 																		</ReferenceList>
 																	</MusicTrackSequence>
@@ -7671,13 +7704,13 @@
 															</PropertyList>
 															<ReferenceList>
 																<Reference Name="DefaultSwitchOrState">
-																	<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																	<ObjectRef Name="Phase_3" ID="{08705478-DD0C-4493-B003-C1D609AF0DD8}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="OutputBus">
 																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
 																</Reference>
 																<Reference Name="SwitchGroupOrStateGroup">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																	<ObjectRef Name="LevelPhase" ID="{5A3A131D-2992-4DC6-8965-ABC121062022}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="TransitionRoot">
 																	<Custom>
@@ -7687,7 +7720,31 @@
 																			</PropertyList>
 																			<ChildrenList>
 																				<MusicTransition Name="Transition" ID="{B4B063C7-AE32-4D21-96FC-4038A314A7B9}">
-																					<TransitionInfo/>
+																					<PropertyList>
+																						<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+																						<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+																						<Property Name="ExitSourceAt" Type="int16" Value="5"/>
+																					</PropertyList>
+																					<TransitionInfo>
+																						<SourceFadeOut>
+																							<MusicFade Name="Source Fade-out" ID="{C74EF028-D376-4E56-B679-BD16048B7EC4}">
+																								<PropertyList>
+																									<Property Name="FadeCurve" Type="int16" Value="3"/>
+																									<Property Name="FadeTime" Type="Real64" Value="0.8"/>
+																									<Property Name="FadeType" Type="int16" Value="1"/>
+																								</PropertyList>
+																							</MusicFade>
+																						</SourceFadeOut>
+																						<DestinationFadeIn>
+																							<MusicFade Name="Destination Fade-in" ID="{9F707970-A3E8-4F41-A90A-7A82B009162D}">
+																								<PropertyList>
+																									<Property Name="FadeCurve" Type="int16" Value="5"/>
+																									<Property Name="FadeOffset" Type="Real64" Value="-0.8"/>
+																									<Property Name="FadeTime" Type="Real64" Value="0.8"/>
+																								</PropertyList>
+																							</MusicFade>
+																						</DestinationFadeIn>
+																					</TransitionInfo>
 																				</MusicTransition>
 																			</ChildrenList>
 																			<TransitionInfo/>
@@ -7696,11 +7753,11 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="music_lvl2_horror_phase_3" ID="{9C339CDF-7B37-4C8C-8325-F7066A2360F3}">
+																<AudioFileSource Name="lvl2_horror_phase_3" ID="{25FC7345-6553-4695-A5CC-6C300B6F1696}">
 																	<Language>SFX</Language>
-																	<AudioFile>music_lvl2_horror_phase_3.wav</AudioFile>
+																	<AudioFile>lvl2_horror_phase_3.wav</AudioFile>
 																	<MediaIDList>
-																		<MediaID ID="607057949"/>
+																		<MediaID ID="158977092"/>
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
@@ -7709,20 +7766,34 @@
 																	<MusicTrackSequence Name="" ID="{35A75875-D58C-4D7D-8E1C-CBE6129073D8}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="music_lvl2_horror_phase_3" ID="{10626DAD-CDDC-4EED-A016-D252393B25ED}">
+																				<MusicClip Name="lvl2_horror_phase_3" ID="{88BF5FA8-4991-4514-8AA4-1106C0B37045}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1287.59112966848"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2575.18225933696"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="1469.40024710215"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="5642.75677523414"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="music_lvl2_horror_phase_3" ID="{9C339CDF-7B37-4C8C-8325-F7066A2360F3}"/>
+																					<AudioSourceRef Name="lvl2_horror_phase_3" ID="{25FC7345-6553-4695-A5CC-6C300B6F1696}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
 																		<ReferenceList>
 																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																				<ObjectRef Name="Phase_3" ID="{08705478-DD0C-4493-B003-C1D609AF0DD8}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																			</Reference>
+																		</ReferenceList>
+																	</MusicTrackSequence>
+																	<MusicTrackSequence Name="" ID="{373E98C3-BBD8-4E57-9754-E693B77BF577}">
+																		<ReferenceList>
+																			<Reference Name="TrackSequenceSwitch">
+																				<ObjectRef Name="Phase_1" ID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																			</Reference>
+																		</ReferenceList>
+																	</MusicTrackSequence>
+																	<MusicTrackSequence Name="" ID="{6AE5ED9E-435D-43B1-BC0C-5AE8E9F29441}">
+																		<ReferenceList>
+																			<Reference Name="TrackSequenceSwitch">
+																				<ObjectRef Name="Phase_2" ID="{DEDE47E0-6B05-4D87-869B-168D932ADAE7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																			</Reference>
 																		</ReferenceList>
 																	</MusicTrackSequence>
@@ -7749,25 +7820,25 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="lvl2_bells_pad_01" ID="{85E144A3-0E99-45AF-A0BB-58BDE58FE628}">
+																<AudioFileSource Name="lvl2_bells_pad_01" ID="{8BFD7F95-0D51-4C5A-8181-A583F34F4969}">
 																	<Language>SFX</Language>
 																	<AudioFile>lvl2_bells_pad_01.wav</AudioFile>
 																	<MediaIDList>
 																		<MediaID ID="622920933"/>
 																	</MediaIDList>
 																</AudioFileSource>
-																<AudioFileSource Name="lvl2_bells_pad_04" ID="{38A24BE9-1B0D-4454-B8B6-CF3E396F43F0}">
-																	<Language>SFX</Language>
-																	<AudioFile>lvl2_bells_pad_03.wav</AudioFile>
-																	<MediaIDList>
-																		<MediaID ID="251761951"/>
-																	</MediaIDList>
-																</AudioFileSource>
-																<AudioFileSource Name="lvl2_bells_pad_05" ID="{25EC7CF1-DFC4-4FA9-9E6B-F6716E035B23}">
+																<AudioFileSource Name="lvl2_bells_pad_02" ID="{709330DC-9CC9-4212-8CE0-2C8BAC0AEE1E}">
 																	<Language>SFX</Language>
 																	<AudioFile>lvl2_bells_pad_02.wav</AudioFile>
 																	<MediaIDList>
 																		<MediaID ID="627406204"/>
+																	</MediaIDList>
+																</AudioFileSource>
+																<AudioFileSource Name="lvl2_bells_pad_03" ID="{D9D539F5-CC98-443E-8733-271322ADC271}">
+																	<Language>SFX</Language>
+																	<AudioFile>lvl2_bells_pad_03.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="251761951"/>
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
@@ -7776,14 +7847,14 @@
 																	<MusicTrackSequence Name="" ID="{122FE74A-1009-4CF6-94C6-2D62AF55485F}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="lvl2_bells_pad_01" ID="{B5E297B9-78B6-45D8-8F6F-3B01517B499B}">
+																				<MusicClip Name="lvl2_bells_pad_01" ID="{E11E43A8-53E3-4A54-A14C-F75B74578EFE}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1226.27726635093"/>
-																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="1498.33985190354"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="5565.08411212319"/>
+																						<Property Name="PlayAt" Type="Real64" Value="4978.70020735068"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="lvl2_bells_pad_01" ID="{85E144A3-0E99-45AF-A0BB-58BDE58FE628}"/>
+																					<AudioSourceRef Name="lvl2_bells_pad_01" ID="{8BFD7F95-0D51-4C5A-8181-A583F34F4969}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -7791,14 +7862,14 @@
 																	<MusicTrackSequence Name="" ID="{06E8EE21-4BA7-4057-AE07-92D9FA0194BE}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="lvl2_bells_pad_05" ID="{CC650B8D-7A76-4911-A729-A002F82F2088}">
+																				<MusicClip Name="lvl2_bells_pad_02" ID="{8E2B8DE6-1D90-4ECC-9CCA-4FA1AD94C18B}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1287.59112966848"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2628.77442273535"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="1257.53523284761"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2678.7069761256"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="lvl2_bells_pad_05" ID="{25EC7CF1-DFC4-4FA9-9E6B-F6716E035B23}"/>
+																					<AudioSourceRef Name="lvl2_bells_pad_02" ID="{709330DC-9CC9-4212-8CE0-2C8BAC0AEE1E}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -7806,14 +7877,14 @@
 																	<MusicTrackSequence Name="" ID="{9C51064D-D674-4A41-9930-C05A35BB111E}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="lvl2_bells_pad_04" ID="{52DCE40E-411A-4FB9-B61F-CCCDE2F0F782}">
+																				<MusicClip Name="lvl2_bells_pad_03" ID="{F9DF5789-9281-4A54-A05C-925317654A15}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1287.59112966848"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2557.72646536413"/>
-																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="1364.55950798358"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2771.07618219889"/>
+																						<Property Name="PlayAt" Type="Real64" Value="4998.27155361457"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="lvl2_bells_pad_04" ID="{38A24BE9-1B0D-4454-B8B6-CF3E396F43F0}"/>
+																					<AudioSourceRef Name="lvl2_bells_pad_03" ID="{D9D539F5-CC98-443E-8733-271322ADC271}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -7841,21 +7912,21 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="lvl2_violin_pad_01" ID="{AC904F2B-CF16-462A-A7C4-81D0074CABE0}">
+																<AudioFileSource Name="lvl2_violin_pad_01" ID="{E7958AC6-CAC6-44DA-A4B2-4779C24E75AA}">
 																	<Language>SFX</Language>
 																	<AudioFile>lvl2_violin_pad_01.wav</AudioFile>
 																	<MediaIDList>
 																		<MediaID ID="46055768"/>
 																	</MediaIDList>
 																</AudioFileSource>
-																<AudioFileSource Name="lvl2_violin_pad_02" ID="{64B62E4D-E8D7-48E3-93EC-9F905E18E529}">
+																<AudioFileSource Name="lvl2_violin_pad_02" ID="{F63B1A5C-745B-4F80-A6D3-53283CC4F95B}">
 																	<Language>SFX</Language>
 																	<AudioFile>lvl2_violin_pad_02.wav</AudioFile>
 																	<MediaIDList>
 																		<MediaID ID="696946437"/>
 																	</MediaIDList>
 																</AudioFileSource>
-																<AudioFileSource Name="lvl2_violin_pad_03" ID="{A852A90E-4E65-47B8-AE33-AA11B424B926}">
+																<AudioFileSource Name="lvl2_violin_pad_03" ID="{6C5AD355-EDCD-4C03-B9C1-DC7D8A1B7260}">
 																	<Language>SFX</Language>
 																	<AudioFile>lvl2_violin_pad_03.wav</AudioFile>
 																	<MediaIDList>
@@ -7868,14 +7939,14 @@
 																	<MusicTrackSequence Name="" ID="{A49ACEBF-4D52-4750-9B13-66211F441F38}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="lvl2_violin_pad_01" ID="{93FF22F6-A476-4163-B53B-DDF1FA1BFB9E}">
+																				<MusicClip Name="lvl2_violin_pad_01" ID="{F9BCDE74-E637-4F41-B843-B8A0213E570E}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1287.59112966848"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2557.72646536412"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="1200.79967895286"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2955.81459434549"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="lvl2_violin_pad_01" ID="{AC904F2B-CF16-462A-A7C4-81D0074CABE0}"/>
+																					<AudioSourceRef Name="lvl2_violin_pad_01" ID="{E7958AC6-CAC6-44DA-A4B2-4779C24E75AA}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -7883,14 +7954,14 @@
 																	<MusicTrackSequence Name="" ID="{1D35C077-5B65-42E6-83A4-A192FA757B17}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="lvl2_violin_pad_02" ID="{10DCA7D5-B6C2-44E7-9D94-3E028FEC6FB2}">
+																				<MusicClip Name="lvl2_violin_pad_02" ID="{585F31AA-B258-4A5A-9AD2-4C6BC2132323}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1287.59112966848"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2486.67850799288"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="923.692060732965"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2446.36173210559"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="lvl2_violin_pad_02" ID="{64B62E4D-E8D7-48E3-93EC-9F905E18E529}"/>
+																					<AudioSourceRef Name="lvl2_violin_pad_02" ID="{F63B1A5C-745B-4F80-A6D3-53283CC4F95B}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -7898,14 +7969,14 @@
 																	<MusicTrackSequence Name="" ID="{257AED15-051E-4D10-9C87-FE733FAE9A1A}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="lvl2_violin_pad_03" ID="{34D4340E-0536-4482-AD90-625B74A207B9}">
+																				<MusicClip Name="lvl2_violin_pad_03" ID="{FE752565-718B-4A10-AF94-CDB683352AAF}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1410.21885630357"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2270.18410436535"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="923.692060732965"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2553.85008909477"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="lvl2_violin_pad_03" ID="{A852A90E-4E65-47B8-AE33-AA11B424B926}"/>
+																					<AudioSourceRef Name="lvl2_violin_pad_03" ID="{6C5AD355-EDCD-4C03-B9C1-DC7D8A1B7260}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -7933,21 +8004,21 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="lvl2_ethiopian_pad_01" ID="{5416A4A6-6930-4AF9-B113-9057393FBE78}">
+																<AudioFileSource Name="lvl2_ethiopian_pad_01" ID="{9D553287-88E2-490C-9152-18FF12B710B0}">
 																	<Language>SFX</Language>
 																	<AudioFile>lvl2_ethiopian_pad_01.wav</AudioFile>
 																	<MediaIDList>
 																		<MediaID ID="702160197"/>
 																	</MediaIDList>
 																</AudioFileSource>
-																<AudioFileSource Name="lvl2_ethiopian_pad_02" ID="{2FF631B7-26EB-427D-81D1-CA441F03BE16}">
+																<AudioFileSource Name="lvl2_ethiopian_pad_02" ID="{C8685A32-C425-40EF-8C12-A3C9FFBCF70E}">
 																	<Language>SFX</Language>
 																	<AudioFile>lvl2_ethiopian_pad_02.wav</AudioFile>
 																	<MediaIDList>
 																		<MediaID ID="496961361"/>
 																	</MediaIDList>
 																</AudioFileSource>
-																<AudioFileSource Name="lvl2_ethiopian_pad_03" ID="{1A973A31-23EF-4FD5-ADC1-B12091B14847}">
+																<AudioFileSource Name="lvl2_ethiopian_pad_03" ID="{0F1D47AB-FC0C-4417-9F5B-6757EE388E4F}">
 																	<Language>SFX</Language>
 																	<AudioFile>lvl2_ethiopian_pad_03.wav</AudioFile>
 																	<MediaIDList>
@@ -7960,14 +8031,14 @@
 																	<MusicTrackSequence Name="" ID="{420EAE59-50EC-46FB-BD7C-188AF7D39EAD}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="lvl2_ethiopian_pad_01" ID="{A9EE443B-C687-4D01-AD8F-7FEACB9CD68B}">
+																				<MusicClip Name="lvl2_ethiopian_pad_01" ID="{367203E3-5EFB-4766-9929-F33A5F323B0B}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1410.21885630357"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2389.66747827931"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="1016.06126680626"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2520.53787654971"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="lvl2_ethiopian_pad_01" ID="{5416A4A6-6930-4AF9-B113-9057393FBE78}"/>
+																					<AudioSourceRef Name="lvl2_ethiopian_pad_01" ID="{9D553287-88E2-490C-9152-18FF12B710B0}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -7975,14 +8046,14 @@
 																	<MusicTrackSequence Name="" ID="{2B7EC05E-4F65-440B-80B8-948D9A5FC6A9}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="lvl2_ethiopian_pad_02" ID="{CA3D0DBA-F993-4FD6-9900-1A61794D3A52}">
+																				<MusicClip Name="lvl2_ethiopian_pad_02" ID="{94CB5C12-531B-4DCA-A35D-975950DF7A34}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1348.90499298602"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2389.66747827932"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="923.692060732965"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2574.55864470771"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="lvl2_ethiopian_pad_02" ID="{2FF631B7-26EB-427D-81D1-CA441F03BE16}"/>
+																					<AudioSourceRef Name="lvl2_ethiopian_pad_02" ID="{C8685A32-C425-40EF-8C12-A3C9FFBCF70E}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -7990,14 +8061,14 @@
 																	<MusicTrackSequence Name="" ID="{0DEAB460-BE1E-47E6-A57A-C52B0D30FFB5}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="lvl2_ethiopian_pad_03" ID="{E976C431-5D11-4122-9D8F-7509698B6ECD}">
+																				<MusicClip Name="lvl2_ethiopian_pad_03" ID="{5EDCE5DF-79DC-484A-B1A6-2468DA589457}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInDuration" Type="Real64" Value="1348.90499298602"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2389.66747827932"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="1016.06126680626"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2724.30959412093"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="lvl2_ethiopian_pad_03" ID="{1A973A31-23EF-4FD5-ADC1-B12091B14847}"/>
+																					<AudioSourceRef Name="lvl2_ethiopian_pad_03" ID="{0F1D47AB-FC0C-4417-9F5B-6757EE388E4F}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -8042,7 +8113,7 @@
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
 																						<Property Name="FadeInDuration" Type="Real64" Value="1410.21885630357"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="2628.63422610725"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="2714.54235927222"/>
 																						<Property Name="PlayAt" Type="Real64" Value="5000"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="lvl2_music_steam" ID="{A159A5A3-2723-4FA1-91F3-3F962B546B39}"/>
@@ -8066,6 +8137,30 @@
 																<PropertyList>
 																	<Property Name="CueType" Type="int16" Value="1"/>
 																	<Property Name="TimeMs" Type="Real64" Value="52142.8571428571"/>
+																</PropertyList>
+															</MusicCue>
+															<MusicCue Name="" ID="{D0CF0B4B-7AE1-4111-8B2D-E035F030B6A3}">
+																<PropertyList>
+																	<Property Name="CueType" Type="int16" Value="2"/>
+																	<Property Name="TimeMs" Type="Real64" Value="12142.8571428571"/>
+																</PropertyList>
+															</MusicCue>
+															<MusicCue Name="" ID="{FC779BA2-0CDD-4C78-811A-E47AB975F312}">
+																<PropertyList>
+																	<Property Name="CueType" Type="int16" Value="2"/>
+																	<Property Name="TimeMs" Type="Real64" Value="23571.4285714286"/>
+																</PropertyList>
+															</MusicCue>
+															<MusicCue Name="" ID="{A49445A9-0B53-4E02-9965-BA3845768A07}">
+																<PropertyList>
+																	<Property Name="CueType" Type="int16" Value="2"/>
+																	<Property Name="TimeMs" Type="Real64" Value="35000"/>
+																</PropertyList>
+															</MusicCue>
+															<MusicCue Name="" ID="{C5F39754-C5A7-4543-9B87-189DC891AC8D}">
+																<PropertyList>
+																	<Property Name="CueType" Type="int16" Value="2"/>
+																	<Property Name="TimeMs" Type="Real64" Value="46428.5714285714"/>
 																</PropertyList>
 															</MusicCue>
 														</ObjectList>
@@ -8322,14 +8417,8 @@
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 																</Reference>
-																<Reference Name="DefaultSwitchOrState">
-																	<ObjectRef Name="Phase_1" ID="{1998EDF1-EEC4-4C03-9EEF-713E0BF18FC1}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
 																<Reference Name="OutputBus">
 																	<ObjectRef Name="Music_Bus" ID="{5E49B1A1-CEE3-4513-815D-D638D6D9580F}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-																</Reference>
-																<Reference Name="SwitchGroupOrStateGroup">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="TransitionRoot">
 																	<Custom>
@@ -8419,11 +8508,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_1" ID="{1998EDF1-EEC4-4C03-9EEF-713E0BF18FC1}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																	<MusicTrackSequence Name="" ID="{5F4912B1-4846-4EE8-A575-4436506B8695}">
 																		<ObjectLists>
@@ -8439,11 +8524,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_2" ID="{A7C74631-6448-4960-808E-F38B55EBF5C7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>
@@ -8672,14 +8753,8 @@
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 																</Reference>
-																<Reference Name="DefaultSwitchOrState">
-																	<ObjectRef Name="Phase_1" ID="{1998EDF1-EEC4-4C03-9EEF-713E0BF18FC1}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
 																<Reference Name="OutputBus">
 																	<ObjectRef Name="Music_Bus" ID="{5E49B1A1-CEE3-4513-815D-D638D6D9580F}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-																</Reference>
-																<Reference Name="SwitchGroupOrStateGroup">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="TransitionRoot">
 																	<Custom>
@@ -8769,11 +8844,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_1" ID="{1998EDF1-EEC4-4C03-9EEF-713E0BF18FC1}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																	<MusicTrackSequence Name="" ID="{F1F6622F-ACE8-4700-9102-46B067CEF87E}">
 																		<ObjectLists>
@@ -8849,11 +8920,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_2" ID="{A7C74631-6448-4960-808E-F38B55EBF5C7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>
@@ -8876,14 +8943,8 @@
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 																</Reference>
-																<Reference Name="DefaultSwitchOrState">
-																	<ObjectRef Name="Phase_2" ID="{A7C74631-6448-4960-808E-F38B55EBF5C7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
 																<Reference Name="OutputBus">
 																	<ObjectRef Name="Music_Bus" ID="{5E49B1A1-CEE3-4513-815D-D638D6D9580F}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-																</Reference>
-																<Reference Name="SwitchGroupOrStateGroup">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="TransitionRoot">
 																	<Custom>
@@ -8973,11 +9034,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_2" ID="{A7C74631-6448-4960-808E-F38B55EBF5C7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																	<MusicTrackSequence Name="" ID="{423915D3-5C68-4F97-9D8F-28D496E53F95}">
 																		<ObjectLists>
@@ -8993,11 +9050,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>
@@ -9020,14 +9073,8 @@
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 																</Reference>
-																<Reference Name="DefaultSwitchOrState">
-																	<ObjectRef Name="Phase_2" ID="{A7C74631-6448-4960-808E-F38B55EBF5C7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
 																<Reference Name="OutputBus">
 																	<ObjectRef Name="Music_Bus" ID="{5E49B1A1-CEE3-4513-815D-D638D6D9580F}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-																</Reference>
-																<Reference Name="SwitchGroupOrStateGroup">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="TransitionRoot">
 																	<Custom>
@@ -9100,11 +9147,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_2" ID="{A7C74631-6448-4960-808E-F38B55EBF5C7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																	<MusicTrackSequence Name="" ID="{950B25CA-227D-4D81-93D9-44B378D8AA09}">
 																		<ObjectLists>
@@ -9120,11 +9163,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>
@@ -9147,14 +9186,8 @@
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 																</Reference>
-																<Reference Name="DefaultSwitchOrState">
-																	<ObjectRef Name="Phase_2" ID="{A7C74631-6448-4960-808E-F38B55EBF5C7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
 																<Reference Name="OutputBus">
 																	<ObjectRef Name="Music_Bus" ID="{5E49B1A1-CEE3-4513-815D-D638D6D9580F}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-																</Reference>
-																<Reference Name="SwitchGroupOrStateGroup">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="TransitionRoot">
 																	<Custom>
@@ -9244,11 +9277,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_2" ID="{A7C74631-6448-4960-808E-F38B55EBF5C7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																	<MusicTrackSequence Name="" ID="{3D029F25-FFF7-46C0-A206-593223E8C94C}">
 																		<ObjectLists>
@@ -9264,11 +9293,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>
@@ -9356,14 +9381,8 @@
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 																</Reference>
-																<Reference Name="DefaultSwitchOrState">
-																	<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
 																<Reference Name="OutputBus">
 																	<ObjectRef Name="Music_Bus" ID="{5E49B1A1-CEE3-4513-815D-D638D6D9580F}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-																</Reference>
-																<Reference Name="SwitchGroupOrStateGroup">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="TransitionRoot">
 																	<Custom>
@@ -9445,11 +9464,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>
@@ -9472,14 +9487,8 @@
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 																</Reference>
-																<Reference Name="DefaultSwitchOrState">
-																	<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
 																<Reference Name="OutputBus">
 																	<ObjectRef Name="Music_Bus" ID="{5E49B1A1-CEE3-4513-815D-D638D6D9580F}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-																</Reference>
-																<Reference Name="SwitchGroupOrStateGroup">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="TransitionRoot">
 																	<Custom>
@@ -9569,11 +9578,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>
@@ -9596,14 +9601,8 @@
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 																</Reference>
-																<Reference Name="DefaultSwitchOrState">
-																	<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
 																<Reference Name="OutputBus">
 																	<ObjectRef Name="Music_Bus" ID="{5E49B1A1-CEE3-4513-815D-D638D6D9580F}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
-																</Reference>
-																<Reference Name="SwitchGroupOrStateGroup">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 																<Reference Name="TransitionRoot">
 																	<Custom>
@@ -9667,11 +9666,7 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList>
-																			<Reference Name="TrackSequenceSwitch">
-																				<ObjectRef Name="Phase_3" ID="{70B60F14-35EC-446F-B8C1-65062F980D11}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																			</Reference>
-																		</ReferenceList>
+																		<ReferenceList/>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>
@@ -9820,6 +9815,14 @@
 																	<Property Name="TimeMs" Type="Real64" Value="76634.583471623"/>
 																</PropertyList>
 															</MusicCue>
+														</ObjectList>
+														<ObjectList Name="RTPC">
+															<RTPC Name="" ID="{F848C4A9-FDFB-4BD9-9DD9-EB8A9FD8A54A}" ShortID="58851169">
+																<PropertyList>
+																	<Property Name="PropertyName" Type="string" Value="Volume"/>
+																</PropertyList>
+																<ReferenceList/>
+															</RTPC>
 														</ObjectList>
 													</ObjectLists>
 												</MusicSegment>
@@ -17207,13 +17210,6 @@
 													</Reference>
 												</ReferenceList>
 											</PluginInnerObject>
-											<PluginInnerObject Name="" ID="{44ABAB37-C6D8-423B-9755-5F213C553471}" PluginName="MusicArgumentsSlot" CompanyID="0" PluginID="89">
-												<ReferenceList>
-													<Reference Name="Argument">
-														<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-													</Reference>
-												</ReferenceList>
-											</PluginInnerObject>
 											<PluginInnerObject Name="" ID="{B8390168-2EC7-4203-99F3-09ACD5ED8A48}" PluginName="MusicArgumentsSlot" CompanyID="0" PluginID="89">
 												<ReferenceList>
 													<Reference Name="Argument">
@@ -17242,13 +17238,6 @@
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
 																	<ObjectRef Name="BossState" ID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
-															</ReferenceList>
-														</PluginInnerObject>
-														<PluginInnerObject Name="" ID="{2A115046-DC32-4EEB-8275-05AE73E64C3E}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
-															<ReferenceList>
-																<Reference Name="EntryPathObject">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
@@ -17284,13 +17273,6 @@
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
-														<PluginInnerObject Name="" ID="{239F9E73-0D9A-4F35-BD04-0BE20D76EBAC}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
-															<ReferenceList>
-																<Reference Name="EntryPathObject">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
-															</ReferenceList>
-														</PluginInnerObject>
 														<PluginInnerObject Name="" ID="{9BC11B3D-38AC-44B4-AD1C-8D993F248E2B}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
@@ -17320,13 +17302,6 @@
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
 																	<ObjectRef Name="BossState" ID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
-															</ReferenceList>
-														</PluginInnerObject>
-														<PluginInnerObject Name="" ID="{D06AD616-A248-4E73-9F80-4EBE23DC1961}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
-															<ReferenceList>
-																<Reference Name="EntryPathObject">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
@@ -17362,13 +17337,6 @@
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
-														<PluginInnerObject Name="" ID="{34955FB1-017C-488E-BF61-7E74AB9E6C74}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
-															<ReferenceList>
-																<Reference Name="EntryPathObject">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
-															</ReferenceList>
-														</PluginInnerObject>
 														<PluginInnerObject Name="" ID="{22A6119D-4391-4DBE-A98A-AF2168169171}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
@@ -17398,13 +17366,6 @@
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
 																	<ObjectRef Name="BossState" ID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
-															</ReferenceList>
-														</PluginInnerObject>
-														<PluginInnerObject Name="" ID="{448F6AB1-B2D8-4474-84AD-BEBF969123A6}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
-															<ReferenceList>
-																<Reference Name="EntryPathObject">
-																	<ObjectRef Name="LevelPhase" ID="{DA49674B-CBE6-4311-82A8-C4C6B1C380EB}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
