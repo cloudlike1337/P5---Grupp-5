@@ -54,6 +54,14 @@
 							<Position X="2" Y="2"/>
 						</Module>
 						<Module>
+							<ObjectRef Name="SFX_Player_Ranged_Attack" ID="{C9ED12D1-15FF-4945-B503-945C188BA927}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<Position X="2" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_Cleave_Ability" ID="{A9405122-DF1A-46FE-89B5-492D73578E2D}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<Position X="2" Y="4"/>
+						</Module>
+						<Module>
 							<ObjectRef Name="Set_Music_To_LevelOne" ID="{B2719B54-351D-4FD8-AFFB-C84AE0D97779}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="3" Y="0"/>
 						</Module>
@@ -66,12 +74,28 @@
 							<Position X="3" Y="2"/>
 						</Module>
 						<Module>
+							<ObjectRef Name="SFX_Player_Melee_Attack" ID="{8D804B4B-263E-479D-9A86-04631C6CA264}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<Position X="3" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_Use_Ultimate" ID="{2AD3403C-7F48-47DA-96D2-02FA3E63939B}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<Position X="3" Y="4"/>
+						</Module>
+						<Module>
 							<ObjectRef Name="Set_Music_To_LevelTwo" ID="{E06E6279-2809-471A-9694-24EA1FC3C79C}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="4" Y="0"/>
 						</Module>
 						<Module>
 							<ObjectRef Name="Set_Music_To_Boss_Defeated" ID="{A1881D00-C23F-479B-B41B-E6D752FFF1EF}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="4" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_Vine_Ability" ID="{50D7243A-44D0-4BB9-92C3-2B2EFD6AC240}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<Position X="4" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Barrel_Break" ID="{397E2054-F81F-41DE-A9F3-1C69913F2D4B}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
+							<Position X="4" Y="4"/>
 						</Module>
 					</ModuleList>
 				</SoundcasterSession>
