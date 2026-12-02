@@ -3,7 +3,7 @@
   "Project": {
    "Name": "P5 - Grupp 5",
    "GUID": "{295CF70B-46C8-45C1-87C5-87F6AF49EE77}",
-   "Generator": "2025.1.10.9233"
+   "Generator": "2025.1.12.9287"
   },
   "CacheRoot": "../.cache",
   "Platforms": [
@@ -31,6 +31,6 @@
     "UseAsStandIn": "true"
    }
   ],
-  "FileHash": "{6826CB8B-F18C-0753-E223-30ACBC5E3DF5}"
+  "FileHash": "{68D496CD-64ED-D215-F4C3-FD534F65B971}"
  }
 }

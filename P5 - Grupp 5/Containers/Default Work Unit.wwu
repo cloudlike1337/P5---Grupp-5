@@ -9818,7 +9818,7 @@
 											<ChildrenList>
 												<MusicSegment Name="Boss_Defeated" ID="{498A8F51-4B48-47B4-942C-73DD4775EFE1}" ShortID="26864274">
 													<PropertyList>
-														<Property Name="EndPosition" Type="Real64" Value="8869.55163043478"/>
+														<Property Name="EndPosition" Type="Real64" Value="28000.0088731145"/>
 														<Property Name="MaxSoundPerInstance" Type="int16">
 															<ValueList>
 																<Value>1</Value>
@@ -9852,11 +9852,11 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="TGA_Swamp_Boss_3_Outro_Test" ID="{2CC94114-24FE-4FE8-A9C1-63D7F0F8CD45}">
+																<AudioFileSource Name="TGA_Swamp_Boss_3_Death_v3_115bpm_4_4" ID="{FE0E4481-F648-4960-A865-D6C45C8559BD}">
 																	<Language>SFX</Language>
-																	<AudioFile>TGA_Swamp_Boss_3_Outro_Test.wav</AudioFile>
+																	<AudioFile>TGA_Swamp_Boss_3_Death_v3_115bpm_4_4.wav</AudioFile>
 																	<MediaIDList>
-																		<MediaID ID="220026006"/>
+																		<MediaID ID="106054130"/>
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
@@ -9865,13 +9865,13 @@
 																	<MusicTrackSequence Name="" ID="{1F8BBA02-7B5B-4073-AE5C-E19A6C71F932}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="TGA_Swamp_Boss_3_Outro_Test" ID="{8E1D3330-0A14-4CB5-9CD2-45411F226F68}">
+																				<MusicClip Name="TGA_Swamp_Boss_3_Death_v3_115bpm_4_4" ID="{4461AEDE-AB8C-42B7-955C-E41D6C825AD3}">
 																					<PropertyList>
-																						<Property Name="EndTrimOffset" Type="Real64" Value="8347.8125"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="26956.5306122449"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="366.175406131765"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="581.350975973037"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="TGA_Swamp_Boss_3_Outro_Test" ID="{2CC94114-24FE-4FE8-A9C1-63D7F0F8CD45}"/>
+																					<AudioSourceRef Name="TGA_Swamp_Boss_3_Death_v3_115bpm_4_4" ID="{FE0E4481-F648-4960-A865-D6C45C8559BD}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -9886,7 +9886,7 @@
 															<MusicCue Name="Exit Cue" ID="{6A45B90E-DCB2-4E16-9D9C-B7D4653F6CB5}">
 																<PropertyList>
 																	<Property Name="CueType" Type="int16" Value="1"/>
-																	<Property Name="TimeMs" Type="Real64" Value="8347.82608695652"/>
+																	<Property Name="TimeMs" Type="Real64" Value="26608.6956521739"/>
 																</PropertyList>
 															</MusicCue>
 														</ObjectList>
@@ -11304,7 +11304,8 @@
 																		<ObjectList Name="Sequences">
 																			<MusicTrackSequence Name="" ID="{A0D392A0-3998-4F76-84D6-88BCEDA8D522}"/>
 																			<MusicTrackSequence Name="" ID="{257FAE39-901A-436A-B0EB-D15E4B3B49A6}"/>
-																			<MusicTrackSequence Name="" ID="{F668D9E3-53A3-4A89-BA72-9AD7932C5D1F}">
+																			<MusicTrackSequence Name="" ID="{F668D9E3-53A3-4A89-BA72-9AD7932C5D1F}"/>
+																			<MusicTrackSequence Name="" ID="{4C81AFC5-33E0-4BDF-B4C8-0DEBA46D3A8A}">
 																				<ObjectLists>
 																					<ObjectList Name="Clips">
 																						<MusicClip Name="Brass_Leads_115_bpm_4_4" ID="{B9979719-0A3F-4D11-8FE6-33733F57677F}">
@@ -11319,7 +11320,7 @@
 																					</ObjectList>
 																				</ObjectLists>
 																			</MusicTrackSequence>
-																			<MusicTrackSequence Name="" ID="{4C81AFC5-33E0-4BDF-B4C8-0DEBA46D3A8A}">
+																			<MusicTrackSequence Name="" ID="{262220F0-4F42-431D-A0EC-5185A76A328D}">
 																				<ObjectLists>
 																					<ObjectList Name="Clips">
 																						<MusicClip Name="Brass_Leads_115_bpm_4_4" ID="{81DA38A5-7AD5-44D6-B915-8AFC1B4EE7E7}">
@@ -11416,7 +11417,7 @@
 																		<Property Name="MusicTrackType" Type="int16" Value="1"/>
 																		<Property Name="Volume" Type="Real64">
 																			<ValueList>
-																				<Value>-3</Value>
+																				<Value>-2</Value>
 																			</ValueList>
 																		</Property>
 																	</PropertyList>
@@ -11506,7 +11507,7 @@
 																		<Property Name="MusicTrackType" Type="int16" Value="1"/>
 																		<Property Name="Volume" Type="Real64">
 																			<ValueList>
-																				<Value>-3</Value>
+																				<Value>-2</Value>
 																			</ValueList>
 																		</Property>
 																	</PropertyList>
@@ -11732,6 +11733,7 @@
 																				<Value>True</Value>
 																			</ValueList>
 																		</Property>
+																		<Property Name="MusicTrackType" Type="int16" Value="1"/>
 																		<Property Name="Volume" Type="Real64">
 																			<ValueList>
 																				<Value>2</Value>
@@ -11788,35 +11790,30 @@
 																		</Reference>
 																	</ReferenceList>
 																	<ChildrenList>
-																		<AudioFileSource Name="Komp_Kaos_Allt_Fas_1_115bpm_4_4" ID="{D966EDA3-14AF-4213-9B0A-41F4C7C38AD0}">
+																		<AudioFileSource Name="Komp_Kaos_Fas_1_Utan_Choir_115bpm_4_4_v2" ID="{A2D42ABC-0DC1-4495-AF39-2703A4CBE69B}">
 																			<Language>SFX</Language>
-																			<AudioFile>Komp_Kaos_Allt_Fas_1_115bpm_4_4.wav</AudioFile>
+																			<AudioFile>Komp_Kaos_Fas_1_Utan_Choir_115bpm_4_4_v2.wav</AudioFile>
 																			<MediaIDList>
-																				<MediaID ID="264384307"/>
+																				<MediaID ID="891085886"/>
 																			</MediaIDList>
 																		</AudioFileSource>
 																	</ChildrenList>
 																	<ObjectLists>
 																		<ObjectList Name="Sequences">
-																			<MusicTrackSequence Name="" ID="{6170923A-8777-46B9-9928-9377F5DB2E8C}">
+																			<MusicTrackSequence Name="" ID="{F2B17B5F-D838-428E-B1DB-90D53C829911}">
 																				<ObjectLists>
 																					<ObjectList Name="Clips">
-																						<MusicClip Name="Komp_Kaos_Allt_Fas_1_115bpm_4_4" ID="{01A59C91-EBA9-454D-BE01-16C8379538EB}">
+																						<MusicClip Name="Komp_Kaos_Fas_1_Utan_Choir_115bpm_4_4_v2" ID="{A365BB1F-8F2B-491A-9ED8-1741FB6150D7}">
 																							<PropertyList>
 																								<Property Name="EndTrimOffset" Type="Real64" Value="100173.922902494"/>
 																								<Property Name="FadeInMode" Type="int16" Value="0"/>
 																								<Property Name="FadeOutMode" Type="int16" Value="0"/>
 																								<Property Name="PlayAt" Type="Real64" Value="27135.1989695188"/>
 																							</PropertyList>
-																							<AudioSourceRef Name="Komp_Kaos_Allt_Fas_1_115bpm_4_4" ID="{D966EDA3-14AF-4213-9B0A-41F4C7C38AD0}"/>
+																							<AudioSourceRef Name="Komp_Kaos_Fas_1_Utan_Choir_115bpm_4_4_v2" ID="{A2D42ABC-0DC1-4495-AF39-2703A4CBE69B}"/>
 																						</MusicClip>
 																					</ObjectList>
 																				</ObjectLists>
-																				<ReferenceList>
-																					<Reference Name="TrackSequenceSwitch">
-																						<ObjectRef Name="Phase_1" ID="{014AC944-E9F0-4D83-B44A-C6C0D86769E7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																					</Reference>
-																				</ReferenceList>
 																			</MusicTrackSequence>
 																		</ObjectList>
 																	</ObjectLists>
@@ -12007,6 +12004,105 @@
 																								<Property Name="PlayAt" Type="Real64" Value="27135.1989695188"/>
 																							</PropertyList>
 																							<AudioSourceRef Name="Brass_Fras_1_115_bpm_4_4" ID="{217DDDF9-4803-4060-A95F-6CE9B7EBE0FB}"/>
+																						</MusicClip>
+																					</ObjectList>
+																				</ObjectLists>
+																			</MusicTrackSequence>
+																		</ObjectList>
+																	</ObjectLists>
+																</MusicTrack>
+																<MusicTrack Name="Choir_Drive" ID="{E4E09830-6A40-49A5-AB2A-E3660B4DAA4F}" ShortID="1021821751">
+																	<PropertyList>
+																		<Property Name="MusicTrackType" Type="int16" Value="1"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="OutputBus">
+																			<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																		</Reference>
+																		<Reference Name="TransitionRoot">
+																			<Custom>
+																				<MusicTransition Name="Root" ID="{D3947660-0F87-4DA2-97CE-477A567F00E5}">
+																					<PropertyList>
+																						<Property Name="IsFolder" Type="bool" Value="True"/>
+																					</PropertyList>
+																					<TransitionInfo/>
+																				</MusicTransition>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																	<ChildrenList>
+																		<AudioFileSource Name="Choir_Drive_1_Fas_1_" ID="{6253DE16-E3B5-4F86-8991-57919D4687C8}">
+																			<Language>SFX</Language>
+																			<AudioFile>Choir_Drive_1_Fas_1_.wav</AudioFile>
+																			<MediaIDList>
+																				<MediaID ID="559022311"/>
+																			</MediaIDList>
+																		</AudioFileSource>
+																	</ChildrenList>
+																	<ObjectLists>
+																		<ObjectList Name="Sequences">
+																			<MusicTrackSequence Name="" ID="{4CAE2542-3BFD-4026-B9B0-40EFB3A2D47C}"/>
+																			<MusicTrackSequence Name="" ID="{47C40405-678B-483E-84AD-70FE14F6833F}">
+																				<ObjectLists>
+																					<ObjectList Name="Clips">
+																						<MusicClip Name="Choir_Drive_1_Fas_1_" ID="{D74C8A7C-CF50-4EA9-A530-B2506D891F6B}">
+																							<PropertyList>
+																								<Property Name="EndTrimOffset" Type="Real64" Value="100173.922902494"/>
+																								<Property Name="FadeInMode" Type="int16" Value="0"/>
+																								<Property Name="FadeOutDuration" Type="Real64" Value="2170.89230407616"/>
+																								<Property Name="PlayAt" Type="Real64" Value="27135.1989695188"/>
+																							</PropertyList>
+																							<AudioSourceRef Name="Choir_Drive_1_Fas_1_" ID="{6253DE16-E3B5-4F86-8991-57919D4687C8}"/>
+																						</MusicClip>
+																					</ObjectList>
+																				</ObjectLists>
+																			</MusicTrackSequence>
+																		</ObjectList>
+																	</ObjectLists>
+																</MusicTrack>
+																<MusicTrack Name="Choir_Drive_2" ID="{0D9B3C6A-DE30-4021-8488-CCAA79988FA5}" ShortID="841510143">
+																	<PropertyList>
+																		<Property Name="MusicTrackType" Type="int16" Value="1"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="OutputBus">
+																			<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																		</Reference>
+																		<Reference Name="TransitionRoot">
+																			<Custom>
+																				<MusicTransition Name="Root" ID="{BA1FF3D3-1367-4CEF-B134-54AEAF6B4043}">
+																					<PropertyList>
+																						<Property Name="IsFolder" Type="bool" Value="True"/>
+																					</PropertyList>
+																					<TransitionInfo/>
+																				</MusicTransition>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																	<ChildrenList>
+																		<AudioFileSource Name="Choir_Drive_2_Fas_1" ID="{7B39AD33-4751-4B69-9FC5-820D0A9A9B02}">
+																			<Language>SFX</Language>
+																			<AudioFile>Choir_Drive_2_Fas_1.wav</AudioFile>
+																			<MediaIDList>
+																				<MediaID ID="247422614"/>
+																			</MediaIDList>
+																		</AudioFileSource>
+																	</ChildrenList>
+																	<ObjectLists>
+																		<ObjectList Name="Sequences">
+																			<MusicTrackSequence Name="" ID="{858BD555-0DAF-4CC2-BEE4-2E8E0E2BE9EF}"/>
+																			<MusicTrackSequence Name="" ID="{31093B21-8DE2-4B28-AA5F-B327F3C9F60F}"/>
+																			<MusicTrackSequence Name="" ID="{E7AD8506-8A1E-4026-8A74-E8FE4B8B6CC4}">
+																				<ObjectLists>
+																					<ObjectList Name="Clips">
+																						<MusicClip Name="Choir_Drive_2_Fas_1" ID="{0CD0BFF6-6086-4D97-BD66-D5611CD5104C}">
+																							<PropertyList>
+																								<Property Name="EndTrimOffset" Type="Real64" Value="100173.922902494"/>
+																								<Property Name="FadeInMode" Type="int16" Value="0"/>
+																								<Property Name="FadeOutDuration" Type="Real64" Value="476.282445185381"/>
+																								<Property Name="PlayAt" Type="Real64" Value="27135.1989695188"/>
+																							</PropertyList>
+																							<AudioSourceRef Name="Choir_Drive_2_Fas_1" ID="{7B39AD33-4751-4B69-9FC5-820D0A9A9B02}"/>
 																						</MusicClip>
 																					</ObjectList>
 																				</ObjectLists>
@@ -15098,7 +15194,7 @@
 																		<Property Name="MusicTrackType" Type="int16" Value="1"/>
 																		<Property Name="Volume" Type="Real64">
 																			<ValueList>
-																				<Value>3</Value>
+																				<Value>2</Value>
 																			</ValueList>
 																		</Property>
 																	</PropertyList>

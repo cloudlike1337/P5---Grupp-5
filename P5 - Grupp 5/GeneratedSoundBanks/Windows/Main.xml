@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{96EACE72-D383-EC26-5881-F66476BD4AD9}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{A244EA44-7480-3B57-7DA8-F1AF500C36FB}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -86,6 +86,10 @@
 				<File Id="101479101" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Brass_Fras_2_115_bpm_4_4_1.wav</ShortName>
 					<CachePath>BF/{BF366B89-AB67-AF47-81D1-1FDF37008F93}.wem</CachePath>
+				</File>
+				<File Id="106054130" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>TGA_Swamp_Boss_3_Death_v3_115bpm_4_4.wav</ShortName>
+					<CachePath>22/{22330C84-F4BB-01D8-1909-B5D24F247DDB}.wem</CachePath>
 				</File>
 				<File Id="107734003" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Lvl1_Synth_Pad_Bass.wav</ShortName>
@@ -205,10 +209,6 @@
 					<ShortName>Boss_boss changes phase.wav</ShortName>
 					<CachePath>EE/{EEA9AC5B-635A-6BC4-F3A8-089D0E8CE9BD}.wem</CachePath>
 				</File>
-				<File Id="220026006" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>TGA_Swamp_Boss_3_Outro_Test.wav</ShortName>
-					<CachePath>4B/{4BEA3AE0-9224-1602-042A-D73FD0CF5A8B}.wem</CachePath>
-				</File>
 				<File Id="220032456" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Eric_Solo_3_115_bpm_4_4.wav</ShortName>
 					<Path>Media/220032456.wem</Path>
@@ -221,6 +221,10 @@
 				<File Id="241595053" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Boss_Spawning_Popcorn_02.wav</ShortName>
 					<CachePath>64/{649204C6-F356-DF44-6C2E-7C1EDE74FC23}.wem</CachePath>
+				</File>
+				<File Id="247422614" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Choir_Drive_2_Fas_1.wav</ShortName>
+					<CachePath>B4/{B40C5739-6758-A85B-AAD1-43E10BD7514C}.wem</CachePath>
 				</File>
 				<File Id="249502856" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Attack_02.wav</ShortName>
@@ -241,11 +245,6 @@
 				<File Id="260636728" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_melee_attack_02.wav</ShortName>
 					<CachePath>16/{16EA890B-58BB-E26C-A634-7F448AF49B17}.wem</CachePath>
-				</File>
-				<File Id="264384307" Language="SFX" Streaming="true" Location="Loose">
-					<ShortName>Komp_Kaos_Allt_Fas_1_115bpm_4_4.wav</ShortName>
-					<Path>Media/264384307.wem</Path>
-					<CachePath>B1/{B13B413B-7784-AC4E-DB4D-1082D983084B}.wem</CachePath>
 				</File>
 				<File Id="269731886" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_vine_ability_03.wav</ShortName>
@@ -495,6 +494,10 @@
 				<File Id="556168302" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_spotsound_swamp_08.wav</ShortName>
 					<CachePath>E0/{E0B59593-9A3C-FF90-8206-D7FEFD4BAE57}.wem</CachePath>
+				</File>
+				<File Id="559022311" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Choir_Drive_1_Fas_1_.wav</ShortName>
+					<CachePath>72/{7296F18B-0BA5-12C0-533C-F5EAD7DBCB98}.wem</CachePath>
 				</File>
 				<File Id="566576289" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_spotsound_branches_05.wav</ShortName>
@@ -812,6 +815,11 @@
 					<ShortName>sfx_spotsound_cursed_swamp_01.wav</ShortName>
 					<CachePath>41/{411C26A3-2EF2-4FED-AE2E-F7FE41F683DA}.wem</CachePath>
 				</File>
+				<File Id="891085886" Language="SFX" Streaming="true" Location="Loose">
+					<ShortName>Komp_Kaos_Fas_1_Utan_Choir_115bpm_4_4_v2.wav</ShortName>
+					<Path>Media/891085886.wem</Path>
+					<CachePath>22/{22A3BF47-FE19-7570-385E-BE87C3E1A19B}.wem</CachePath>
+				</File>
 				<File Id="891185432" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Death02.wav</ShortName>
 					<CachePath>67/{67C5E594-C481-7184-76C0-AC9B7AE241FB}.wem</CachePath>
@@ -1064,7 +1072,7 @@
 																				<MediaRef Id="167736622"/>
 																				<MediaRef Id="181680646"/>
 																				<MediaRef Id="193162057"/>
-																				<MediaRef Id="264384307"/>
+																				<MediaRef Id="247422614"/>
 																				<MediaRef Id="277749236"/>
 																				<MediaRef Id="281390166"/>
 																				<MediaRef Id="402599882"/>
@@ -1078,6 +1086,7 @@
 																				<MediaRef Id="549677282"/>
 																				<MediaRef Id="552004172"/>
 																				<MediaRef Id="552081443"/>
+																				<MediaRef Id="559022311"/>
 																				<MediaRef Id="568299548"/>
 																				<MediaRef Id="568910748"/>
 																				<MediaRef Id="610344057"/>
@@ -1089,6 +1098,7 @@
 																				<MediaRef Id="804639612"/>
 																				<MediaRef Id="817066489"/>
 																				<MediaRef Id="818765956"/>
+																				<MediaRef Id="891085886"/>
 																				<MediaRef Id="924405913"/>
 																				<MediaRef Id="933204981"/>
 																			</MediaRefs>
@@ -1289,7 +1299,7 @@
 												<SwitchContainer>
 													<SwitchValue GroupType="State" GroupId="1071758680" Id="0" GUID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
 													<MediaRefs>
-														<MediaRef Id="220026006"/>
+														<MediaRef Id="106054130"/>
 													</MediaRefs>
 												</SwitchContainer>
 											</Children>
@@ -1849,5 +1859,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{8D7D4AC2-355E-63CC-43D3-139D0F0A939E}</FileHash>
+	<FileHash>{D8EB49C3-4CFA-C30E-6CAF-B10FD10593C1}</FileHash>
 </SoundBanksInfo>
