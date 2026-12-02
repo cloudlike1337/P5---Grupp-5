@@ -431,9 +431,9 @@
 												</Action>
 											</ChildrenList>
 										</Event>
-										<Event Name="Play_Barrel_Break" ID="{397E2054-F81F-41DE-A9F3-1C69913F2D4B}">
+										<Event Name="Play_Barrel_Break" ID="{97D7926E-0EE0-4814-B27F-58AF0E4CBE59}">
 											<ChildrenList>
-												<Action Name="" ID="{48300B39-8158-46ED-97AA-7EAD262739C0}" ShortID="110294816">
+												<Action Name="" ID="{3F29A1FB-9D58-4E0D-8FAA-6E1820FDDBFE}" ShortID="594330733">
 													<ReferenceList>
 														<Reference Name="Target">
 															<ObjectRef Name="SFX_Barrel_Break" ID="{A58D2FB3-F654-4C78-B4F1-DE41926EE815}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
@@ -877,6 +877,8 @@
 										<Action Name="" ID="{A4807378-325F-43EC-93E4-F8FEBEAF9E86}" ShortID="45030973">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="7"/>
+												<Property Name="FadeOutCurve" Type="int16" Value="5"/>
+												<Property Name="FadeTime" Type="Real64" Value="1.2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
@@ -891,6 +893,8 @@
 										<Action Name="" ID="{9265D5CC-DC12-4180-850C-3CCFA40379B2}" ShortID="615781962">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="9"/>
+												<Property Name="FadeInCurve" Type="int16" Value="5"/>
+												<Property Name="FadeTime" Type="Real64" Value="1.5"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">

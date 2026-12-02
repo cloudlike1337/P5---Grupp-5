@@ -93,10 +93,6 @@
 							<ObjectRef Name="SFX_Player_Vine_Ability" ID="{50D7243A-44D0-4BB9-92C3-2B2EFD6AC240}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 							<Position X="4" Y="3"/>
 						</Module>
-						<Module>
-							<ObjectRef Name="Play_Barrel_Break" ID="{397E2054-F81F-41DE-A9F3-1C69913F2D4B}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
-							<Position X="4" Y="4"/>
-						</Module>
 					</ModuleList>
 				</SoundcasterSession>
 			</ChildrenList>
