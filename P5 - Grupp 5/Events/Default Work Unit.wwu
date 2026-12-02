@@ -48,6 +48,16 @@
 										</Event>
 										<Event Name="Play_Boss_Death" ID="{0126F672-5EAC-461C-B617-87B109D2325F}">
 											<ChildrenList>
+												<Action Name="" ID="{5B2C4AD0-74A2-4C56-BBD9-5C087CAE77EE}" ShortID="255753006">
+													<PropertyList>
+														<Property Name="ActionType" Type="int16" Value="2"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Boss_Weak_State_01" ID="{4372C620-B920-4CBF-A249-E2E205038068}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
 												<Action Name="" ID="{09B7608A-9A9F-4176-B6BE-AFCE92FF62F3}" ShortID="216493505">
 													<ReferenceList>
 														<Reference Name="Target">

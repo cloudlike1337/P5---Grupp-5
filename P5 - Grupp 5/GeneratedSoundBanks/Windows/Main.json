@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{A244EA44-7480-3B57-7DA8-F1AF500C36FB}",
+    "Hash": "{D66B0021-8B79-F1ED-059B-C42F99E6293E}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -4445,6 +4445,6 @@
     ]
    }
   ],
-  "FileHash": "{7E1E585D-648D-968F-E72C-57CADD829731}"
+  "FileHash": "{3687FA03-EFFE-1781-1084-4A7E4D0CBFA6}"
  }
 }
