@@ -8330,7 +8330,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Synth_Pad_Bass" ID="{5B3D5DC2-7F3D-4EA9-9F51-C4A68B972A28}"/>
 																				</MusicClip>
@@ -8350,7 +8350,6 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80610.8194223051"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="504.185924481241"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Synth_Pad_Bass_Combat" ID="{4A3132A7-9550-42AE-A8AC-AA619F842729}"/>
 																					<PropertyCurveList>
@@ -8533,7 +8532,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Flute_Pad" ID="{5626EADC-5D13-4196-AA5D-B4652258FDE5}"/>
 																				</MusicClip>
@@ -8553,7 +8552,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Flute_Pad" ID="{5626EADC-5D13-4196-AA5D-B4652258FDE5}"/>
 																				</MusicClip>
@@ -8608,6 +8607,40 @@
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
+															<StateInfo>
+																<StateGroupList>
+																	<StateGroupInfo>
+																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
+																		<StateGroupInfo Name="" ID="{18230766-D460-4C7B-B824-A335B0A1F96E}" ShortID="395502909">
+																			<PropertyList>
+																				<Property Name="MusicSyncType" Type="int32" Value="2"/>
+																			</PropertyList>
+																		</StateGroupInfo>
+																	</StateGroupInfo>
+																</StateGroupList>
+																<CustomStateList>
+																	<CustomState>
+																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
+																		<CustomState Name="" ID="{F09138BD-1B6A-4A2B-8E3A-E0103F16B1A8}" ShortID="190171865">
+																			<PropertyList>
+																				<Property Name="Volume" Type="Real64" Value="-200"/>
+																			</PropertyList>
+																		</CustomState>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+																		<CustomState Name="" ID="{B8FBAC25-B70C-46F8-A60C-90BDDE30FFD9}" ShortID="384622174"/>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
+																		<CustomState Name="" ID="{2943C968-4957-4B7B-BC95-A6B751F914EE}" ShortID="223704086">
+																			<PropertyList>
+																				<Property Name="Volume" Type="Real64" Value="-200"/>
+																			</PropertyList>
+																		</CustomState>
+																	</CustomState>
+																</CustomStateList>
+															</StateInfo>
 															<ObjectLists>
 																<ObjectList Name="Sequences">
 																	<MusicTrackSequence Name="" ID="{AEB55945-DAA6-4A47-B977-019288F86BB9}">
@@ -8618,7 +8651,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_ViolinFX_Pad" ID="{12D6D8B7-0048-40F9-9DFC-00D9FC071F20}"/>
 																				</MusicClip>
@@ -8678,7 +8711,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_DaGamba_Pad" ID="{4B1708FC-83CE-468E-92B3-EE81E9FB361B}"/>
 																				</MusicClip>
@@ -8764,7 +8797,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Cymbal_Pad" ID="{9D97ACD9-FEFF-4E4A-82BA-C64DBF1F0063}"/>
 																				</MusicClip>
@@ -8883,7 +8916,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Synth_Pad_Melody" ID="{8EBF0709-DF01-4822-938A-6C287F1FBBAC}"/>
 																				</MusicClip>
@@ -8904,7 +8937,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Synth_Pad_Melody" ID="{8EBF0709-DF01-4822-938A-6C287F1FBBAC}"/>
 																					<PropertyCurveList>
@@ -9084,7 +9117,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Harp_Ostinato" ID="{1C31FE46-573C-4BF6-804D-C3CF54888EC3}"/>
 																				</MusicClip>
@@ -9104,7 +9137,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Harp_Ostinato" ID="{1C31FE46-573C-4BF6-804D-C3CF54888EC3}"/>
 																				</MusicClip>
@@ -9199,7 +9232,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Celli_Sus_Sord" ID="{2D47E898-4015-48B7-89D5-13D9F6CB2C69}"/>
 																				</MusicClip>
@@ -9208,7 +9241,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Celli_Sus_Sord" ID="{2D47E898-4015-48B7-89D5-13D9F6CB2C69}"/>
 																				</MusicClip>
@@ -9228,7 +9261,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Celli_Sus_Sord" ID="{2D47E898-4015-48B7-89D5-13D9F6CB2C69}"/>
 																				</MusicClip>
@@ -9352,7 +9385,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Shaker" ID="{D7AA9830-36E1-4D88-9620-1783F4C82C9D}"/>
 																				</MusicClip>
@@ -9372,7 +9405,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Shaker" ID="{D7AA9830-36E1-4D88-9620-1783F4C82C9D}"/>
 																				</MusicClip>
@@ -9442,7 +9475,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Steam_Release" ID="{0868AC35-8390-4DE3-A579-BC5AE81628D5}"/>
 																				</MusicClip>
@@ -9553,7 +9586,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Bass_Drum 34" ID="{93FD474B-4644-4E8A-83C4-8EC75A397E83}"/>
 																				</MusicClip>
@@ -9677,13 +9710,12 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Guitar_Rythm" ID="{4E86C257-E5C2-4CBD-B19E-4FBC4D3CCBD9}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList/>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>
@@ -9771,13 +9803,12 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="521.739130434783"/>
+																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Bass_Sus_Sord" ID="{2A248BE5-CF8B-40AF-A5B9-34B1CFBE9932}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
-																		<ReferenceList/>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>
@@ -9818,7 +9849,11 @@
 																<StateGroupList>
 																	<StateGroupInfo>
 																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
-																		<StateGroupInfo Name="" ID="{04C9C3E5-374F-4B13-9738-AF46FE3440D0}" ShortID="222322290"/>
+																		<StateGroupInfo Name="" ID="{04C9C3E5-374F-4B13-9738-AF46FE3440D0}" ShortID="222322290">
+																			<PropertyList>
+																				<Property Name="MusicSyncType" Type="int32" Value="5"/>
+																			</PropertyList>
+																		</StateGroupInfo>
 																	</StateGroupInfo>
 																</StateGroupList>
 																<CustomStateList>
@@ -9836,7 +9871,11 @@
 																	</CustomState>
 																	<CustomState>
 																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
-																		<CustomState Name="" ID="{660683F6-5784-4A38-9DB6-5C860D6D807F}" ShortID="117551929"/>
+																		<CustomState Name="" ID="{660683F6-5784-4A38-9DB6-5C860D6D807F}" ShortID="117551929">
+																			<PropertyList>
+																				<Property Name="Volume" Type="Real64" Value="-200"/>
+																			</PropertyList>
+																		</CustomState>
 																	</CustomState>
 																</CustomStateList>
 															</StateInfo>
@@ -9850,7 +9889,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80610.8194223052"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="516.984389266703"/>
+																						<Property Name="PlayAt" Type="Real64" Value="12.7984647854619"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Voice_Pad_Combat" ID="{BBEFF793-925E-4569-A962-572080CD542C}"/>
 																					<PropertyCurveList>
@@ -9924,13 +9963,49 @@
 														<ObjectList Name="Cues">
 															<MusicCue Name="Entry Cue" ID="{86D2D03E-3ACC-4555-BF9D-08F091C909CD}">
 																<PropertyList>
-																	<Property Name="TimeMs" Type="Real64" Value="1504.14868901427"/>
+																	<Property Name="TimeMs" Type="Real64" Value="1070.59294790973"/>
 																</PropertyList>
 															</MusicCue>
 															<MusicCue Name="Exit Cue" ID="{B91B631B-0B5F-4055-B168-1A30FDB62592}">
 																<PropertyList>
 																	<Property Name="CueType" Type="int16" Value="1"/>
-																	<Property Name="TimeMs" Type="Real64" Value="76634.583471623"/>
+																	<Property Name="TimeMs" Type="Real64" Value="76130.3975471418"/>
+																</PropertyList>
+															</MusicCue>
+															<MusicCue Name="" ID="{B522DE5D-7586-4D01-BD8E-239AF1DA2FEA}">
+																<PropertyList>
+																	<Property Name="CueType" Type="int16" Value="2"/>
+																	<Property Name="TimeMs" Type="Real64" Value="13592.3320783445"/>
+																</PropertyList>
+															</MusicCue>
+															<MusicCue Name="" ID="{8432EB5A-6A88-4A9E-89B8-D3FB69A3B5E6}">
+																<PropertyList>
+																	<Property Name="CueType" Type="int16" Value="2"/>
+																	<Property Name="TimeMs" Type="Real64" Value="26114.0712087793"/>
+																</PropertyList>
+															</MusicCue>
+															<MusicCue Name="" ID="{08727E62-E599-420B-B54A-E5D85A8ECED1}">
+																<PropertyList>
+																	<Property Name="CueType" Type="int16" Value="2"/>
+																	<Property Name="TimeMs" Type="Real64" Value="38635.8103392141"/>
+																</PropertyList>
+															</MusicCue>
+															<MusicCue Name="" ID="{EFC745C3-E94A-487C-8124-715A618F08B4}">
+																<PropertyList>
+																	<Property Name="CueType" Type="int16" Value="2"/>
+																	<Property Name="TimeMs" Type="Real64" Value="67853.2016435619"/>
+																</PropertyList>
+															</MusicCue>
+															<MusicCue Name="" ID="{1FCC9EAF-D397-423C-83E9-B3E5B15342B6}">
+																<PropertyList>
+																	<Property Name="CueType" Type="int16" Value="2"/>
+																	<Property Name="TimeMs" Type="Real64" Value="63679.2886000836"/>
+																</PropertyList>
+															</MusicCue>
+															<MusicCue Name="" ID="{9D66EBFF-DE08-4844-83B3-C2250BBC89C4}">
+																<PropertyList>
+																	<Property Name="CueType" Type="int16" Value="2"/>
+																	<Property Name="TimeMs" Type="Real64" Value="51157.5494696489"/>
 																</PropertyList>
 															</MusicCue>
 														</ObjectList>

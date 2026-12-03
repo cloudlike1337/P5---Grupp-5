@@ -49,6 +49,9 @@
 					</TransitionList>
 				</StateGroup>
 				<StateGroup Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="1.2"/>
+					</PropertyList>
 					<ChildrenList>
 						<State Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
 						<State Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
@@ -58,8 +61,14 @@
 						<Transition>
 							<StartState Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
 							<EndState Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
-							<Time>1</Time>
-							<IsShared>true</IsShared>
+							<Time>0.8</Time>
+							<IsShared>false</IsShared>
+						</Transition>
+						<Transition>
+							<StartState Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+							<EndState Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
+							<Time>1.2</Time>
+							<IsShared>false</IsShared>
 						</Transition>
 					</TransitionList>
 				</StateGroup>
