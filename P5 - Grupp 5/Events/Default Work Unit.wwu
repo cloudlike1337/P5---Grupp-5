@@ -747,6 +747,10 @@
 										<Event Name="Play_Ambience_Level_1" ID="{6A61915F-4F09-47FD-9136-D21EFA196623}">
 											<ChildrenList>
 												<Action Name="" ID="{A18430CD-5A04-4752-A1ED-03067DCDCCFA}" ShortID="794462636">
+													<PropertyList>
+														<Property Name="FadeInCurve" Type="int16" Value="5"/>
+														<Property Name="FadeTime" Type="Real64" Value="3.2"/>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Target">
 															<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
