@@ -35,6 +35,17 @@
 						</GameParameter>
 					</ChildrenList>
 				</Folder>
+				<Folder Name="Sidechain_Parameters" ID="{9419A95D-ED60-4D7F-BBB1-BCD825548BC1}" ShortID="4709418">
+					<ChildrenList>
+						<GameParameter Name="RTPC_Music_Ducking" ID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="-48"/>
+								<Property Name="Max" Type="Real64" Value="0"/>
+								<Property Name="Min" Type="Real64" Value="-48"/>
+							</PropertyList>
+						</GameParameter>
+					</ChildrenList>
+				</Folder>
 			</ChildrenList>
 		</WorkUnit>
 	</GameParameters>

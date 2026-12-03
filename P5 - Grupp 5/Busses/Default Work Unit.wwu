@@ -91,6 +91,31 @@
 								</CustomStateList>
 							</StateInfo>
 							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{B2C5D0FF-BEEF-4DCE-A258-F86F404598DA}" ShortID="255668896">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+												<ObjectRef Name="SFX_Bus_Meter" ID="{6BF309E1-5D87-476A-9998-AB6F22AD1202}" WorkUnitID="{660FC56B-30C6-4533-B638-031F22E5759F}"/>
+											</Reference>
+										</ReferenceList>
+										<StateInfo>
+											<CustomStateList>
+												<CustomState>
+													<StateRef Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
+													<CustomState Name="" ID="{A422392F-57B7-4967-9C20-187DC7A26546}" ShortID="332978233"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
+													<CustomState Name="" ID="{AFA702BD-6C88-48F2-A9E8-1B2222953BC5}" ShortID="550195904"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="None" ID="{65C0D360-9FB3-4EA5-91F5-EED73D5EB045}"/>
+													<CustomState Name="" ID="{6122263C-6DDE-4AAC-882B-7F5423C099EA}" ShortID="463010233"/>
+												</CustomState>
+											</CustomStateList>
+										</StateInfo>
+									</EffectSlot>
+								</ObjectList>
 								<ObjectList Name="RTPC">
 									<RTPC Name="" ID="{FFC4E0E4-FCF0-4B50-BE1A-C9C60E5BDDF1}" ShortID="238506368">
 										<PropertyList>
@@ -159,6 +184,31 @@
 								</CustomStateList>
 							</StateInfo>
 							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{DDF5996B-793C-4FE3-BE36-5BEECC3946DB}" ShortID="67045963">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+												<ObjectRef Name="Music_Bus_Meter" ID="{BAC391FF-19C5-4905-876C-C985595D0BFE}" WorkUnitID="{660FC56B-30C6-4533-B638-031F22E5759F}"/>
+											</Reference>
+										</ReferenceList>
+										<StateInfo>
+											<CustomStateList>
+												<CustomState>
+													<StateRef Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
+													<CustomState Name="" ID="{1F3E0E95-AAB7-4903-86C2-27C1A3C21E77}" ShortID="273812019"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
+													<CustomState Name="" ID="{246025A4-CF0B-4ECA-BDC2-CA0DE4FF0528}" ShortID="597130815"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="None" ID="{65C0D360-9FB3-4EA5-91F5-EED73D5EB045}"/>
+													<CustomState Name="" ID="{577FEBB3-4A1A-4F40-9743-30A3476BE266}" ShortID="374964627"/>
+												</CustomState>
+											</CustomStateList>
+										</StateInfo>
+									</EffectSlot>
+								</ObjectList>
 								<ObjectList Name="RTPC">
 									<RTPC Name="" ID="{24C23BD3-15BB-4036-A65C-EAA71E8E1865}" ShortID="103282900">
 										<PropertyList>
@@ -183,6 +233,86 @@
 															<Point>
 																<XPos>100</XPos>
 																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{600678DA-841F-4103-A854-CBF1CCFF1A04}" ShortID="643369674">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="BusVolume"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="RTPC_Music_Ducking" ID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{8386E03B-249E-4DD8-9778-1FF2A308C459}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>-48</XPos>
+																<YPos>-0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>-39.70029</XPos>
+																<YPos>-0.05385</YPos>
+																<Flags>0</Flags>
+																<SegmentShape>Exp2</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>-19.7809798270893</XPos>
+																<YPos>-3.59546353648906</YPos>
+																<Flags>0</Flags>
+																<SegmentShape>Log2</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-200</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{40F0196A-E226-493E-BFE2-C87E83A0F25C}" ShortID="471289809">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Lowpass"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="RTPC_Music_Ducking" ID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{D3F88412-AF0D-4A22-BFAC-BBDB6C8DB5B6}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>-48</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>-29.93258</XPos>
+																<YPos>0</YPos>
+																<Flags>0</Flags>
+																<SegmentShape>SCurve</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>69</YPos>
 																<Flags>37</Flags>
 															</Point>
 														</PointList>
@@ -238,6 +368,31 @@
 								</CustomStateList>
 							</StateInfo>
 							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{BC1F166B-716A-4006-A337-735F49D24116}" ShortID="55408539">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+												<ObjectRef Name="UI_Bus_Meter" ID="{83752419-006F-47BA-8918-F60B4DD8C047}" WorkUnitID="{660FC56B-30C6-4533-B638-031F22E5759F}"/>
+											</Reference>
+										</ReferenceList>
+										<StateInfo>
+											<CustomStateList>
+												<CustomState>
+													<StateRef Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
+													<CustomState Name="" ID="{E72A6C37-4ECE-41B3-80E9-691C1F79C821}" ShortID="448800099"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
+													<CustomState Name="" ID="{8873056D-D9EB-4120-AC1E-983F962B011F}" ShortID="562026971"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="None" ID="{65C0D360-9FB3-4EA5-91F5-EED73D5EB045}"/>
+													<CustomState Name="" ID="{86536018-C670-4ACE-A18F-94B1DC74E621}" ShortID="403949290"/>
+												</CustomState>
+											</CustomStateList>
+										</StateInfo>
+									</EffectSlot>
+								</ObjectList>
 								<ObjectList Name="RTPC">
 									<RTPC Name="" ID="{C32B81AC-D6C0-4F4A-BB79-62FDBB324A54}" ShortID="666429296">
 										<PropertyList>

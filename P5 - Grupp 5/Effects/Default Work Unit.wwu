@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <WwiseDocument Type="WorkUnit" ID="{660FC56B-30C6-4533-B638-031F22E5759F}" SchemaVersion="133">
 	<Effects>
-		<WorkUnit Name="Default Work Unit" ID="{660FC56B-30C6-4533-B638-031F22E5759F}" PersistMode="Standalone"/>
+		<WorkUnit Name="Default Work Unit" ID="{660FC56B-30C6-4533-B638-031F22E5759F}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="UI_Bus_Meter" ID="{83752419-006F-47BA-8918-F60B4DD8C047}" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+					<PropertyList>
+						<Property Name="AttackTime" Type="Real32" Value="0.16"/>
+						<Property Name="ReleaseTime" Type="Real32" Value="0.72"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="GameParameter">
+							<ObjectRef Name="RTPC_Music_Ducking" ID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
+						</Reference>
+					</ReferenceList>
+				</Effect>
+				<Effect Name="SFX_Bus_Meter" ID="{6BF309E1-5D87-476A-9998-AB6F22AD1202}" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+					<PropertyList>
+						<Property Name="AttackTime" Type="Real32" Value="0.11"/>
+						<Property Name="ReleaseTime" Type="Real32" Value="0.72"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="GameParameter">
+							<ObjectRef Name="RTPC_Music_Ducking" ID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
+						</Reference>
+					</ReferenceList>
+				</Effect>
+				<Effect Name="Music_Bus_Meter" ID="{BAC391FF-19C5-4905-876C-C985595D0BFE}" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+					<PropertyList>
+						<Property Name="AttackTime" Type="Real32" Value="0.84"/>
+						<Property Name="ReleaseTime" Type="Real32" Value="0.15"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="GameParameter">
+							<ObjectRef Name="RTPC_Music_Ducking" ID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
+						</Reference>
+					</ReferenceList>
+				</Effect>
+			</ChildrenList>
+		</WorkUnit>
 	</Effects>
 </WwiseDocument>
