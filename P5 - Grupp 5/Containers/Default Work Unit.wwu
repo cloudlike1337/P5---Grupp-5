@@ -9093,15 +9093,15 @@
 																<CustomStateList>
 																	<CustomState>
 																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
-																		<CustomState Name="" ID="{7CBC70F2-F44B-4AAA-B79A-5FFCB1E16128}" ShortID="767416790"/>
-																	</CustomState>
-																	<CustomState>
-																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
-																		<CustomState Name="" ID="{A68B6F09-5B04-49BA-BD75-4657B1285681}" ShortID="659085282">
+																		<CustomState Name="" ID="{7CBC70F2-F44B-4AAA-B79A-5FFCB1E16128}" ShortID="767416790">
 																			<PropertyList>
 																				<Property Name="Volume" Type="Real64" Value="-200"/>
 																			</PropertyList>
 																		</CustomState>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+																		<CustomState Name="" ID="{A68B6F09-5B04-49BA-BD75-4657B1285681}" ShortID="659085282"/>
 																	</CustomState>
 																	<CustomState>
 																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
@@ -9686,15 +9686,15 @@
 																<CustomStateList>
 																	<CustomState>
 																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
-																		<CustomState Name="" ID="{A6BDD59E-4119-48ED-98F5-D43177AB5B03}" ShortID="35312954"/>
-																	</CustomState>
-																	<CustomState>
-																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
-																		<CustomState Name="" ID="{F7BB6314-F728-492B-AFA0-8487FF7B6454}" ShortID="450285111">
+																		<CustomState Name="" ID="{A6BDD59E-4119-48ED-98F5-D43177AB5B03}" ShortID="35312954">
 																			<PropertyList>
 																				<Property Name="Volume" Type="Real64" Value="-200"/>
 																			</PropertyList>
 																		</CustomState>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+																		<CustomState Name="" ID="{F7BB6314-F728-492B-AFA0-8487FF7B6454}" ShortID="450285111"/>
 																	</CustomState>
 																	<CustomState>
 																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
@@ -10310,7 +10310,7 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="music_lvl1_perc_combat" ID="{3CBCB0EA-57F9-4DCF-A2ED-E8D9B5F93B31}">
+																<AudioFileSource Name="music_lvl1_perc_combat" ID="{DE5614AE-7164-4F63-B635-BC0EF59F0842}">
 																	<Language>SFX</Language>
 																	<AudioFile>music_lvl1_perc_combat.wav</AudioFile>
 																	<MediaIDList>
@@ -10353,14 +10353,14 @@
 																	<MusicTrackSequence Name="" ID="{FBEBA912-BA18-42E7-9564-9820C123CB59}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="music_lvl1_perc_combat" ID="{2685863D-4DC4-4A16-957C-1CBB8E2E9B90}">
+																				<MusicClip Name="music_lvl1_perc_combat" ID="{F79A2E9A-1DCA-40C6-9914-950D04242CAA}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="83125"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="13.5880435634705"/>
+																						<Property Name="PlayAt" Type="Real64" Value="13.8239388304703"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="music_lvl1_perc_combat" ID="{3CBCB0EA-57F9-4DCF-A2ED-E8D9B5F93B31}"/>
+																					<AudioSourceRef Name="music_lvl1_perc_combat" ID="{DE5614AE-7164-4F63-B635-BC0EF59F0842}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
