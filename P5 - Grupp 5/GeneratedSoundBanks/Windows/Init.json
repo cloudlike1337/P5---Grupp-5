@@ -381,6 +381,12 @@
         "GUID": "{652DF225-BEE0-4B27-98A5-53BC3A407323}"
        },
        {
+        "Id": "2868612066",
+        "Name": "Boss_Outro",
+        "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Boss_Outro",
+        "GUID": "{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"
+       },
+       {
         "Id": "3604647259",
         "Name": "MainMenu",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\MainMenu",
@@ -1006,6 +1012,6 @@
     ]
    }
   ],
-  "FileHash": "{F5433462-6C00-725C-2BEE-8BE016AB73EC}"
+  "FileHash": "{9618C18D-7A4E-A1E7-8F0B-150EA55C2928}"
  }
 }

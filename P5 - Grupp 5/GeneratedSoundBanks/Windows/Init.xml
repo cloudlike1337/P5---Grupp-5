@@ -114,6 +114,7 @@
 						<State Id="1290008370" Name="Level_2" ObjectPath="\States\Default Work Unit\MusicState\Level_2" GUID="{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}"/>
 						<State Id="1560169506" Name="Boss" ObjectPath="\States\Default Work Unit\MusicState\Boss" GUID="{55F458D8-CE6A-4445-A999-E4A749DD4646}"/>
 						<State Id="1902328555" Name="Boss_Defeated" ObjectPath="\States\Default Work Unit\MusicState\Boss_Defeated" GUID="{652DF225-BEE0-4B27-98A5-53BC3A407323}"/>
+						<State Id="2868612066" Name="Boss_Outro" ObjectPath="\States\Default Work Unit\MusicState\Boss_Outro" GUID="{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"/>
 						<State Id="3604647259" Name="MainMenu" ObjectPath="\States\Default Work Unit\MusicState\MainMenu" GUID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}"/>
 					</States>
 				</StateGroup>
@@ -286,5 +287,5 @@
 			</AcousticTextures>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{BB76E4B6-3FE4-6F14-9474-037E89D00843}</FileHash>
+	<FileHash>{32C684DC-D3F0-22A8-0D8B-14BF296362AE}</FileHash>
 </SoundBanksInfo>

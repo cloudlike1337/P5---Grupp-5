@@ -14,6 +14,7 @@
 						<State Name="Level_1" ID="{98DC2064-B770-44DC-92CF-9A1CC844B401}"/>
 						<State Name="Level_2" ID="{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}"/>
 						<State Name="Boss_Defeated" ID="{652DF225-BEE0-4B27-98A5-53BC3A407323}"/>
+						<State Name="Boss_Outro" ID="{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"/>
 					</ChildrenList>
 					<TransitionList>
 						<Transition>

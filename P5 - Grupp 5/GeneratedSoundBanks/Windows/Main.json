@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{D9B84441-AF18-5E9D-6EDE-26523E38B38A}",
+    "Hash": "{C54E58BB-4530-99C6-EB11-90453E85C9DC}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -79,6 +79,14 @@
       "Location": "Memory",
       "ShortName": "sfx_footsteps_grass_03.wav",
       "CachePath": "BA/{BAE07048-2502-09FA-65F7-DA4956DDF321}.wem"
+     },
+     {
+      "Id": "31291314",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX_Barrel_Break_2.wav",
+      "CachePath": "E4/{E469A86F-0636-A56C-33A4-294F1AAD71CD}.wem"
      },
      {
       "Id": "46055768",
@@ -754,6 +762,14 @@
       "CachePath": "D1/{D12145F1-47DC-863E-C0A4-824BAD9EBA62}.wem"
      },
      {
+      "Id": "475941799",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Soundly Voice Designer, Abbi 24.wav",
+      "CachePath": "D5/{D51BC4E3-25E0-EC9B-9929-2EA486F6E128}.wem"
+     },
+     {
       "Id": "480085336",
       "Language": "SFX",
       "Streaming": "true",
@@ -847,6 +863,14 @@
       "ShortName": "lvl2_ethiopian_pad_02.wav",
       "Path": "Media/496961361.wem",
       "CachePath": "EA/{EA4DAAFE-5D73-8C5C-225F-B162FBBA716D}.wem"
+     },
+     {
+      "Id": "501924970",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX_Barrel_Break_3.wav",
+      "CachePath": "C7/{C73BBE32-BB5F-CE83-6E53-4DA80F9E25A3}.wem"
      },
      {
       "Id": "509703292",
@@ -1355,6 +1379,14 @@
       "Location": "Memory",
       "ShortName": "sfx_footsteps_grass_02.wav",
       "CachePath": "87/{878F030D-E2DC-944D-107A-251D7839D7D6}.wem"
+     },
+     {
+      "Id": "733936555",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX_Barrel_Break_4.wav",
+      "CachePath": "C5/{C592D2B9-DB28-CDA2-E1C1-7BF111AED3DB}.wem"
      },
      {
       "Id": "744219377",
@@ -1899,6 +1931,14 @@
       "ShortName": "Lvl1_Synth_Pad_Melody.wav",
       "Path": "Media/1035406516.wem",
       "CachePath": "F3/{F3F64E7C-D58C-519F-006F-EAB745AEDF5B}.wem"
+     },
+     {
+      "Id": "1036642023",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX_Barrel_Break_1.wav",
+      "CachePath": "5C/{5CA35AA6-5EBC-086F-641B-68A4BE29E7D7}.wem"
      },
      {
       "Id": "1047310084",
@@ -2671,6 +2711,39 @@
           ]
          }
         ]
+       },
+       {
+        "SwitchValue": {
+         "GroupType": "State",
+         "GroupId": "1021618141",
+         "Id": "2868612066",
+         "GUID": "{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"
+        },
+        "Children": [
+         {
+          "SwitchValue": {
+           "GroupType": "Switch",
+           "GroupId": "3011728793",
+           "Id": "0",
+           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}"
+          },
+          "Children": [
+           {
+            "SwitchValue": {
+             "GroupType": "State",
+             "GroupId": "1071758680",
+             "Id": "0",
+             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"
+            },
+            "MediaRefs": [
+             {
+              "Id": "475941799"
+             }
+            ]
+           }
+          ]
+         }
+        ]
        }
       ],
       "ActionSetState": [
@@ -2870,6 +2943,30 @@
       ]
      },
      {
+      "Id": "2447562338",
+      "Name": "Play_Barrel_Break",
+      "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Environment\\Play_Barrel_Break",
+      "GUID": "{97D7926E-0EE0-4814-B27F-58AF0E4CBE59}",
+      "Color": "2",
+      "DurationType": "OneShot",
+      "DurationMin": "2.4383416",
+      "DurationMax": "2.7369463",
+      "MediaRefs": [
+       {
+        "Id": "31291314"
+       },
+       {
+        "Id": "501924970"
+       },
+       {
+        "Id": "733936555"
+       },
+       {
+        "Id": "1036642023"
+       }
+      ]
+     },
+     {
       "Id": "227360424",
       "Name": "Play_Boss_AOE_Attack",
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Boss\\Play_Boss_AOE_Attack",
@@ -3032,6 +3129,50 @@
       ]
      },
      {
+      "Id": "2224259325",
+      "Name": "Play_Boss_Intro_Animation",
+      "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Boss\\Play_Boss_Intro_Animation",
+      "GUID": "{0B961C40-4BBD-4AD1-AE59-D8CC03535247}",
+      "Color": "2",
+      "DurationType": "OneShot",
+      "DurationMin": "1.3181459",
+      "DurationMax": "1.8699583",
+      "MediaRefs": [
+       {
+        "Id": "79956619"
+       },
+       {
+        "Id": "134170183"
+       },
+       {
+        "Id": "337088715"
+       },
+       {
+        "Id": "575091567"
+       }
+      ],
+      "AuxBusRefs": [
+       {
+        "Id": "1416253857",
+        "Name": "Boss_Reverb",
+        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Boss_Reverb",
+        "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
+        "Color": "4"
+       }
+      ]
+     },
+     {
+      "Id": "3809197641",
+      "Name": "Play_Boss_Music_Outro",
+      "ObjectPath": "\\Events\\Default Work Unit\\Audio\\Music\\Play_Boss_Music_Outro",
+      "GUID": "{597D5FB9-D224-4059-93C8-50720BE292FB}",
+      "Color": "10",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
       "Id": "3326215491",
       "Name": "Play_Boss_Scream",
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Boss\\Play_Boss_Scream",
@@ -3143,6 +3284,20 @@
         "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Boss_Reverb",
         "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
         "Color": "4"
+       }
+      ]
+     },
+     {
+      "Id": "3259693490",
+      "Name": "Play_Campfire_Burning_Loop",
+      "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Environment\\Play_Campfire_Burning_Loop",
+      "GUID": "{B842D294-9352-48D3-83D8-35C7724F06F3}",
+      "Color": "2",
+      "MaxAttenuation": "1000",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "927526906"
        }
       ]
      },
@@ -4254,6 +4409,12 @@
         "GUID": "{652DF225-BEE0-4B27-98A5-53BC3A407323}"
        },
        {
+        "Id": "2868612066",
+        "Name": "Boss_Outro",
+        "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Boss_Outro",
+        "GUID": "{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"
+       },
+       {
         "Id": "3604647259",
         "Name": "MainMenu",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\MainMenu",
@@ -4410,6 +4571,6 @@
     ]
    }
   ],
-  "FileHash": "{86E06F25-C4C1-ECE6-416D-02DFA29AB190}"
+  "FileHash": "{CC2C8A12-B1EC-D675-7B84-05E4C1CC5FC6}"
  }
 }

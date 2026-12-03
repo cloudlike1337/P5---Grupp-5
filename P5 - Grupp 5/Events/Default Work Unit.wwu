@@ -187,6 +187,17 @@
 												</Action>
 											</ChildrenList>
 										</Event>
+										<Event Name="Play_Boss_Intro_Animation" ID="{0B961C40-4BBD-4AD1-AE59-D8CC03535247}">
+											<ChildrenList>
+												<Action Name="" ID="{A65A5886-AF97-42F8-9147-E595F2BE1B45}" ShortID="743208044">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Boss_Scream" ID="{D052D5C0-7A87-487C-A431-941F44053AC7}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
 									</ChildrenList>
 								</Folder>
 								<Folder Name="Enemy" ID="{D82A25BE-83B9-4C54-A599-586D2613A9E7}" ShortID="179121366">
@@ -990,6 +1001,7 @@
 										</Action>
 									</ChildrenList>
 								</Event>
+								<Event Name="Play_Boss_Music_Outro" ID="{597D5FB9-D224-4059-93C8-50720BE292FB}"/>
 							</ChildrenList>
 						</Folder>
 					</ChildrenList>

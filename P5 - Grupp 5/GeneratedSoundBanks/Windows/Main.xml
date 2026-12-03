@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{D9B84441-AF18-5E9D-6EDE-26523E38B38A}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{C54E58BB-4530-99C6-EB11-90453E85C9DC}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -38,6 +38,10 @@
 				<File Id="26056301" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_footsteps_grass_03.wav</ShortName>
 					<CachePath>BA/{BAE07048-2502-09FA-65F7-DA4956DDF321}.wem</CachePath>
+				</File>
+				<File Id="31291314" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>SFX_Barrel_Break_2.wav</ShortName>
+					<CachePath>E4/{E469A86F-0636-A56C-33A4-294F1AAD71CD}.wem</CachePath>
 				</File>
 				<File Id="46055768" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>lvl2_violin_pad_01.wav</ShortName>
@@ -388,6 +392,10 @@
 					<Path>Media/472672620.wem</Path>
 					<CachePath>D1/{D12145F1-47DC-863E-C0A4-824BAD9EBA62}.wem</CachePath>
 				</File>
+				<File Id="475941799" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Soundly Voice Designer, Abbi 24.wav</ShortName>
+					<CachePath>D5/{D51BC4E3-25E0-EC9B-9929-2EA486F6E128}.wem</CachePath>
+				</File>
 				<File Id="480085336" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Lvl1_ViolinFX_Pad.wav</ShortName>
 					<Path>Media/480085336.wem</Path>
@@ -438,6 +446,10 @@
 					<ShortName>lvl2_ethiopian_pad_02.wav</ShortName>
 					<Path>Media/496961361.wem</Path>
 					<CachePath>EA/{EA4DAAFE-5D73-8C5C-225F-B162FBBA716D}.wem</CachePath>
+				</File>
+				<File Id="501924970" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>SFX_Barrel_Break_3.wav</ShortName>
+					<CachePath>C7/{C73BBE32-BB5F-CE83-6E53-4DA80F9E25A3}.wem</CachePath>
 				</File>
 				<File Id="509703292" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_dash_loop.wav</ShortName>
@@ -702,6 +714,10 @@
 				<File Id="733830020" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_footsteps_grass_02.wav</ShortName>
 					<CachePath>87/{878F030D-E2DC-944D-107A-251D7839D7D6}.wem</CachePath>
+				</File>
+				<File Id="733936555" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>SFX_Barrel_Break_4.wav</ShortName>
+					<CachePath>C5/{C592D2B9-DB28-CDA2-E1C1-7BF111AED3DB}.wem</CachePath>
 				</File>
 				<File Id="744219377" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_melee_attack_03.wav</ShortName>
@@ -982,6 +998,10 @@
 					<ShortName>Lvl1_Synth_Pad_Melody.wav</ShortName>
 					<Path>Media/1035406516.wem</Path>
 					<CachePath>F3/{F3F64E7C-D58C-519F-006F-EAB745AEDF5B}.wem</CachePath>
+				</File>
+				<File Id="1036642023" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>SFX_Barrel_Break_1.wav</ShortName>
+					<CachePath>5C/{5CA35AA6-5EBC-086F-641B-68A4BE29E7D7}.wem</CachePath>
 				</File>
 				<File Id="1047310084" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_menu_back.wav</ShortName>
@@ -1297,6 +1317,22 @@
 								</SwitchContainer>
 							</Children>
 						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="1021618141" Id="2868612066" GUID="{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="3011728793" Id="0" GUID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}"/>
+									<Children>
+										<SwitchContainer>
+											<SwitchValue GroupType="State" GroupId="1071758680" Id="0" GUID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
+											<MediaRefs>
+												<MediaRef Id="475941799"/>
+											</MediaRefs>
+										</SwitchContainer>
+									</Children>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
 					</SwitchContainers>
 					<ActionSetState>
 						<ActionSetStateEntry GroupId="1071758680" Id="2582085496" Name="Exploration" ObjectPath="\States\Default Work Unit\CombatState\Exploration" GUID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
@@ -1361,6 +1397,14 @@
 						<AuxBusRef Id="1690089400" Name="Ambience_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Ambience_Reverb" GUID="{395D1D43-9061-4C99-B672-E6EA66E6DC3C}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
+				<Event Id="2447562338" Name="Play_Barrel_Break" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Barrel_Break" GUID="{97D7926E-0EE0-4814-B27F-58AF0E4CBE59}" Color="2" DurationType="OneShot" DurationMin="2.4383416" DurationMax="2.7369463">
+					<MediaRefs>
+						<MediaRef Id="31291314"/>
+						<MediaRef Id="501924970"/>
+						<MediaRef Id="733936555"/>
+						<MediaRef Id="1036642023"/>
+					</MediaRefs>
+				</Event>
 				<Event Id="227360424" Name="Play_Boss_AOE_Attack" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_AOE_Attack" GUID="{60A83385-9DDA-4F09-9929-057C2EC8851E}" Color="2" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="4219410224" Name="Play_Boss_AOE_Warning" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_AOE_Warning" GUID="{C4F24378-E52C-4FC3-9073-66879A55C468}" Color="2" DurationType="OneShot" DurationMin="2.3963933" DurationMax="2.51198">
 					<MediaRefs>
@@ -1413,6 +1457,18 @@
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
+				<Event Id="2224259325" Name="Play_Boss_Intro_Animation" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Intro_Animation" GUID="{0B961C40-4BBD-4AD1-AE59-D8CC03535247}" Color="2" DurationType="OneShot" DurationMin="1.3181459" DurationMax="1.8699583">
+					<MediaRefs>
+						<MediaRef Id="79956619"/>
+						<MediaRef Id="134170183"/>
+						<MediaRef Id="337088715"/>
+						<MediaRef Id="575091567"/>
+					</MediaRefs>
+					<AuxBusRefs>
+						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
+					</AuxBusRefs>
+				</Event>
+				<Event Id="3809197641" Name="Play_Boss_Music_Outro" ObjectPath="\Events\Default Work Unit\Audio\Music\Play_Boss_Music_Outro" GUID="{597D5FB9-D224-4059-93C8-50720BE292FB}" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="3326215491" Name="Play_Boss_Scream" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Scream" GUID="{DDDC8314-BB32-46B3-AF9E-FFCA65A5C0D0}" Color="2" DurationType="OneShot" DurationMin="1.3181459" DurationMax="1.8699583">
 					<MediaRefs>
 						<MediaRef Id="79956619"/>
@@ -1451,6 +1507,11 @@
 					<AuxBusRefs>
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
+				</Event>
+				<Event Id="3259693490" Name="Play_Campfire_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Campfire_Burning_Loop" GUID="{B842D294-9352-48D3-83D8-35C7724F06F3}" Color="2" MaxAttenuation="1000" DurationType="Infinite">
+					<MediaRefs>
+						<MediaRef Id="927526906"/>
+					</MediaRefs>
 				</Event>
 				<Event Id="2875652371" Name="Play_Checkpoint_Reached" ObjectPath="\Events\Default Work Unit\Audio\SFX\UI\Play_Checkpoint_Reached" GUID="{4C8CB6C1-3A0B-47B1-9815-F9B81EC67E95}" Color="2" DurationType="OneShot" DurationMin="1.9016666" DurationMax="1.9016666">
 					<MediaRefs>
@@ -1800,6 +1861,7 @@
 						<State Id="1290008370" Name="Level_2" ObjectPath="\States\Default Work Unit\MusicState\Level_2" GUID="{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}"/>
 						<State Id="1560169506" Name="Boss" ObjectPath="\States\Default Work Unit\MusicState\Boss" GUID="{55F458D8-CE6A-4445-A999-E4A749DD4646}"/>
 						<State Id="1902328555" Name="Boss_Defeated" ObjectPath="\States\Default Work Unit\MusicState\Boss_Defeated" GUID="{652DF225-BEE0-4B27-98A5-53BC3A407323}"/>
+						<State Id="2868612066" Name="Boss_Outro" ObjectPath="\States\Default Work Unit\MusicState\Boss_Outro" GUID="{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"/>
 						<State Id="3604647259" Name="MainMenu" ObjectPath="\States\Default Work Unit\MusicState\MainMenu" GUID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}"/>
 					</States>
 				</StateGroup>
@@ -1847,5 +1909,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{05D1838C-72C3-6AAB-692F-3E7B5DAFFED9}</FileHash>
+	<FileHash>{2B94A786-8963-A133-4D05-EDB226DDBD51}</FileHash>
 </SoundBanksInfo>

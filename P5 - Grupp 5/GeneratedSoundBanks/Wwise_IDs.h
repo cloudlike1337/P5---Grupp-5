@@ -19,6 +19,7 @@ namespace AK
         static const AkUniqueID PLAY_ABILITY_UNLOCKED = 1528054008U;
         static const AkUniqueID PLAY_AMBIENCE_LEVEL_1 = 2274326929U;
         static const AkUniqueID PLAY_AMBIENCE_LEVEL_2 = 2274326930U;
+        static const AkUniqueID PLAY_BARREL_BREAK = 2447562338U;
         static const AkUniqueID PLAY_BOSS_AOE_ATTACK = 227360424U;
         static const AkUniqueID PLAY_BOSS_AOE_WARNING = 4219410224U;
         static const AkUniqueID PLAY_BOSS_CHANGE_PHASE = 1268859200U;
@@ -26,10 +27,13 @@ namespace AK
         static const AkUniqueID PLAY_BOSS_GOFROMWEAK = 2584104022U;
         static const AkUniqueID PLAY_BOSS_GOTOWEAK = 2763303885U;
         static const AkUniqueID PLAY_BOSS_IDLE_LOOP = 2970262295U;
+        static const AkUniqueID PLAY_BOSS_INTRO_ANIMATION = 2224259325U;
+        static const AkUniqueID PLAY_BOSS_MUSIC_OUTRO = 3809197641U;
         static const AkUniqueID PLAY_BOSS_SCREAM = 3326215491U;
         static const AkUniqueID PLAY_BOSS_SPAWNING_POPCORN = 763268173U;
         static const AkUniqueID PLAY_BOSS_TAKE_DAMAGE = 438645199U;
         static const AkUniqueID PLAY_BOSS_WEAKSTATE = 118528295U;
+        static const AkUniqueID PLAY_CAMPFIRE_BURNING_LOOP = 3259693490U;
         static const AkUniqueID PLAY_CHECKPOINT_REACHED = 2875652371U;
         static const AkUniqueID PLAY_DIALOGUE_BOX_APPEARS = 1643609085U;
         static const AkUniqueID PLAY_END_TITLE = 1478662086U;
@@ -116,6 +120,7 @@ namespace AK
             {
                 static const AkUniqueID BOSS = 1560169506U;
                 static const AkUniqueID BOSS_DEFEATED = 1902328555U;
+                static const AkUniqueID BOSS_OUTRO = 2868612066U;
                 static const AkUniqueID LEVEL_1 = 1290008369U;
                 static const AkUniqueID LEVEL_2 = 1290008370U;
                 static const AkUniqueID MAINMENU = 3604647259U;

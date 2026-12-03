@@ -17411,6 +17411,10 @@
 														<CustomState Name="" ID="{0FFEC34B-1283-434F-A2C4-CE28975154F9}" ShortID="785191731"/>
 													</CustomState>
 													<CustomState>
+														<StateRef Name="Boss_Outro" ID="{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"/>
+														<CustomState Name="" ID="{3D15D1F2-0BCF-4B98-BFAA-0325317EFA30}" ShortID="693362714"/>
+													</CustomState>
+													<CustomState>
 														<StateRef Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}"/>
 														<CustomState Name="" ID="{79B41B43-BAAC-4638-935A-4BDB9C75CA21}" ShortID="936803529"/>
 													</CustomState>
@@ -17901,6 +17905,38 @@
 															</ReferenceList>
 														</PluginInnerObject>
 														<PluginInnerObject Name="" ID="{642C8F6C-44D0-443A-8E7E-BCCFADF0E913}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+													</ObjectList>
+												</ObjectLists>
+											</MultiSwitchEntry>
+											<MultiSwitchEntry Name="" ID="{E4118F4D-32DC-4FA8-AA87-6D743F24CA18}">
+												<ReferenceList>
+													<Reference Name="AudioNode">
+														<ObjectRef Name="Boss_Music_Outro" ID="{634D5B87-39B6-4199-B830-4D9D903EB160}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+													</Reference>
+												</ReferenceList>
+												<ObjectLists>
+													<ObjectList Name="EntryPath">
+														<PluginInnerObject Name="" ID="{A7998481-3A6B-429F-BBFF-5E7FA238CBC8}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="Boss_Outro" ID="{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{A276E9B7-DC04-47CD-9CBB-D26D00D5A0D9}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="BossState" ID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{4FF391B6-D020-440D-A8A2-9DCBBFC75099}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
 																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
