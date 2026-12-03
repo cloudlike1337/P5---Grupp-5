@@ -8668,6 +8668,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80610.8194223051"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																						<Property Name="PlayAt" Type="Real64" Value="18.5991347804547"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Synth_Pad_Bass_Combat" ID="{4A3132A7-9550-42AE-A8AC-AA619F842729}"/>
 																					<PropertyCurveList>
@@ -9258,7 +9259,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
+																						<Property Name="PlayAt" Type="Real64" Value="-11.1909114344336"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Synth_Pad_Melody" ID="{8EBF0709-DF01-4822-938A-6C287F1FBBAC}"/>
 																					<PropertyCurveList>
@@ -9884,32 +9885,6 @@
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
-															<StateInfo>
-																<StateGroupList>
-																	<StateGroupInfo>
-																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
-																		<StateGroupInfo Name="" ID="{DC257C7A-9497-40D4-9CFF-ABD46F4F1E2F}" ShortID="310399562"/>
-																	</StateGroupInfo>
-																</StateGroupList>
-																<CustomStateList>
-																	<CustomState>
-																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
-																		<CustomState Name="" ID="{1CDFBC43-D21C-4847-82A2-AA7E7ABBFE82}" ShortID="1048090682"/>
-																	</CustomState>
-																	<CustomState>
-																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
-																		<CustomState Name="" ID="{BA1F0248-6EB4-4BBC-95C6-F224E75F2C73}" ShortID="780723695">
-																			<PropertyList>
-																				<Property Name="Volume" Type="Real64" Value="-200"/>
-																			</PropertyList>
-																		</CustomState>
-																	</CustomState>
-																	<CustomState>
-																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
-																		<CustomState Name="" ID="{CB178961-D9B2-4A2B-96A6-6539733D4477}" ShortID="122193732"/>
-																	</CustomState>
-																</CustomStateList>
-															</StateInfo>
 															<ObjectLists>
 																<ObjectList Name="Sequences">
 																	<MusicTrackSequence Name="" ID="{903433CF-27E9-41E9-84EE-0DFA87759413}">
@@ -10144,7 +10119,7 @@
 																						<Property Name="EndTrimOffset" Type="Real64" Value="80625"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="17.5532059535419"/>
+																						<Property Name="PlayAt" Type="Real64" Value="13.3261298670749"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="Lvl1_Bass_Sus_Sord" ID="{2A248BE5-CF8B-40AF-A5B9-34B1CFBE9932}"/>
 																				</MusicClip>
@@ -10300,6 +10275,100 @@
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
+																	</MusicTrackSequence>
+																</ObjectList>
+															</ObjectLists>
+														</MusicTrack>
+														<MusicTrack Name="Perc_Combat" ID="{4DA9BB97-A778-4F65-9B71-CC5F04ED65C2}" ShortID="32789636">
+															<PropertyList>
+																<Property Name="MusicTrackType" Type="int16" Value="3"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="DefaultSwitchOrState">
+																	<ObjectRef Name="Phase_2" ID="{DEDE47E0-6B05-4D87-869B-168D932ADAE7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																</Reference>
+																<Reference Name="SwitchGroupOrStateGroup">
+																	<ObjectRef Name="LevelPhase" ID="{5A3A131D-2992-4DC6-8965-ABC121062022}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+																<Reference Name="TransitionRoot">
+																	<Custom>
+																		<MusicTransition Name="Root" ID="{DF35D7AB-EF4C-46EA-A102-C0B5E31989C0}">
+																			<PropertyList>
+																				<Property Name="IsFolder" Type="bool" Value="True"/>
+																			</PropertyList>
+																			<ChildrenList>
+																				<MusicTransition Name="Transition" ID="{5E429C12-6BF0-448F-B430-E343BC6B3B61}">
+																					<TransitionInfo/>
+																				</MusicTransition>
+																			</ChildrenList>
+																			<TransitionInfo/>
+																		</MusicTransition>
+																	</Custom>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="music_lvl1_perc_combat" ID="{3CBCB0EA-57F9-4DCF-A2ED-E8D9B5F93B31}">
+																	<Language>SFX</Language>
+																	<AudioFile>music_lvl1_perc_combat.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="798936612"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<StateInfo>
+																<StateGroupList>
+																	<StateGroupInfo>
+																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
+																		<StateGroupInfo Name="" ID="{34EE971E-74A7-4579-BA6B-C38F4B0DAED2}" ShortID="314629959">
+																			<PropertyList>
+																				<Property Name="MusicSyncType" Type="int32" Value="2"/>
+																			</PropertyList>
+																		</StateGroupInfo>
+																	</StateGroupInfo>
+																</StateGroupList>
+																<CustomStateList>
+																	<CustomState>
+																		<StateRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
+																		<CustomState Name="" ID="{E062A980-370C-41C3-9BCC-8AD5993ADCD7}" ShortID="964139765">
+																			<PropertyList>
+																				<Property Name="Volume" Type="Real64" Value="-200"/>
+																			</PropertyList>
+																		</CustomState>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="Combat" ID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+																		<CustomState Name="" ID="{5C79E32C-D16B-4E73-9469-352AF43236D0}" ShortID="920647690"/>
+																	</CustomState>
+																	<CustomState>
+																		<StateRef Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
+																		<CustomState Name="" ID="{BA811053-7896-4838-A8B9-9A46A3F9FDA9}" ShortID="1013502796"/>
+																	</CustomState>
+																</CustomStateList>
+															</StateInfo>
+															<ObjectLists>
+																<ObjectList Name="Sequences">
+																	<MusicTrackSequence Name="" ID="{FBEBA912-BA18-42E7-9564-9820C123CB59}">
+																		<ObjectLists>
+																			<ObjectList Name="Clips">
+																				<MusicClip Name="music_lvl1_perc_combat" ID="{2685863D-4DC4-4A16-957C-1CBB8E2E9B90}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="83125"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																						<Property Name="PlayAt" Type="Real64" Value="13.5880435634705"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="music_lvl1_perc_combat" ID="{3CBCB0EA-57F9-4DCF-A2ED-E8D9B5F93B31}"/>
+																				</MusicClip>
+																			</ObjectList>
+																		</ObjectLists>
+																		<ReferenceList>
+																			<Reference Name="TrackSequenceSwitch">
+																				<ObjectRef Name="Phase_2" ID="{DEDE47E0-6B05-4D87-869B-168D932ADAE7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																			</Reference>
+																		</ReferenceList>
 																	</MusicTrackSequence>
 																</ObjectList>
 															</ObjectLists>

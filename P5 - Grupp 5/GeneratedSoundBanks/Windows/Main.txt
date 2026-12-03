@@ -225,6 +225,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	781835202	sfx_player_vine_ability_02	.cache\50\{50FAD5F6-A139-6405-CF5A-70C1C29F8926}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Vine_Ability\sfx_player_vine_ability_02		18155
 	784629409	sfx_spotsound_swamp_02	.cache\30\{30E18D19-B75C-0A94-422D-3EF5578B6E75}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Swamp\sfx_spotsound_swamp_02		11532
 	793808890	Enemy_Ranged_Walk_04	.cache\63\{6355BA9B-B3C8-0561-A865-FC2371E0DC01}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Ranged\SFX_Ranged_Enemy_Footstep\Enemy_Ranged_Walk_04		10651
+	798936612	Perc_Combat	.cache\E4\{E4642CC8-A379-87EE-AF25-4A3B2DE513B6}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Perc_Combat		1064116
 	817286456	Boss_AOE_Attack_Cast03	.cache\4E\{4EE83491-6C48-A78B-744A-881898851D6D}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_AOE_Attack_Cast\Boss_AOE_Attack_Cast03		45065
 	820046013	Popcorn_Death_01	.cache\42\{420CB5DF-421A-0ED5-B215-8402AFCDD1E5}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Death\Popcorn_Death_01		11876
 	830268901	sfx_player_melee_attack_05	.cache\0E\{0E7B8D51-3A9B-3761-A598-D14A55936C49}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Melee_Attack\sfx_player_melee_attack_05		4113

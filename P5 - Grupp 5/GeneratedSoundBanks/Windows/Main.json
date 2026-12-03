@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{C54E58BB-4530-99C6-EB11-90453E85C9DC}",
+    "Hash": "{365AA0C5-3CC1-5220-283C-936B396011B8}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -1447,6 +1447,14 @@
       "CachePath": "63/{6355BA9B-B3C8-0561-A865-FC2371E0DC01}.wem"
      },
      {
+      "Id": "798936612",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "music_lvl1_perc_combat.wav",
+      "CachePath": "E4/{E4642CC8-A379-87EE-AF25-4A3B2DE513B6}.wem"
+     },
+     {
       "Id": "804639612",
       "Language": "SFX",
       "Streaming": "true",
@@ -2588,6 +2596,9 @@
              },
              {
               "Id": "692343264"
+             },
+             {
+              "Id": "798936612"
              },
              {
               "Id": "880962808"
@@ -4571,6 +4582,6 @@
     ]
    }
   ],
-  "FileHash": "{CC2C8A12-B1EC-D675-7B84-05E4C1CC5FC6}"
+  "FileHash": "{C96B50CC-2D51-0DB2-2BE3-55E5C93E564A}"
  }
 }

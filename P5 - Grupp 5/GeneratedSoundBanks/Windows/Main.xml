@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{C54E58BB-4530-99C6-EB11-90453E85C9DC}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{365AA0C5-3CC1-5220-283C-936B396011B8}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -749,6 +749,10 @@
 					<ShortName>Enemy_Ranged_Walk_04.wav</ShortName>
 					<CachePath>63/{6355BA9B-B3C8-0561-A865-FC2371E0DC01}.wem</CachePath>
 				</File>
+				<File Id="798936612" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>music_lvl1_perc_combat.wav</ShortName>
+					<CachePath>E4/{E4642CC8-A379-87EE-AF25-4A3B2DE513B6}.wem</CachePath>
+				</File>
 				<File Id="804639612" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Bassoon_Fras_1_115_bpm_4_4.wav</ShortName>
 					<Path>Media/804639612.wem</Path>
@@ -1262,6 +1266,7 @@
 												<MediaRef Id="624112874"/>
 												<MediaRef Id="685112412"/>
 												<MediaRef Id="692343264"/>
+												<MediaRef Id="798936612"/>
 												<MediaRef Id="880962808"/>
 												<MediaRef Id="1008490840"/>
 												<MediaRef Id="1035406516"/>
@@ -1909,5 +1914,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{2B94A786-8963-A133-4D05-EDB226DDBD51}</FileHash>
+	<FileHash>{ED7FD6AB-C51F-344F-0205-71428659359B}</FileHash>
 </SoundBanksInfo>
