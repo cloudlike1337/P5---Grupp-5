@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{A03765B9-4FE3-7A8E-2741-B508AF90FF03}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{58B11FA1-400D-C8FD-81EF-61C7A38727F1}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -979,10 +979,6 @@
 					<Path>Media/1035406516.wem</Path>
 					<CachePath>F3/{F3F64E7C-D58C-519F-006F-EAB745AEDF5B}.wem</CachePath>
 				</File>
-				<File Id="1044930723" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>SFX_Ambience_Level_2_Water_Loop.wav</ShortName>
-					<CachePath>3D/{3DCFE35F-7235-E681-C373-EA1AA525A44E}.wem</CachePath>
-				</File>
 				<File Id="1047310084" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_menu_back.wav</ShortName>
 					<CachePath>5F/{5F5F010B-0553-DCEB-4C3E-6C8BE3DF9D09}.wem</CachePath>
@@ -1266,6 +1262,7 @@
 												<MediaRef Id="251761951"/>
 												<MediaRef Id="402255390"/>
 												<MediaRef Id="472672620"/>
+												<MediaRef Id="480085336"/>
 												<MediaRef Id="485202166"/>
 												<MediaRef Id="496961361"/>
 												<MediaRef Id="622920933"/>
@@ -1353,7 +1350,6 @@
 						<MediaRef Id="469689034"/>
 						<MediaRef Id="888943405"/>
 						<MediaRef Id="960441896"/>
-						<MediaRef Id="1044930723"/>
 						<MediaRef Id="1064688644"/>
 					</MediaRefs>
 					<AuxBusRefs>
@@ -1846,5 +1842,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{8C1DCD7E-B3C6-4C53-DBE2-73A1DBF19C00}</FileHash>
+	<FileHash>{8C2E5446-74D0-8666-76AA-5733D100C73D}</FileHash>
 </SoundBanksInfo>

@@ -4639,6 +4639,11 @@
 												</RandomSequenceContainer>
 												<Sound Name="SFX_Ambience_Level_2_Water_Loop" ID="{C249E27D-CFBD-4353-A831-85A2763E00A1}" ShortID="19786578">
 													<PropertyList>
+														<Property Name="Inclusion" Type="bool">
+															<ValueList>
+																<Value>False</Value>
+															</ValueList>
+														</Property>
 														<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 														<Property Name="Volume" Type="Real64">
 															<ValueList>
@@ -7665,11 +7670,7 @@
 																<StateGroupList>
 																	<StateGroupInfo>
 																		<StateGroupRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
-																		<StateGroupInfo Name="" ID="{EE989DAC-846B-4B9B-9FC8-B51FA34585C4}" ShortID="816610069">
-																			<PropertyList>
-																				<Property Name="MusicSyncType" Type="int32" Value="2"/>
-																			</PropertyList>
-																		</StateGroupInfo>
+																		<StateGroupInfo Name="" ID="{EE989DAC-846B-4B9B-9FC8-B51FA34585C4}" ShortID="816610069"/>
 																	</StateGroupInfo>
 																</StateGroupList>
 																<CustomStateList>

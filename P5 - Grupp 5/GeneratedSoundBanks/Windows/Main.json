@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{A03765B9-4FE3-7A8E-2741-B508AF90FF03}",
+    "Hash": "{58B11FA1-400D-C8FD-81EF-61C7A38727F1}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -1893,14 +1893,6 @@
       "CachePath": "F3/{F3F64E7C-D58C-519F-006F-EAB745AEDF5B}.wem"
      },
      {
-      "Id": "1044930723",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "SFX_Ambience_Level_2_Water_Loop.wav",
-      "CachePath": "3D/{3DCFE35F-7235-E681-C373-EA1AA525A44E}.wem"
-     },
-     {
       "Id": "1047310084",
       "Language": "SFX",
       "Streaming": "false",
@@ -2607,6 +2599,9 @@
               "Id": "472672620"
              },
              {
+              "Id": "480085336"
+             },
+             {
               "Id": "485202166"
              },
              {
@@ -2848,9 +2843,6 @@
        },
        {
         "Id": "960441896"
-       },
-       {
-        "Id": "1044930723"
        },
        {
         "Id": "1064688644"
@@ -4407,6 +4399,6 @@
     ]
    }
   ],
-  "FileHash": "{ACE13AE6-6E19-BD0F-835A-9CFB249F0C52}"
+  "FileHash": "{221ECD28-E464-0FBC-7ADF-66B4159449C9}"
  }
 }
