@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{365AA0C5-3CC1-5220-283C-936B396011B8}",
+    "Hash": "{369908D9-2F84-6E22-1D53-2A628E74B6C1}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -205,6 +205,14 @@
       "Location": "Memory",
       "ShortName": "sfx_amb_lvl_1_loop.wav",
       "CachePath": "89/{89FE4F2E-08C2-3B02-DF43-73F15813B1CE}.wem"
+     },
+     {
+      "Id": "108913125",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "music_lvl2_cello_phase_3.wav",
+      "CachePath": "4A/{4AF1793A-A07C-FA0C-98D8-25449B59976C}.wem"
      },
      {
       "Id": "121590885",
@@ -419,6 +427,14 @@
       "Location": "Memory",
       "ShortName": "sfx_player_death.wav",
       "CachePath": "29/{29008A2A-6420-671E-B9C1-F7455951DA5B}.wem"
+     },
+     {
+      "Id": "208622560",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "music_lvl2_horror_choir_phase_3.wav",
+      "CachePath": "27/{270B52DC-C9E3-E8ED-FF75-6B201DED80E6}.wem"
      },
      {
       "Id": "220009200",
@@ -1258,14 +1274,6 @@
       "CachePath": "4D/{4DD12DAA-5EB7-5540-4A2F-146FAAA61E90}.wem"
      },
      {
-      "Id": "697446499",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "BridgetoBoss_Test.wav",
-      "CachePath": "3B/{3BC39343-61FF-91FF-D13C-B23687865C6A}.wem"
-     },
-     {
       "Id": "700148494",
       "Language": "SFX",
       "Streaming": "false",
@@ -1452,7 +1460,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "music_lvl1_perc_combat.wav",
-      "CachePath": "E4/{E4642CC8-A379-87EE-AF25-4A3B2DE513B6}.wem"
+      "CachePath": "4A/{4AC4E431-4776-DC50-5E3E-DD94DD3FCABB}.wem"
      },
      {
       "Id": "804639612",
@@ -2643,10 +2651,16 @@
               "Id": "46055768"
              },
              {
+              "Id": "108913125"
+             },
+             {
               "Id": "132421368"
              },
              {
               "Id": "158977092"
+             },
+             {
+              "Id": "208622560"
              },
              {
               "Id": "251761951"
@@ -2674,9 +2688,6 @@
              },
              {
               "Id": "696946437"
-             },
-             {
-              "Id": "697446499"
              },
              {
               "Id": "702160197"
@@ -4582,6 +4593,6 @@
     ]
    }
   ],
-  "FileHash": "{C96B50CC-2D51-0DB2-2BE3-55E5C93E564A}"
+  "FileHash": "{28377E32-AA4A-6436-F4C7-DCB718E59308}"
  }
 }

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{365AA0C5-3CC1-5220-283C-936B396011B8}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{369908D9-2F84-6E22-1D53-2A628E74B6C1}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -104,6 +104,10 @@
 				<File Id="108390951" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_amb_lvl_1_loop.wav</ShortName>
 					<CachePath>89/{89FE4F2E-08C2-3B02-DF43-73F15813B1CE}.wem</CachePath>
+				</File>
+				<File Id="108913125" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>music_lvl2_cello_phase_3.wav</ShortName>
+					<CachePath>4A/{4AF1793A-A07C-FA0C-98D8-25449B59976C}.wem</CachePath>
 				</File>
 				<File Id="121590885" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_WalkV2_04.wav</ShortName>
@@ -214,6 +218,10 @@
 				<File Id="201041031" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_death.wav</ShortName>
 					<CachePath>29/{29008A2A-6420-671E-B9C1-F7455951DA5B}.wem</CachePath>
+				</File>
+				<File Id="208622560" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>music_lvl2_horror_choir_phase_3.wav</ShortName>
+					<CachePath>27/{270B52DC-C9E3-E8ED-FF75-6B201DED80E6}.wem</CachePath>
 				</File>
 				<File Id="220009200" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Boss_boss changes phase.wav</ShortName>
@@ -652,10 +660,6 @@
 					<Path>Media/696946437.wem</Path>
 					<CachePath>4D/{4DD12DAA-5EB7-5540-4A2F-146FAAA61E90}.wem</CachePath>
 				</File>
-				<File Id="697446499" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>BridgetoBoss_Test.wav</ShortName>
-					<CachePath>3B/{3BC39343-61FF-91FF-D13C-B23687865C6A}.wem</CachePath>
-				</File>
 				<File Id="700148494" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Attack_03.wav</ShortName>
 					<CachePath>22/{22B5CCE2-777B-B76D-BF58-B1C79221C18D}.wem</CachePath>
@@ -751,7 +755,7 @@
 				</File>
 				<File Id="798936612" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>music_lvl1_perc_combat.wav</ShortName>
-					<CachePath>E4/{E4642CC8-A379-87EE-AF25-4A3B2DE513B6}.wem</CachePath>
+					<CachePath>4A/{4AC4E431-4776-DC50-5E3E-DD94DD3FCABB}.wem</CachePath>
 				</File>
 				<File Id="804639612" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Bassoon_Fras_1_115_bpm_4_4.wav</ShortName>
@@ -1286,8 +1290,10 @@
 											<SwitchValue GroupType="State" GroupId="1071758680" Id="0" GUID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"/>
 											<MediaRefs>
 												<MediaRef Id="46055768"/>
+												<MediaRef Id="108913125"/>
 												<MediaRef Id="132421368"/>
 												<MediaRef Id="158977092"/>
+												<MediaRef Id="208622560"/>
 												<MediaRef Id="251761951"/>
 												<MediaRef Id="402255390"/>
 												<MediaRef Id="472672620"/>
@@ -1297,7 +1303,6 @@
 												<MediaRef Id="622920933"/>
 												<MediaRef Id="627406204"/>
 												<MediaRef Id="696946437"/>
-												<MediaRef Id="697446499"/>
 												<MediaRef Id="702160197"/>
 												<MediaRef Id="930928911"/>
 											</MediaRefs>
@@ -1914,5 +1919,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{ED7FD6AB-C51F-344F-0205-71428659359B}</FileHash>
+	<FileHash>{D247C16D-D8F7-0EE7-44A1-8365C029FDE9}</FileHash>
 </SoundBanksInfo>

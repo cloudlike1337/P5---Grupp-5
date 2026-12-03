@@ -124,6 +124,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	101479101	Brass_Phrases	.cache\BF\{BF366B89-AB67-AF47-81D1-1FDF37008F93}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Brass_Phrases		317975
 	106054130	New Music Track	.cache\22\{22330C84-F4BB-01D8-1909-B5D24F247DDB}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Defeated\Boss_Defeated\New Music Track		389704
 	108390951	SFX_Ambience_Level_1	.cache\89\{89FE4F2E-08C2-3B02-DF43-73F15813B1CE}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SFX_Ambience_Level_1		715659
+	108913125	Cello_Phase_3	.cache\4A\{4AF1793A-A07C-FA0C-98D8-25449B59976C}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Cello_Phase_3		676389
 	121590885	Popcorn_WalkV2_04	.cache\6C\{6C024871-AA37-8D7C-1E1B-11D2088E7E8A}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Walk\Popcorn_WalkV2_04		3732
 	134170183	Boss_VO_2_02	.cache\44\{4405F104-B6EC-35D5-9EAE-02FACBD62F95}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_Scream\Boss_VO_2_02		19168
 	139243639	Boss_Weak_State_01	.cache\43\{43A37359-89BC-2B26-F8EA-55BF106F8AF0}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\Boss_Weak_State_01		232153
@@ -144,6 +145,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	187459551	Boss_VO_2_06	.cache\4F\{4F9584F1-0C9B-E6AD-2060-0AB1F6137148}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_Take_Damage\Boss_VO_2_06		9299
 	198394824	sfx_spotsound_cursed_swamp_05	.cache\2F\{2F056EC1-7220-0ADE-A80E-5EEF9F0DA7E2}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_2\SpotSounds_Cursed_Swamp\sfx_spotsound_cursed_swamp_05		46665
 	201041031	SFX_Player_Death	.cache\29\{29008A2A-6420-671E-B9C1-F7455951DA5B}.wem		\Containers\Default Work Unit\Audio\SFX\UI\SFX_Player_Death		32039
+	208622560	Choir_Phase_3	.cache\27\{270B52DC-C9E3-E8ED-FF75-6B201DED80E6}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Choir_Phase_3		696422
 	220009200	SFX_Boss_Changes_Phase	.cache\EE\{EEA9AC5B-635A-6BC4-F3A8-089D0E8CE9BD}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_Changes_Phase		17332
 	227956053	SFX_Summoner_Surface	.cache\B3\{B3B43573-CD80-F7BC-93F0-76E743FB6E2A}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Summoner\SFX_Summoner_Surface		23085
 	241595053	Boss_Spawning_Popcorn_02	.cache\64\{649204C6-F356-DF44-6C2E-7C1EDE74FC23}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_Spawns_Popcorn_Enemy\Boss_Spawning_Popcorn_02		16016
@@ -207,7 +209,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	686110478	sfx_spotsound_elk_02	.cache\4E\{4E557AEF-6DB7-22AC-B260-35C276E312FF}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Elks\sfx_spotsound_elk_02		12403
 	686884875	Boss_Idle_Loop	.cache\DB\{DB982AC0-DA58-FAFD-D394-E4365893D5AF}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\Boss_Idle_Loop		154969
 	696222301	sfx_player_heal_01	.cache\E5\{E542F45B-5624-9955-F43D-58B377CED147}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Heal\sfx_player_heal_01		19710
-	697446499	Orchestral layer	.cache\3B\{3BC39343-61FF-91FF-D13C-B23687865C6A}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Orchestral layer		683477
 	700148494	Enemy_Ranged_Attack_03	.cache\22\{22B5CCE2-777B-B76D-BF58-B1C79221C18D}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Ranged\SFX_Ranged_Enemy_AOE_Attack\Enemy_Ranged_Attack_03		11926
 	704569683	sfx_spotsound_bird_06	.cache\E9\{E929FE95-F211-0991-60D7-F698FAB48CCA}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Birds\sfx_spotsound_bird_06		18413
 	707042199	SFX_Walls_Lowering	.cache\8D\{8DA9EE0D-E185-61B7-A6B2-5C3433FB8C2D}.wem		\Containers\Default Work Unit\Audio\SFX\Environment\SFX_Walls_Lowering\SFX_Walls_Lowering		40275
@@ -225,7 +226,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	781835202	sfx_player_vine_ability_02	.cache\50\{50FAD5F6-A139-6405-CF5A-70C1C29F8926}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Vine_Ability\sfx_player_vine_ability_02		18155
 	784629409	sfx_spotsound_swamp_02	.cache\30\{30E18D19-B75C-0A94-422D-3EF5578B6E75}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Swamp\sfx_spotsound_swamp_02		11532
 	793808890	Enemy_Ranged_Walk_04	.cache\63\{6355BA9B-B3C8-0561-A865-FC2371E0DC01}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Ranged\SFX_Ranged_Enemy_Footstep\Enemy_Ranged_Walk_04		10651
-	798936612	Perc_Combat	.cache\E4\{E4642CC8-A379-87EE-AF25-4A3B2DE513B6}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Perc_Combat		1064116
+	798936612	Perc_Combat	.cache\4A\{4AC4E431-4776-DC50-5E3E-DD94DD3FCABB}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Perc_Combat		1005967
 	817286456	Boss_AOE_Attack_Cast03	.cache\4E\{4EE83491-6C48-A78B-744A-881898851D6D}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_AOE_Attack_Cast\Boss_AOE_Attack_Cast03		45065
 	820046013	Popcorn_Death_01	.cache\42\{420CB5DF-421A-0ED5-B215-8402AFCDD1E5}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Death\Popcorn_Death_01		11876
 	830268901	sfx_player_melee_attack_05	.cache\0E\{0E7B8D51-3A9B-3761-A598-D14A55936C49}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Melee_Attack\sfx_player_melee_attack_05		4113
