@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{52AA6414-DD6B-5F37-F0F2-646CC8E1B923}",
+    "Hash": "{D9B84441-AF18-5E9D-6EDE-26523E38B38A}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -1232,6 +1232,14 @@
       "ShortName": "lvl2_violin_pad_02.wav",
       "Path": "Media/696946437.wem",
       "CachePath": "4D/{4DD12DAA-5EB7-5540-4A2F-146FAAA61E90}.wem"
+     },
+     {
+      "Id": "697446499",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "BridgetoBoss_Test.wav",
+      "CachePath": "3B/{3BC39343-61FF-91FF-D13C-B23687865C6A}.wem"
      },
      {
       "Id": "700148494",
@@ -2615,6 +2623,9 @@
              },
              {
               "Id": "696946437"
+             },
+             {
+              "Id": "697446499"
              },
              {
               "Id": "702160197"
@@ -4399,6 +4410,6 @@
     ]
    }
   ],
-  "FileHash": "{F1A130F0-4831-B54B-A1DE-12F115CDB842}"
+  "FileHash": "{86E06F25-C4C1-ECE6-416D-02DFA29AB190}"
  }
 }

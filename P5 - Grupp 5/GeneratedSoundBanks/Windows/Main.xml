@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{52AA6414-DD6B-5F37-F0F2-646CC8E1B923}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{D9B84441-AF18-5E9D-6EDE-26523E38B38A}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -640,6 +640,10 @@
 					<Path>Media/696946437.wem</Path>
 					<CachePath>4D/{4DD12DAA-5EB7-5540-4A2F-146FAAA61E90}.wem</CachePath>
 				</File>
+				<File Id="697446499" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>BridgetoBoss_Test.wav</ShortName>
+					<CachePath>3B/{3BC39343-61FF-91FF-D13C-B23687865C6A}.wem</CachePath>
+				</File>
 				<File Id="700148494" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Attack_03.wav</ShortName>
 					<CachePath>22/{22B5CCE2-777B-B76D-BF58-B1C79221C18D}.wem</CachePath>
@@ -1268,6 +1272,7 @@
 												<MediaRef Id="622920933"/>
 												<MediaRef Id="627406204"/>
 												<MediaRef Id="696946437"/>
+												<MediaRef Id="697446499"/>
 												<MediaRef Id="702160197"/>
 												<MediaRef Id="930928911"/>
 											</MediaRefs>
@@ -1842,5 +1847,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{5A4F1A01-287D-9581-AC0C-52CCE7CFD0BB}</FileHash>
+	<FileHash>{05D1838C-72C3-6AAB-692F-3E7B5DAFFED9}</FileHash>
 </SoundBanksInfo>

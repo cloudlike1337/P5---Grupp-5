@@ -199,6 +199,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	686110478	sfx_spotsound_elk_02	.cache\4E\{4E557AEF-6DB7-22AC-B260-35C276E312FF}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Elks\sfx_spotsound_elk_02		12403
 	686884875	Boss_Idle_Loop	.cache\DB\{DB982AC0-DA58-FAFD-D394-E4365893D5AF}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\Boss_Idle_Loop		154969
 	696222301	sfx_player_heal_01	.cache\E5\{E542F45B-5624-9955-F43D-58B377CED147}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Heal\sfx_player_heal_01		19710
+	697446499	Orchestral layer	.cache\3B\{3BC39343-61FF-91FF-D13C-B23687865C6A}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Orchestral layer		683477
 	700148494	Enemy_Ranged_Attack_03	.cache\22\{22B5CCE2-777B-B76D-BF58-B1C79221C18D}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Ranged\SFX_Ranged_Enemy_AOE_Attack\Enemy_Ranged_Attack_03		11926
 	704569683	sfx_spotsound_bird_06	.cache\E9\{E929FE95-F211-0991-60D7-F698FAB48CCA}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Birds\sfx_spotsound_bird_06		18413
 	707042199	SFX_Walls_Lowering	.cache\8D\{8DA9EE0D-E185-61B7-A6B2-5C3433FB8C2D}.wem		\Containers\Default Work Unit\Audio\SFX\Environment\SFX_Walls_Lowering\SFX_Walls_Lowering		40275

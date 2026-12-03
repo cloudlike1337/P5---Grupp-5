@@ -10,12 +10,28 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{C5A38359-92A7-BD0C-56C7-ADEAB3B5221E}",
+    "Hash": "{79A0DA58-6652-3F9E-84C6-B91036DE450F}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
     "Plugins": {
      "ShareSets": [
+      {
+       "Id": "449402771",
+       "Name": "Music_Bus_Meter",
+       "ObjectPath": "\\Effects\\Default Work Unit\\Music_Bus_Meter",
+       "GUID": "{BAC391FF-19C5-4905-876C-C985595D0BFE}",
+       "LibName": "Wwise Meter",
+       "LibId": "8454147"
+      },
+      {
+       "Id": "1092022603",
+       "Name": "SFX_Bus_Meter",
+       "ObjectPath": "\\Effects\\Default Work Unit\\SFX_Bus_Meter",
+       "GUID": "{6BF309E1-5D87-476A-9998-AB6F22AD1202}",
+       "LibName": "Wwise Meter",
+       "LibId": "8454147"
+      },
       {
        "Id": "1459522457",
        "Name": "Brick_Wall_Minus_1dB_Peak_Fast_Release",
@@ -23,6 +39,14 @@
        "GUID": "{2144284E-7ADD-4341-86A4-4E468BEC9A2D}",
        "LibName": "Wwise Peak Limiter",
        "LibId": "7208963"
+      },
+      {
+       "Id": "2304739278",
+       "Name": "UI_Bus_Meter",
+       "ObjectPath": "\\Effects\\Default Work Unit\\UI_Bus_Meter",
+       "GUID": "{83752419-006F-47BA-8918-F60B4DD8C047}",
+       "LibName": "Wwise Meter",
+       "LibId": "8454147"
       },
       {
        "Id": "3164629247",
@@ -73,7 +97,14 @@
       "Name": "SFX_Bus",
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\SFX_Bus",
       "GUID": "{80DF9B72-335B-4CB2-91A4-9AEC3C3E6BF2}",
-      "Color": "2"
+      "Color": "2",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "1092022603"
+        }
+       ]
+      }
      },
      {
       "Id": "1138681361",
@@ -142,14 +173,28 @@
       "Name": "Music_Bus",
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Music_Bus",
       "GUID": "{5E49B1A1-CEE3-4513-815D-D638D6D9580F}",
-      "Color": "10"
+      "Color": "10",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "449402771"
+        }
+       ]
+      }
      },
      {
       "Id": "3247222208",
       "Name": "UI_Bus",
       "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\UI_Bus",
       "GUID": "{86F6C2EF-C9B6-4CCE-A4EC-C2C4955A7D68}",
-      "Color": "26"
+      "Color": "26",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "2304739278"
+        }
+       ]
+      }
      }
     ],
     "AuxBusses": [
@@ -205,6 +250,12 @@
       "Color": "19"
      },
      {
+      "Id": "534515532",
+      "Name": "RTPC_Music_Ducking",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Sidechain_Parameters\\RTPC_Music_Ducking",
+      "GUID": "{C5FEDC7D-A67E-49C0-B303-702DF083C385}"
+     },
+     {
       "Id": "822163944",
       "Name": "SS_Air_RPM",
       "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_RPM",
@@ -228,6 +279,12 @@
       "Name": "SS_Air_Fear",
       "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_Fear",
       "GUID": "{F72E0659-4346-4E1C-A1B1-DAB46A05101E}"
+     },
+     {
+      "Id": "1520141025",
+      "Name": "RTPC_AMB_Ducking",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Sidechain_Parameters\\RTPC_AMB_Ducking",
+      "GUID": "{9ABC8413-022B-473D-9CDA-49DB664CA77F}"
      },
      {
       "Id": "1564184899",
@@ -949,6 +1006,6 @@
     ]
    }
   ],
-  "FileHash": "{035481D3-2360-BCFB-06A2-3794E4BEF71A}"
+  "FileHash": "{F5433462-6C00-725C-2BEE-8BE016AB73EC}"
  }
 }

@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" GUID="{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}" Language="SFX" Hash="{C5A38359-92A7-BD0C-56C7-ADEAB3B5221E}">
+		<SoundBank Id="1355168291" Type="User" GUID="{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}" Language="SFX" Hash="{79A0DA58-6652-3F9E-84C6-B91036DE450F}">
 			<ObjectPath>Init</ObjectPath>
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
 			<Plugins>
 				<ShareSets>
+					<Plugin Id="449402771" Name="Music_Bus_Meter" ObjectPath="\Effects\Default Work Unit\Music_Bus_Meter" GUID="{BAC391FF-19C5-4905-876C-C985595D0BFE}" LibName="Wwise Meter" LibId="8454147"/>
+					<Plugin Id="1092022603" Name="SFX_Bus_Meter" ObjectPath="\Effects\Default Work Unit\SFX_Bus_Meter" GUID="{6BF309E1-5D87-476A-9998-AB6F22AD1202}" LibName="Wwise Meter" LibId="8454147"/>
 					<Plugin Id="1459522457" Name="Brick_Wall_Minus_1dB_Peak_Fast_Release" ObjectPath="\Effects\Factory Effects\Peak Limiter\Brick_Wall_Minus_1dB_Peak_Fast_Release" GUID="{2144284E-7ADD-4341-86A4-4E468BEC9A2D}" LibName="Wwise Peak Limiter" LibId="7208963"/>
+					<Plugin Id="2304739278" Name="UI_Bus_Meter" ObjectPath="\Effects\Default Work Unit\UI_Bus_Meter" GUID="{83752419-006F-47BA-8918-F60B4DD8C047}" LibName="Wwise Meter" LibId="8454147"/>
 					<Plugin Id="3164629247" Name="Holy" ObjectPath="\Effects\Factory Effects\RoomVerb\Cathedrals\Holy" GUID="{CC7B8638-C670-4AD5-B3FB-331EA81037F6}" LibName="Wwise RoomVerb" LibId="7733251"/>
 					<Plugin Id="3701691487" Name="Hall_Large_Bright" ObjectPath="\Effects\Factory Effects\RoomVerb\Halls\Hall_Large_Bright" GUID="{CB602948-2D1D-4977-A8D5-378184293E80}" LibName="Wwise RoomVerb" LibId="7733251"/>
 				</ShareSets>
@@ -18,7 +21,13 @@
 			</Plugins>
 			<Busses>
 				<Bus Id="174546974" Name="Ambience_Bus" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Ambience_Bus" GUID="{218F2199-D017-4D27-B3F4-B97BEE97A7A5}" Color="10"/>
-				<Bus Id="213475909" Name="SFX_Bus" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\SFX_Bus" GUID="{80DF9B72-335B-4CB2-91A4-9AEC3C3E6BF2}" Color="2"/>
+				<Bus Id="213475909" Name="SFX_Bus" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\SFX_Bus" GUID="{80DF9B72-335B-4CB2-91A4-9AEC3C3E6BF2}" Color="2">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="1092022603"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
 				<Bus Id="1138681361" Name="Player_Bus" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\SFX_Bus\Player_Bus" GUID="{EF8A304E-46F2-4B07-9434-3F16F27BAEDF}" Color="2">
 					<AuxBusRefs>
 						<AuxBusRef Id="1492744757" Name="World_Reverb_Bus" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\World_Reverb_Bus" GUID="{CFB7F189-F476-49D7-B3A8-C0828CFC09CE}" Color="4"/>
@@ -41,8 +50,20 @@
 						</ShareSets>
 					</PluginRefs>
 				</Bus>
-				<Bus Id="2680856269" Name="Music_Bus" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Music_Bus" GUID="{5E49B1A1-CEE3-4513-815D-D638D6D9580F}" Color="10"/>
-				<Bus Id="3247222208" Name="UI_Bus" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\UI_Bus" GUID="{86F6C2EF-C9B6-4CCE-A4EC-C2C4955A7D68}" Color="26"/>
+				<Bus Id="2680856269" Name="Music_Bus" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Music_Bus" GUID="{5E49B1A1-CEE3-4513-815D-D638D6D9580F}" Color="10">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="449402771"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="3247222208" Name="UI_Bus" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\UI_Bus" GUID="{86F6C2EF-C9B6-4CCE-A4EC-C2C4955A7D68}" Color="26">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2304739278"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
 			</Busses>
 			<AuxBusses>
 				<AuxBus Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4">
@@ -69,10 +90,12 @@
 			</AuxBusses>
 			<GameParameters>
 				<GameParameter Id="509499584" Name="AMB_Volume" ObjectPath="\Game Parameters\Default Work Unit\Volume_Parameters\AMB_Volume" GUID="{4AD3C33B-306E-4294-8F22-7F32D279A0DC}" Color="19"/>
+				<GameParameter Id="534515532" Name="RTPC_Music_Ducking" ObjectPath="\Game Parameters\Default Work Unit\Sidechain_Parameters\RTPC_Music_Ducking" GUID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}"/>
 				<GameParameter Id="822163944" Name="SS_Air_RPM" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_RPM" GUID="{A34890AB-B9D5-4526-A64D-5290C43EF2DC}"/>
 				<GameParameter Id="1006694123" Name="Music_Volume" ObjectPath="\Game Parameters\Default Work Unit\Volume_Parameters\Music_Volume" GUID="{12D330C0-D9F2-4B58-957C-293464504C04}" Color="10"/>
 				<GameParameter Id="1029930033" Name="SS_Air_Fury" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Fury" GUID="{A2AE79DC-CA3A-46BA-9652-9986C322A87B}"/>
 				<GameParameter Id="1351367891" Name="SS_Air_Fear" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Fear" GUID="{F72E0659-4346-4E1C-A1B1-DAB46A05101E}"/>
+				<GameParameter Id="1520141025" Name="RTPC_AMB_Ducking" ObjectPath="\Game Parameters\Default Work Unit\Sidechain_Parameters\RTPC_AMB_Ducking" GUID="{9ABC8413-022B-473D-9CDA-49DB664CA77F}"/>
 				<GameParameter Id="1564184899" Name="SFX_Volume" ObjectPath="\Game Parameters\Default Work Unit\Volume_Parameters\SFX_Volume" GUID="{A6FE15B2-C0DD-4E7B-B844-A0C0B468DED4}" Color="2"/>
 				<GameParameter Id="2648548617" Name="SS_Air_Month" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Month" GUID="{09E2B445-C4A3-447F-B3CA-818A1D925EF7}"/>
 				<GameParameter Id="3002758120" Name="SS_Air_Freefall" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Freefall" GUID="{2F2DFE37-4F9E-4D94-83D8-53CCA39781AD}"/>
@@ -263,5 +286,5 @@
 			</AcousticTextures>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{73A6AA68-F5A0-FE74-2BB0-99A1DD370FC4}</FileHash>
+	<FileHash>{BB76E4B6-3FE4-6F14-9474-037E89D00843}</FileHash>
 </SoundBanksInfo>
