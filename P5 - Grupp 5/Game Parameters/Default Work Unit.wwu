@@ -44,6 +44,13 @@
 								<Property Name="Min" Type="Real64" Value="-48"/>
 							</PropertyList>
 						</GameParameter>
+						<GameParameter Name="RTPC_AMB_Ducking" ID="{9ABC8413-022B-473D-9CDA-49DB664CA77F}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="-48"/>
+								<Property Name="Max" Type="Real64" Value="0"/>
+								<Property Name="Min" Type="Real64" Value="-48"/>
+							</PropertyList>
+						</GameParameter>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

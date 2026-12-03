@@ -32,7 +32,7 @@
 					</PropertyList>
 					<ReferenceList>
 						<Reference Name="GameParameter">
-							<ObjectRef Name="RTPC_Music_Ducking" ID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
+							<ObjectRef Name="RTPC_AMB_Ducking" ID="{9ABC8413-022B-473D-9CDA-49DB664CA77F}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
 						</Reference>
 					</ReferenceList>
 				</Effect>
