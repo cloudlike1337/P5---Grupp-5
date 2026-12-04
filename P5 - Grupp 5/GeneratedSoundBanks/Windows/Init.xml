@@ -90,14 +90,14 @@
 			</AuxBusses>
 			<GameParameters>
 				<GameParameter Id="509499584" Name="AMB_Volume" ObjectPath="\Game Parameters\Default Work Unit\Volume_Parameters\AMB_Volume" GUID="{4AD3C33B-306E-4294-8F22-7F32D279A0DC}" Color="19"/>
-				<GameParameter Id="534515532" Name="RTPC_Music_Ducking" ObjectPath="\Game Parameters\Default Work Unit\Sidechain_Parameters\RTPC_Music_Ducking" GUID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}"/>
+				<GameParameter Id="534515532" Name="RTPC_Music_Ducking" ObjectPath="\Game Parameters\Default Work Unit\Sidechain_Parameters\RTPC_Music_Ducking" GUID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}" Color="26"/>
 				<GameParameter Id="822163944" Name="SS_Air_RPM" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_RPM" GUID="{A34890AB-B9D5-4526-A64D-5290C43EF2DC}"/>
 				<GameParameter Id="1006694123" Name="Music_Volume" ObjectPath="\Game Parameters\Default Work Unit\Volume_Parameters\Music_Volume" GUID="{12D330C0-D9F2-4B58-957C-293464504C04}" Color="10"/>
 				<GameParameter Id="1029930033" Name="SS_Air_Fury" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Fury" GUID="{A2AE79DC-CA3A-46BA-9652-9986C322A87B}"/>
 				<GameParameter Id="1351367891" Name="SS_Air_Fear" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Fear" GUID="{F72E0659-4346-4E1C-A1B1-DAB46A05101E}"/>
-				<GameParameter Id="1520141025" Name="RTPC_AMB_Ducking" ObjectPath="\Game Parameters\Default Work Unit\Sidechain_Parameters\RTPC_AMB_Ducking" GUID="{9ABC8413-022B-473D-9CDA-49DB664CA77F}"/>
+				<GameParameter Id="1520141025" Name="RTPC_AMB_Ducking" ObjectPath="\Game Parameters\Default Work Unit\Sidechain_Parameters\RTPC_AMB_Ducking" GUID="{9ABC8413-022B-473D-9CDA-49DB664CA77F}" Color="26"/>
 				<GameParameter Id="1564184899" Name="SFX_Volume" ObjectPath="\Game Parameters\Default Work Unit\Volume_Parameters\SFX_Volume" GUID="{A6FE15B2-C0DD-4E7B-B844-A0C0B468DED4}" Color="2"/>
-				<GameParameter Id="1849387387" Name="RTPC_Player_Death_Ducking" ObjectPath="\Game Parameters\Default Work Unit\Sidechain_Parameters\RTPC_Player_Death_Ducking" GUID="{13470A19-4503-4681-9C2E-C676F67DA36F}"/>
+				<GameParameter Id="1849387387" Name="RTPC_Player_Death_Ducking" ObjectPath="\Game Parameters\Default Work Unit\Sidechain_Parameters\RTPC_Player_Death_Ducking" GUID="{13470A19-4503-4681-9C2E-C676F67DA36F}" Color="26"/>
 				<GameParameter Id="2648548617" Name="SS_Air_Month" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Month" GUID="{09E2B445-C4A3-447F-B3CA-818A1D925EF7}"/>
 				<GameParameter Id="3002758120" Name="SS_Air_Freefall" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Freefall" GUID="{2F2DFE37-4F9E-4D94-83D8-53CCA39781AD}"/>
 				<GameParameter Id="3074696722" Name="SS_Air_Size" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Size" GUID="{1329EBEF-A193-472E-A38C-64668B494879}"/>
@@ -108,59 +108,59 @@
 				<GameParameter Id="4179668880" Name="Master_Volume" ObjectPath="\Game Parameters\Default Work Unit\Volume_Parameters\Master_Volume" GUID="{FAD577D4-77A7-491A-AD8A-C03F46BC7BAA}" Color="4"/>
 			</GameParameters>
 			<StateGroups>
-				<StateGroup Id="1021618141" Name="MusicState" ObjectPath="\States\Default Work Unit\MusicState" GUID="{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}">
+				<StateGroup Id="1021618141" Name="MusicState" ObjectPath="\States\Default Work Unit\MusicState" GUID="{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}" Color="10">
 					<States>
-						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\MusicState\None" GUID="{199A87F7-ED8A-4ECC-A386-6955F72BBACB}"/>
-						<State Id="1290008369" Name="Level_1" ObjectPath="\States\Default Work Unit\MusicState\Level_1" GUID="{98DC2064-B770-44DC-92CF-9A1CC844B401}"/>
-						<State Id="1290008370" Name="Level_2" ObjectPath="\States\Default Work Unit\MusicState\Level_2" GUID="{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}"/>
-						<State Id="1560169506" Name="Boss" ObjectPath="\States\Default Work Unit\MusicState\Boss" GUID="{55F458D8-CE6A-4445-A999-E4A749DD4646}"/>
-						<State Id="1902328555" Name="Boss_Defeated" ObjectPath="\States\Default Work Unit\MusicState\Boss_Defeated" GUID="{652DF225-BEE0-4B27-98A5-53BC3A407323}"/>
-						<State Id="2868612066" Name="Boss_Outro" ObjectPath="\States\Default Work Unit\MusicState\Boss_Outro" GUID="{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"/>
-						<State Id="3604647259" Name="MainMenu" ObjectPath="\States\Default Work Unit\MusicState\MainMenu" GUID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}"/>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\MusicState\None" GUID="{199A87F7-ED8A-4ECC-A386-6955F72BBACB}" Color="10"/>
+						<State Id="1290008369" Name="Level_1" ObjectPath="\States\Default Work Unit\MusicState\Level_1" GUID="{98DC2064-B770-44DC-92CF-9A1CC844B401}" Color="10"/>
+						<State Id="1290008370" Name="Level_2" ObjectPath="\States\Default Work Unit\MusicState\Level_2" GUID="{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}" Color="10"/>
+						<State Id="1560169506" Name="Boss" ObjectPath="\States\Default Work Unit\MusicState\Boss" GUID="{55F458D8-CE6A-4445-A999-E4A749DD4646}" Color="10"/>
+						<State Id="1902328555" Name="Boss_Defeated" ObjectPath="\States\Default Work Unit\MusicState\Boss_Defeated" GUID="{652DF225-BEE0-4B27-98A5-53BC3A407323}" Color="10"/>
+						<State Id="2868612066" Name="Boss_Outro" ObjectPath="\States\Default Work Unit\MusicState\Boss_Outro" GUID="{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}" Color="10"/>
+						<State Id="3604647259" Name="MainMenu" ObjectPath="\States\Default Work Unit\MusicState\MainMenu" GUID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" Color="10"/>
 					</States>
 				</StateGroup>
-				<StateGroup Id="1071758680" Name="CombatState" ObjectPath="\States\Default Work Unit\CombatState" GUID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}">
+				<StateGroup Id="1071758680" Name="CombatState" ObjectPath="\States\Default Work Unit\CombatState" GUID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" Color="10">
 					<States>
-						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\CombatState\None" GUID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>
-						<State Id="2582085496" Name="Exploration" ObjectPath="\States\Default Work Unit\CombatState\Exploration" GUID="{A65E5550-6FAC-4205-B003-DE460AC4D628}"/>
-						<State Id="2764240573" Name="Combat" ObjectPath="\States\Default Work Unit\CombatState\Combat" GUID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"/>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\CombatState\None" GUID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}" Color="10"/>
+						<State Id="2582085496" Name="Exploration" ObjectPath="\States\Default Work Unit\CombatState\Exploration" GUID="{A65E5550-6FAC-4205-B003-DE460AC4D628}" Color="10"/>
+						<State Id="2764240573" Name="Combat" ObjectPath="\States\Default Work Unit\CombatState\Combat" GUID="{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}" Color="10"/>
 					</States>
 				</StateGroup>
-				<StateGroup Id="4091656514" Name="GameState" ObjectPath="\States\Default Work Unit\GameState" GUID="{3B8D3FCA-A7A0-448A-B851-E251D3B31071}">
+				<StateGroup Id="4091656514" Name="GameState" ObjectPath="\States\Default Work Unit\GameState" GUID="{3B8D3FCA-A7A0-448A-B851-E251D3B31071}" Color="10">
 					<States>
-						<State Id="319258907" Name="Paused" ObjectPath="\States\Default Work Unit\GameState\Paused" GUID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
-						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\GameState\None" GUID="{65C0D360-9FB3-4EA5-91F5-EED73D5EB045}"/>
-						<State Id="1365518790" Name="Unpaused" ObjectPath="\States\Default Work Unit\GameState\Unpaused" GUID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
+						<State Id="319258907" Name="Paused" ObjectPath="\States\Default Work Unit\GameState\Paused" GUID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}" Color="10"/>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\GameState\None" GUID="{65C0D360-9FB3-4EA5-91F5-EED73D5EB045}" Color="10"/>
+						<State Id="1365518790" Name="Unpaused" ObjectPath="\States\Default Work Unit\GameState\Unpaused" GUID="{F9004D00-A333-4204-A283-DD90C8F159C8}" Color="10"/>
 					</States>
 				</StateGroup>
 			</StateGroups>
 			<SwitchGroups>
-				<SwitchGroup Id="255720269" Name="MainThemeSwitch" ObjectPath="\Switches\Default Work Unit\MainThemeSwitch" GUID="{F678C133-757B-4818-BA7A-355D78D8DB8C}">
+				<SwitchGroup Id="255720269" Name="MainThemeSwitch" ObjectPath="\Switches\Default Work Unit\MainThemeSwitch" GUID="{F678C133-757B-4818-BA7A-355D78D8DB8C}" Color="10">
 					<Switches>
-						<Switch Id="435005117" Name="IntroCutscene" ObjectPath="\Switches\Default Work Unit\MainThemeSwitch\IntroCutscene" GUID="{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}"/>
-						<Switch Id="3604647259" Name="MainMenu" ObjectPath="\Switches\Default Work Unit\MainThemeSwitch\MainMenu" GUID="{82B439CF-CD04-4AED-99DF-C8C79947E1B6}"/>
+						<Switch Id="435005117" Name="IntroCutscene" ObjectPath="\Switches\Default Work Unit\MainThemeSwitch\IntroCutscene" GUID="{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}" Color="10"/>
+						<Switch Id="3604647259" Name="MainMenu" ObjectPath="\Switches\Default Work Unit\MainThemeSwitch\MainMenu" GUID="{82B439CF-CD04-4AED-99DF-C8C79947E1B6}" Color="10"/>
 					</Switches>
 				</SwitchGroup>
-				<SwitchGroup Id="1255199230" Name="LevelPhase" ObjectPath="\Switches\Default Work Unit\LevelPhase" GUID="{5A3A131D-2992-4DC6-8965-ABC121062022}">
+				<SwitchGroup Id="1255199230" Name="LevelPhase" ObjectPath="\Switches\Default Work Unit\LevelPhase" GUID="{5A3A131D-2992-4DC6-8965-ABC121062022}" Color="10">
 					<Switches>
-						<Switch Id="1622949420" Name="Phase_3" ObjectPath="\Switches\Default Work Unit\LevelPhase\Phase_3" GUID="{08705478-DD0C-4493-B003-C1D609AF0DD8}"/>
-						<Switch Id="1622949421" Name="Phase_2" ObjectPath="\Switches\Default Work Unit\LevelPhase\Phase_2" GUID="{DEDE47E0-6B05-4D87-869B-168D932ADAE7}"/>
-						<Switch Id="1622949422" Name="Phase_1" ObjectPath="\Switches\Default Work Unit\LevelPhase\Phase_1" GUID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}"/>
+						<Switch Id="1622949420" Name="Phase_3" ObjectPath="\Switches\Default Work Unit\LevelPhase\Phase_3" GUID="{08705478-DD0C-4493-B003-C1D609AF0DD8}" Color="10"/>
+						<Switch Id="1622949421" Name="Phase_2" ObjectPath="\Switches\Default Work Unit\LevelPhase\Phase_2" GUID="{DEDE47E0-6B05-4D87-869B-168D932ADAE7}" Color="10"/>
+						<Switch Id="1622949422" Name="Phase_1" ObjectPath="\Switches\Default Work Unit\LevelPhase\Phase_1" GUID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}" Color="10"/>
 					</Switches>
 				</SwitchGroup>
-				<SwitchGroup Id="3011728793" Name="BossState" ObjectPath="\Switches\Default Work Unit\BossState" GUID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}">
+				<SwitchGroup Id="3011728793" Name="BossState" ObjectPath="\Switches\Default Work Unit\BossState" GUID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}" Color="10">
 					<Switches>
-						<Switch Id="1622949420" Name="Phase_3" ObjectPath="\Switches\Default Work Unit\BossState\Phase_3" GUID="{53A078E6-0351-4C21-9CAB-A4660EF6F3EF}"/>
-						<Switch Id="1622949421" Name="Phase_2" ObjectPath="\Switches\Default Work Unit\BossState\Phase_2" GUID="{A5429842-949C-4281-84E3-9412945719CA}"/>
-						<Switch Id="1622949422" Name="Phase_1" ObjectPath="\Switches\Default Work Unit\BossState\Phase_1" GUID="{014AC944-E9F0-4D83-B44A-C6C0D86769E7}"/>
+						<Switch Id="1622949420" Name="Phase_3" ObjectPath="\Switches\Default Work Unit\BossState\Phase_3" GUID="{53A078E6-0351-4C21-9CAB-A4660EF6F3EF}" Color="10"/>
+						<Switch Id="1622949421" Name="Phase_2" ObjectPath="\Switches\Default Work Unit\BossState\Phase_2" GUID="{A5429842-949C-4281-84E3-9412945719CA}" Color="10"/>
+						<Switch Id="1622949422" Name="Phase_1" ObjectPath="\Switches\Default Work Unit\BossState\Phase_1" GUID="{014AC944-E9F0-4D83-B44A-C6C0D86769E7}" Color="10"/>
 					</Switches>
 				</SwitchGroup>
-				<SwitchGroup Id="3287431056" Name="FootstepMaterial" ObjectPath="\Switches\Default Work Unit\FootstepMaterial" GUID="{DB43C544-24A7-4823-8427-DECE39FABCC9}">
+				<SwitchGroup Id="3287431056" Name="FootstepMaterial" ObjectPath="\Switches\Default Work Unit\FootstepMaterial" GUID="{DB43C544-24A7-4823-8427-DECE39FABCC9}" Color="2">
 					<Switches>
-						<Switch Id="1153642577" Name="Flesh" ObjectPath="\Switches\Default Work Unit\FootstepMaterial\Flesh" GUID="{EC8F91A9-12FC-4065-8208-8CEA244CAF75}"/>
-						<Switch Id="1510358672" Name="Roots" ObjectPath="\Switches\Default Work Unit\FootstepMaterial\Roots" GUID="{D49B6C19-AE4C-4C80-B27C-38E4BDEF6214}"/>
-						<Switch Id="2058049674" Name="Wood" ObjectPath="\Switches\Default Work Unit\FootstepMaterial\Wood" GUID="{2BF59763-69F0-49B3-B659-81DBCA28A6B5}"/>
-						<Switch Id="4248645337" Name="Grass" ObjectPath="\Switches\Default Work Unit\FootstepMaterial\Grass" GUID="{702B5BA7-7AC4-4973-90FB-EEBB98B2737B}"/>
+						<Switch Id="1153642577" Name="Flesh" ObjectPath="\Switches\Default Work Unit\FootstepMaterial\Flesh" GUID="{EC8F91A9-12FC-4065-8208-8CEA244CAF75}" Color="2"/>
+						<Switch Id="1510358672" Name="Roots" ObjectPath="\Switches\Default Work Unit\FootstepMaterial\Roots" GUID="{D49B6C19-AE4C-4C80-B27C-38E4BDEF6214}" Color="2"/>
+						<Switch Id="2058049674" Name="Wood" ObjectPath="\Switches\Default Work Unit\FootstepMaterial\Wood" GUID="{2BF59763-69F0-49B3-B659-81DBCA28A6B5}" Color="2"/>
+						<Switch Id="4248645337" Name="Grass" ObjectPath="\Switches\Default Work Unit\FootstepMaterial\Grass" GUID="{702B5BA7-7AC4-4973-90FB-EEBB98B2737B}" Color="2"/>
 					</Switches>
 				</SwitchGroup>
 			</SwitchGroups>
@@ -294,5 +294,5 @@
 			</AcousticTextures>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{56971D53-D118-57BD-977B-635A4AF958C4}</FileHash>
+	<FileHash>{E4266D6E-DC55-EB66-9959-B5677D86F99B}</FileHash>
 </SoundBanksInfo>

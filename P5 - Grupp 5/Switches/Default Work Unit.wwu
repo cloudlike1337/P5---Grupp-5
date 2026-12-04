@@ -4,6 +4,10 @@
 		<WorkUnit Name="Default Work Unit" ID="{99A3736E-C74B-4872-84E0-A96883CA1631}" PersistMode="Standalone">
 			<ChildrenList>
 				<SwitchGroup Name="BossState" ID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Switch Name="Phase_1" ID="{014AC944-E9F0-4D83-B44A-C6C0D86769E7}"/>
 						<Switch Name="Phase_2" ID="{A5429842-949C-4281-84E3-9412945719CA}"/>
@@ -11,6 +15,10 @@
 					</ChildrenList>
 				</SwitchGroup>
 				<SwitchGroup Name="FootstepMaterial" ID="{DB43C544-24A7-4823-8427-DECE39FABCC9}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="2"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Switch Name="Grass" ID="{702B5BA7-7AC4-4973-90FB-EEBB98B2737B}"/>
 						<Switch Name="Flesh" ID="{EC8F91A9-12FC-4065-8208-8CEA244CAF75}"/>
@@ -19,6 +27,10 @@
 					</ChildrenList>
 				</SwitchGroup>
 				<SwitchGroup Name="LevelPhase" ID="{5A3A131D-2992-4DC6-8965-ABC121062022}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Switch Name="Phase_1" ID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}"/>
 						<Switch Name="Phase_2" ID="{DEDE47E0-6B05-4D87-869B-168D932ADAE7}"/>
@@ -26,6 +38,10 @@
 					</ChildrenList>
 				</SwitchGroup>
 				<SwitchGroup Name="MainThemeSwitch" ID="{F678C133-757B-4818-BA7A-355D78D8DB8C}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
 					<ChildrenList>
 						<Switch Name="MainMenu" ID="{82B439CF-CD04-4AED-99DF-C8C79947E1B6}"/>
 						<Switch Name="IntroCutscene" ID="{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}"/>

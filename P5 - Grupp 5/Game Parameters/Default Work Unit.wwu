@@ -39,23 +39,29 @@
 					<ChildrenList>
 						<GameParameter Name="RTPC_Music_Ducking" ID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}">
 							<PropertyList>
+								<Property Name="Color" Type="int16" Value="26"/>
 								<Property Name="InitialValue" Type="Real64" Value="-48"/>
 								<Property Name="Max" Type="Real64" Value="0"/>
 								<Property Name="Min" Type="Real64" Value="-48"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
 							</PropertyList>
 						</GameParameter>
 						<GameParameter Name="RTPC_AMB_Ducking" ID="{9ABC8413-022B-473D-9CDA-49DB664CA77F}">
 							<PropertyList>
+								<Property Name="Color" Type="int16" Value="26"/>
 								<Property Name="InitialValue" Type="Real64" Value="-48"/>
 								<Property Name="Max" Type="Real64" Value="0"/>
 								<Property Name="Min" Type="Real64" Value="-48"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
 							</PropertyList>
 						</GameParameter>
 						<GameParameter Name="RTPC_Player_Death_Ducking" ID="{13470A19-4503-4681-9C2E-C676F67DA36F}">
 							<PropertyList>
+								<Property Name="Color" Type="int16" Value="26"/>
 								<Property Name="InitialValue" Type="Real64" Value="-48"/>
 								<Property Name="Max" Type="Real64" Value="0"/>
 								<Property Name="Min" Type="Real64" Value="-48"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
 							</PropertyList>
 						</GameParameter>
 					</ChildrenList>

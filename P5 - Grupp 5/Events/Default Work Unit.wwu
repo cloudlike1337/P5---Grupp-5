@@ -847,6 +847,16 @@
 												</Reference>
 											</ReferenceList>
 										</Action>
+										<Action Name="" ID="{98E0965F-30DF-40AB-A332-315227CAE50C}" ShortID="456563623">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="23"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="MainMenu" ID="{82B439CF-CD04-4AED-99DF-C8C79947E1B6}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
 										<Action Name="" ID="{6191F8DC-3009-4809-A0A8-27604505A508}" ShortID="301146901">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="2"/>
@@ -970,18 +980,6 @@
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Play_Intro_Cutscene" ID="{BFBA1E68-76CE-46CB-8BAC-3E85D0488541}"/>
-								<Event Name="Play_End_Title" ID="{B77F494D-0262-4175-BA01-704933E92961}">
-									<ChildrenList>
-										<Action Name="" ID="{7C536272-B47D-4710-9616-03E8A0C95A2F}" ShortID="888421786">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="End_Title" ID="{99015E27-4063-4274-83BA-BB5A1D709CE6}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
 								<Event Name="Set_Music_To_Boss_Defeated" ID="{A1881D00-C23F-479B-B41B-E6D752FFF1EF}">
 									<ChildrenList>
 										<Action Name="" ID="{0487F5AD-E871-468B-9CD1-675D421FD270}" ShortID="503733678">
@@ -996,7 +994,20 @@
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Play_Boss_Music_Outro" ID="{597D5FB9-D224-4059-93C8-50720BE292FB}"/>
+								<Event Name="Set_Music_To_Intro_Cutscene" ID="{EA703D2D-288D-491D-8206-5B552482628F}">
+									<ChildrenList>
+										<Action Name="" ID="{E5387D31-00A2-44D0-A155-EAE594FC1EEF}" ShortID="935759269">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="23"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="IntroCutscene" ID="{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
 							</ChildrenList>
 						</Folder>
 					</ChildrenList>

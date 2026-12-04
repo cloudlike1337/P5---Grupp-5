@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{E2D73E71-218E-DDF1-9357-00EBE8085241}",
+    "Hash": "{C919F6F7-602D-8FF3-5FB0-1A18C864F598}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -1142,14 +1142,6 @@
       "CachePath": "B6/{B6DD40A8-923F-A824-BF39-0A9764D0796B}.wem"
      },
      {
-      "Id": "631050920",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Soundly Voice Designer, Abbi 13.wav",
-      "CachePath": "E6/{E68828D1-35B8-AB9D-A653-F7A901003064}.wem"
-     },
-     {
       "Id": "633662490",
       "Language": "SFX",
       "Streaming": "false",
@@ -2086,7 +2078,8 @@
          "GroupType": "State",
          "GroupId": "1021618141",
          "Id": "3604647259",
-         "GUID": "{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}"
+         "GUID": "{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}",
+         "Color": "10"
         },
         "Children": [
          {
@@ -2094,7 +2087,8 @@
            "GroupType": "Switch",
            "GroupId": "3011728793",
            "Id": "0",
-           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}"
+           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}",
+           "Color": "10"
           },
           "Children": [
            {
@@ -2102,7 +2096,8 @@
              "GroupType": "State",
              "GroupId": "1071758680",
              "Id": "0",
-             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"
+             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}",
+             "Color": "10"
             },
             "MediaRefs": [
              {
@@ -2118,7 +2113,8 @@
                "GroupType": "Switch",
                "GroupId": "255720269",
                "Id": "435005117",
-               "GUID": "{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}"
+               "GUID": "{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}",
+               "Color": "10"
               },
               "MediaRefs": [
                {
@@ -2131,7 +2127,8 @@
                "GroupType": "Switch",
                "GroupId": "255720269",
                "Id": "3604647259",
-               "GUID": "{82B439CF-CD04-4AED-99DF-C8C79947E1B6}"
+               "GUID": "{82B439CF-CD04-4AED-99DF-C8C79947E1B6}",
+               "Color": "10"
               },
               "MediaRefs": [
                {
@@ -2150,7 +2147,8 @@
          "GroupType": "State",
          "GroupId": "1021618141",
          "Id": "1560169506",
-         "GUID": "{55F458D8-CE6A-4445-A999-E4A749DD4646}"
+         "GUID": "{55F458D8-CE6A-4445-A999-E4A749DD4646}",
+         "Color": "10"
         },
         "Children": [
          {
@@ -2158,7 +2156,8 @@
            "GroupType": "Switch",
            "GroupId": "3011728793",
            "Id": "0",
-           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}"
+           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}",
+           "Color": "10"
           },
           "Children": [
            {
@@ -2166,7 +2165,8 @@
              "GroupType": "State",
              "GroupId": "1071758680",
              "Id": "0",
-             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"
+             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}",
+             "Color": "10"
             },
             "Children": [
              {
@@ -2174,7 +2174,8 @@
                "GroupType": "Switch",
                "GroupId": "3011728793",
                "Id": "1622949422",
-               "GUID": "{014AC944-E9F0-4D83-B44A-C6C0D86769E7}"
+               "GUID": "{014AC944-E9F0-4D83-B44A-C6C0D86769E7}",
+               "Color": "10"
               },
               "Children": [
                {
@@ -2182,7 +2183,8 @@
                  "GroupType": "State",
                  "GroupId": "4091656514",
                  "Id": "0",
-                 "GUID": "{3B8D3FCA-A7A0-448A-B851-E251D3B31071}"
+                 "GUID": "{3B8D3FCA-A7A0-448A-B851-E251D3B31071}",
+                 "Color": "10"
                 },
                 "Children": [
                  {
@@ -2190,7 +2192,8 @@
                    "GroupType": "State",
                    "GroupId": "1021618141",
                    "Id": "0",
-                   "GUID": "{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}"
+                   "GUID": "{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}",
+                   "Color": "10"
                   },
                   "MediaRefs": [
                    {
@@ -2315,7 +2318,8 @@
                "GroupType": "Switch",
                "GroupId": "3011728793",
                "Id": "1622949421",
-               "GUID": "{A5429842-949C-4281-84E3-9412945719CA}"
+               "GUID": "{A5429842-949C-4281-84E3-9412945719CA}",
+               "Color": "10"
               },
               "Children": [
                {
@@ -2323,7 +2327,8 @@
                  "GroupType": "State",
                  "GroupId": "4091656514",
                  "Id": "0",
-                 "GUID": "{3B8D3FCA-A7A0-448A-B851-E251D3B31071}"
+                 "GUID": "{3B8D3FCA-A7A0-448A-B851-E251D3B31071}",
+                 "Color": "10"
                 },
                 "Children": [
                  {
@@ -2331,7 +2336,8 @@
                    "GroupType": "State",
                    "GroupId": "1021618141",
                    "Id": "0",
-                   "GUID": "{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}"
+                   "GUID": "{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}",
+                   "Color": "10"
                   },
                   "MediaRefs": [
                    {
@@ -2450,7 +2456,8 @@
                "GroupType": "Switch",
                "GroupId": "3011728793",
                "Id": "1622949420",
-               "GUID": "{53A078E6-0351-4C21-9CAB-A4660EF6F3EF}"
+               "GUID": "{53A078E6-0351-4C21-9CAB-A4660EF6F3EF}",
+               "Color": "10"
               },
               "Children": [
                {
@@ -2458,7 +2465,8 @@
                  "GroupType": "State",
                  "GroupId": "4091656514",
                  "Id": "0",
-                 "GUID": "{3B8D3FCA-A7A0-448A-B851-E251D3B31071}"
+                 "GUID": "{3B8D3FCA-A7A0-448A-B851-E251D3B31071}",
+                 "Color": "10"
                 },
                 "Children": [
                  {
@@ -2466,7 +2474,8 @@
                    "GroupType": "State",
                    "GroupId": "1021618141",
                    "Id": "0",
-                   "GUID": "{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}"
+                   "GUID": "{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}",
+                   "Color": "10"
                   },
                   "MediaRefs": [
                    {
@@ -2603,7 +2612,8 @@
          "GroupType": "State",
          "GroupId": "1021618141",
          "Id": "1290008369",
-         "GUID": "{98DC2064-B770-44DC-92CF-9A1CC844B401}"
+         "GUID": "{98DC2064-B770-44DC-92CF-9A1CC844B401}",
+         "Color": "10"
         },
         "Children": [
          {
@@ -2611,7 +2621,8 @@
            "GroupType": "Switch",
            "GroupId": "3011728793",
            "Id": "0",
-           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}"
+           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}",
+           "Color": "10"
           },
           "Children": [
            {
@@ -2619,7 +2630,8 @@
              "GroupType": "State",
              "GroupId": "1071758680",
              "Id": "0",
-             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"
+             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}",
+             "Color": "10"
             },
             "MediaRefs": [
              {
@@ -2681,7 +2693,8 @@
          "GroupType": "State",
          "GroupId": "1021618141",
          "Id": "1290008370",
-         "GUID": "{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}"
+         "GUID": "{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}",
+         "Color": "10"
         },
         "Children": [
          {
@@ -2689,7 +2702,8 @@
            "GroupType": "Switch",
            "GroupId": "3011728793",
            "Id": "0",
-           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}"
+           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}",
+           "Color": "10"
           },
           "Children": [
            {
@@ -2697,7 +2711,8 @@
              "GroupType": "State",
              "GroupId": "1071758680",
              "Id": "0",
-             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"
+             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}",
+             "Color": "10"
             },
             "MediaRefs": [
              {
@@ -2762,7 +2777,8 @@
          "GroupType": "State",
          "GroupId": "1021618141",
          "Id": "1902328555",
-         "GUID": "{652DF225-BEE0-4B27-98A5-53BC3A407323}"
+         "GUID": "{652DF225-BEE0-4B27-98A5-53BC3A407323}",
+         "Color": "10"
         },
         "Children": [
          {
@@ -2770,7 +2786,8 @@
            "GroupType": "Switch",
            "GroupId": "3011728793",
            "Id": "0",
-           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}"
+           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}",
+           "Color": "10"
           },
           "Children": [
            {
@@ -2778,7 +2795,8 @@
              "GroupType": "State",
              "GroupId": "1071758680",
              "Id": "0",
-             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"
+             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}",
+             "Color": "10"
             },
             "MediaRefs": [
              {
@@ -2795,7 +2813,8 @@
          "GroupType": "State",
          "GroupId": "1021618141",
          "Id": "2868612066",
-         "GUID": "{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"
+         "GUID": "{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}",
+         "Color": "10"
         },
         "Children": [
          {
@@ -2803,7 +2822,8 @@
            "GroupType": "Switch",
            "GroupId": "3011728793",
            "Id": "0",
-           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}"
+           "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}",
+           "Color": "10"
           },
           "Children": [
            {
@@ -2811,7 +2831,8 @@
              "GroupType": "State",
              "GroupId": "1071758680",
              "Id": "0",
-             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}"
+             "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}",
+             "Color": "10"
             },
             "MediaRefs": [
              {
@@ -2830,7 +2851,8 @@
         "Id": "2582085496",
         "Name": "Exploration",
         "ObjectPath": "\\States\\Default Work Unit\\CombatState\\Exploration",
-        "GUID": "{A65E5550-6FAC-4205-B003-DE460AC4D628}"
+        "GUID": "{A65E5550-6FAC-4205-B003-DE460AC4D628}",
+        "Color": "10"
        }
       ]
      },
@@ -2850,7 +2872,8 @@
         "Id": "319258907",
         "Name": "Paused",
         "ObjectPath": "\\States\\Default Work Unit\\GameState\\Paused",
-        "GUID": "{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"
+        "GUID": "{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}",
+        "Color": "10"
        }
       ]
      },
@@ -3220,17 +3243,6 @@
       ]
      },
      {
-      "Id": "3809197641",
-      "Name": "Play_Boss_Music_Outro",
-      "ObjectPath": "\\Events\\Default Work Unit\\Audio\\Music\\Play_Boss_Music_Outro",
-      "GUID": "{597D5FB9-D224-4059-93C8-50720BE292FB}",
-      "Color": "10",
-      "MaxAttenuation": "0",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
-     },
-     {
       "Id": "3326215491",
       "Name": "Play_Boss_Scream",
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Boss\\Play_Boss_Scream",
@@ -3386,21 +3398,6 @@
       "MediaRefs": [
        {
         "Id": "719679212"
-       }
-      ]
-     },
-     {
-      "Id": "1478662086",
-      "Name": "Play_End_Title",
-      "ObjectPath": "\\Events\\Default Work Unit\\Audio\\Music\\Play_End_Title",
-      "GUID": "{B77F494D-0262-4175-BA01-704933E92961}",
-      "Color": "10",
-      "DurationType": "OneShot",
-      "DurationMin": "1.3400625",
-      "DurationMax": "1.3400625",
-      "MediaRefs": [
-       {
-        "Id": "631050920"
        }
       ]
      },
@@ -3688,17 +3685,6 @@
       ]
      },
      {
-      "Id": "1049578131",
-      "Name": "Play_Intro_Cutscene",
-      "ObjectPath": "\\Events\\Default Work Unit\\Audio\\Music\\Play_Intro_Cutscene",
-      "GUID": "{BFBA1E68-76CE-46CB-8BAC-3E85D0488541}",
-      "Color": "10",
-      "MaxAttenuation": "0",
-      "DurationType": "OneShot",
-      "DurationMin": "0",
-      "DurationMax": "0"
-     },
-     {
       "Id": "2264668508",
       "Name": "Play_Invalid_Action",
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\UI\\Play_Invalid_Action",
@@ -3833,7 +3819,8 @@
          "GroupType": "Switch",
          "GroupId": "3287431056",
          "Id": "1510358672",
-         "GUID": "{D49B6C19-AE4C-4C80-B27C-38E4BDEF6214}"
+         "GUID": "{D49B6C19-AE4C-4C80-B27C-38E4BDEF6214}",
+         "Color": "2"
         },
         "MediaRefs": [
          {
@@ -3861,7 +3848,8 @@
          "GroupType": "Switch",
          "GroupId": "3287431056",
          "Id": "2058049674",
-         "GUID": "{2BF59763-69F0-49B3-B659-81DBCA28A6B5}"
+         "GUID": "{2BF59763-69F0-49B3-B659-81DBCA28A6B5}",
+         "Color": "2"
         },
         "MediaRefs": [
          {
@@ -3889,7 +3877,8 @@
          "GroupType": "Switch",
          "GroupId": "3287431056",
          "Id": "4248645337",
-         "GUID": "{702B5BA7-7AC4-4973-90FB-EEBB98B2737B}"
+         "GUID": "{702B5BA7-7AC4-4973-90FB-EEBB98B2737B}",
+         "Color": "2"
         },
         "MediaRefs": [
          {
@@ -3923,7 +3912,8 @@
          "GroupType": "Switch",
          "GroupId": "3287431056",
          "Id": "1153642577",
-         "GUID": "{EC8F91A9-12FC-4065-8208-8CEA244CAF75}"
+         "GUID": "{EC8F91A9-12FC-4065-8208-8CEA244CAF75}",
+         "Color": "2"
         },
         "MediaRefs": [
          {
@@ -4213,7 +4203,8 @@
         "Id": "2582085496",
         "Name": "Exploration",
         "ObjectPath": "\\States\\Default Work Unit\\CombatState\\Exploration",
-        "GUID": "{A65E5550-6FAC-4205-B003-DE460AC4D628}"
+        "GUID": "{A65E5550-6FAC-4205-B003-DE460AC4D628}",
+        "Color": "10"
        }
       ]
      },
@@ -4237,7 +4228,8 @@
         "Id": "2764240573",
         "Name": "Combat",
         "ObjectPath": "\\States\\Default Work Unit\\CombatState\\Combat",
-        "GUID": "{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"
+        "GUID": "{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}",
+        "Color": "10"
        }
       ],
       "ActionTrigger": [
@@ -4280,7 +4272,8 @@
         "Id": "1365518790",
         "Name": "Unpaused",
         "ObjectPath": "\\States\\Default Work Unit\\GameState\\Unpaused",
-        "GUID": "{F9004D00-A333-4204-A283-DD90C8F159C8}"
+        "GUID": "{F9004D00-A333-4204-A283-DD90C8F159C8}",
+        "Color": "10"
        }
       ]
      },
@@ -4311,7 +4304,8 @@
         "Id": "1902328555",
         "Name": "Boss_Defeated",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Boss_Defeated",
-        "GUID": "{652DF225-BEE0-4B27-98A5-53BC3A407323}"
+        "GUID": "{652DF225-BEE0-4B27-98A5-53BC3A407323}",
+        "Color": "10"
        }
       ]
      },
@@ -4331,7 +4325,29 @@
         "Id": "1560169506",
         "Name": "Boss",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Boss",
-        "GUID": "{55F458D8-CE6A-4445-A999-E4A749DD4646}"
+        "GUID": "{55F458D8-CE6A-4445-A999-E4A749DD4646}",
+        "Color": "10"
+       }
+      ]
+     },
+     {
+      "Id": "3321055501",
+      "Name": "Set_Music_To_Intro_Cutscene",
+      "ObjectPath": "\\Events\\Default Work Unit\\Audio\\Music\\Set_Music_To_Intro_Cutscene",
+      "GUID": "{EA703D2D-288D-491D-8206-5B552482628F}",
+      "Color": "10",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0",
+      "ActionSetSwitch": [
+       {
+        "GroupId": "255720269",
+        "Id": "435005117",
+        "Name": "IntroCutscene",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch\\IntroCutscene",
+        "GUID": "{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}",
+        "Color": "10"
        }
       ]
      },
@@ -4351,7 +4367,8 @@
         "Id": "1290008369",
         "Name": "Level_1",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Level_1",
-        "GUID": "{98DC2064-B770-44DC-92CF-9A1CC844B401}"
+        "GUID": "{98DC2064-B770-44DC-92CF-9A1CC844B401}",
+        "Color": "10"
        }
       ]
      },
@@ -4371,7 +4388,8 @@
         "Id": "1290008370",
         "Name": "Level_2",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Level_2",
-        "GUID": "{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}"
+        "GUID": "{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}",
+        "Color": "10"
        }
       ]
      },
@@ -4391,7 +4409,18 @@
         "Id": "3604647259",
         "Name": "MainMenu",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\MainMenu",
-        "GUID": "{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}"
+        "GUID": "{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}",
+        "Color": "10"
+       }
+      ],
+      "ActionSetSwitch": [
+       {
+        "GroupId": "255720269",
+        "Id": "3604647259",
+        "Name": "MainMenu",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch\\MainMenu",
+        "GUID": "{82B439CF-CD04-4AED-99DF-C8C79947E1B6}",
+        "Color": "10"
        }
       ]
      },
@@ -4435,48 +4464,56 @@
       "Name": "MusicState",
       "ObjectPath": "\\States\\Default Work Unit\\MusicState",
       "GUID": "{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}",
+      "Color": "10",
       "States": [
        {
         "Id": "748895195",
         "Name": "None",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\None",
-        "GUID": "{199A87F7-ED8A-4ECC-A386-6955F72BBACB}"
+        "GUID": "{199A87F7-ED8A-4ECC-A386-6955F72BBACB}",
+        "Color": "10"
        },
        {
         "Id": "1290008369",
         "Name": "Level_1",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Level_1",
-        "GUID": "{98DC2064-B770-44DC-92CF-9A1CC844B401}"
+        "GUID": "{98DC2064-B770-44DC-92CF-9A1CC844B401}",
+        "Color": "10"
        },
        {
         "Id": "1290008370",
         "Name": "Level_2",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Level_2",
-        "GUID": "{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}"
+        "GUID": "{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}",
+        "Color": "10"
        },
        {
         "Id": "1560169506",
         "Name": "Boss",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Boss",
-        "GUID": "{55F458D8-CE6A-4445-A999-E4A749DD4646}"
+        "GUID": "{55F458D8-CE6A-4445-A999-E4A749DD4646}",
+        "Color": "10"
        },
        {
         "Id": "1902328555",
         "Name": "Boss_Defeated",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Boss_Defeated",
-        "GUID": "{652DF225-BEE0-4B27-98A5-53BC3A407323}"
+        "GUID": "{652DF225-BEE0-4B27-98A5-53BC3A407323}",
+        "Color": "10"
        },
        {
         "Id": "2868612066",
         "Name": "Boss_Outro",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\Boss_Outro",
-        "GUID": "{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"
+        "GUID": "{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}",
+        "Color": "10"
        },
        {
         "Id": "3604647259",
         "Name": "MainMenu",
         "ObjectPath": "\\States\\Default Work Unit\\MusicState\\MainMenu",
-        "GUID": "{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}"
+        "GUID": "{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}",
+        "Color": "10"
        }
       ]
      },
@@ -4485,24 +4522,28 @@
       "Name": "CombatState",
       "ObjectPath": "\\States\\Default Work Unit\\CombatState",
       "GUID": "{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}",
+      "Color": "10",
       "States": [
        {
         "Id": "748895195",
         "Name": "None",
         "ObjectPath": "\\States\\Default Work Unit\\CombatState\\None",
-        "GUID": "{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"
+        "GUID": "{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}",
+        "Color": "10"
        },
        {
         "Id": "2582085496",
         "Name": "Exploration",
         "ObjectPath": "\\States\\Default Work Unit\\CombatState\\Exploration",
-        "GUID": "{A65E5550-6FAC-4205-B003-DE460AC4D628}"
+        "GUID": "{A65E5550-6FAC-4205-B003-DE460AC4D628}",
+        "Color": "10"
        },
        {
         "Id": "2764240573",
         "Name": "Combat",
         "ObjectPath": "\\States\\Default Work Unit\\CombatState\\Combat",
-        "GUID": "{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}"
+        "GUID": "{218C02CD-F0CA-4A29-B5E5-E2DA7D388ED4}",
+        "Color": "10"
        }
       ]
      },
@@ -4511,24 +4552,28 @@
       "Name": "GameState",
       "ObjectPath": "\\States\\Default Work Unit\\GameState",
       "GUID": "{3B8D3FCA-A7A0-448A-B851-E251D3B31071}",
+      "Color": "10",
       "States": [
        {
         "Id": "319258907",
         "Name": "Paused",
         "ObjectPath": "\\States\\Default Work Unit\\GameState\\Paused",
-        "GUID": "{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"
+        "GUID": "{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}",
+        "Color": "10"
        },
        {
         "Id": "748895195",
         "Name": "None",
         "ObjectPath": "\\States\\Default Work Unit\\GameState\\None",
-        "GUID": "{65C0D360-9FB3-4EA5-91F5-EED73D5EB045}"
+        "GUID": "{65C0D360-9FB3-4EA5-91F5-EED73D5EB045}",
+        "Color": "10"
        },
        {
         "Id": "1365518790",
         "Name": "Unpaused",
         "ObjectPath": "\\States\\Default Work Unit\\GameState\\Unpaused",
-        "GUID": "{F9004D00-A333-4204-A283-DD90C8F159C8}"
+        "GUID": "{F9004D00-A333-4204-A283-DD90C8F159C8}",
+        "Color": "10"
        }
       ]
      }
@@ -4539,18 +4584,21 @@
       "Name": "MainThemeSwitch",
       "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch",
       "GUID": "{F678C133-757B-4818-BA7A-355D78D8DB8C}",
+      "Color": "10",
       "Switches": [
        {
         "Id": "435005117",
         "Name": "IntroCutscene",
         "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch\\IntroCutscene",
-        "GUID": "{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}"
+        "GUID": "{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}",
+        "Color": "10"
        },
        {
         "Id": "3604647259",
         "Name": "MainMenu",
         "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch\\MainMenu",
-        "GUID": "{82B439CF-CD04-4AED-99DF-C8C79947E1B6}"
+        "GUID": "{82B439CF-CD04-4AED-99DF-C8C79947E1B6}",
+        "Color": "10"
        }
       ]
      },
@@ -4559,24 +4607,28 @@
       "Name": "LevelPhase",
       "ObjectPath": "\\Switches\\Default Work Unit\\LevelPhase",
       "GUID": "{5A3A131D-2992-4DC6-8965-ABC121062022}",
+      "Color": "10",
       "Switches": [
        {
         "Id": "1622949420",
         "Name": "Phase_3",
         "ObjectPath": "\\Switches\\Default Work Unit\\LevelPhase\\Phase_3",
-        "GUID": "{08705478-DD0C-4493-B003-C1D609AF0DD8}"
+        "GUID": "{08705478-DD0C-4493-B003-C1D609AF0DD8}",
+        "Color": "10"
        },
        {
         "Id": "1622949421",
         "Name": "Phase_2",
         "ObjectPath": "\\Switches\\Default Work Unit\\LevelPhase\\Phase_2",
-        "GUID": "{DEDE47E0-6B05-4D87-869B-168D932ADAE7}"
+        "GUID": "{DEDE47E0-6B05-4D87-869B-168D932ADAE7}",
+        "Color": "10"
        },
        {
         "Id": "1622949422",
         "Name": "Phase_1",
         "ObjectPath": "\\Switches\\Default Work Unit\\LevelPhase\\Phase_1",
-        "GUID": "{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}"
+        "GUID": "{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}",
+        "Color": "10"
        }
       ]
      },
@@ -4585,24 +4637,28 @@
       "Name": "BossState",
       "ObjectPath": "\\Switches\\Default Work Unit\\BossState",
       "GUID": "{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}",
+      "Color": "10",
       "Switches": [
        {
         "Id": "1622949420",
         "Name": "Phase_3",
         "ObjectPath": "\\Switches\\Default Work Unit\\BossState\\Phase_3",
-        "GUID": "{53A078E6-0351-4C21-9CAB-A4660EF6F3EF}"
+        "GUID": "{53A078E6-0351-4C21-9CAB-A4660EF6F3EF}",
+        "Color": "10"
        },
        {
         "Id": "1622949421",
         "Name": "Phase_2",
         "ObjectPath": "\\Switches\\Default Work Unit\\BossState\\Phase_2",
-        "GUID": "{A5429842-949C-4281-84E3-9412945719CA}"
+        "GUID": "{A5429842-949C-4281-84E3-9412945719CA}",
+        "Color": "10"
        },
        {
         "Id": "1622949422",
         "Name": "Phase_1",
         "ObjectPath": "\\Switches\\Default Work Unit\\BossState\\Phase_1",
-        "GUID": "{014AC944-E9F0-4D83-B44A-C6C0D86769E7}"
+        "GUID": "{014AC944-E9F0-4D83-B44A-C6C0D86769E7}",
+        "Color": "10"
        }
       ]
      },
@@ -4611,30 +4667,35 @@
       "Name": "FootstepMaterial",
       "ObjectPath": "\\Switches\\Default Work Unit\\FootstepMaterial",
       "GUID": "{DB43C544-24A7-4823-8427-DECE39FABCC9}",
+      "Color": "2",
       "Switches": [
        {
         "Id": "1153642577",
         "Name": "Flesh",
         "ObjectPath": "\\Switches\\Default Work Unit\\FootstepMaterial\\Flesh",
-        "GUID": "{EC8F91A9-12FC-4065-8208-8CEA244CAF75}"
+        "GUID": "{EC8F91A9-12FC-4065-8208-8CEA244CAF75}",
+        "Color": "2"
        },
        {
         "Id": "1510358672",
         "Name": "Roots",
         "ObjectPath": "\\Switches\\Default Work Unit\\FootstepMaterial\\Roots",
-        "GUID": "{D49B6C19-AE4C-4C80-B27C-38E4BDEF6214}"
+        "GUID": "{D49B6C19-AE4C-4C80-B27C-38E4BDEF6214}",
+        "Color": "2"
        },
        {
         "Id": "2058049674",
         "Name": "Wood",
         "ObjectPath": "\\Switches\\Default Work Unit\\FootstepMaterial\\Wood",
-        "GUID": "{2BF59763-69F0-49B3-B659-81DBCA28A6B5}"
+        "GUID": "{2BF59763-69F0-49B3-B659-81DBCA28A6B5}",
+        "Color": "2"
        },
        {
         "Id": "4248645337",
         "Name": "Grass",
         "ObjectPath": "\\Switches\\Default Work Unit\\FootstepMaterial\\Grass",
-        "GUID": "{702B5BA7-7AC4-4973-90FB-EEBB98B2737B}"
+        "GUID": "{702B5BA7-7AC4-4973-90FB-EEBB98B2737B}",
+        "Color": "2"
        }
       ]
      }
@@ -4649,6 +4710,6 @@
     ]
    }
   ],
-  "FileHash": "{0CF7FDB9-4107-EF2F-FA8C-900DC7FC5974}"
+  "FileHash": "{DB243CFA-1F8E-D7ED-7CC3-C9B5A73967F4}"
  }
 }

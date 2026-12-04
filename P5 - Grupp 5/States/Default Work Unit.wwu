@@ -5,7 +5,9 @@
 			<ChildrenList>
 				<StateGroup Name="MusicState" ID="{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}">
 					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
 						<Property Name="DefaultTransitionTime" Type="Real64" Value="5.5"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ChildrenList>
 						<State Name="None" ID="{199A87F7-ED8A-4ECC-A386-6955F72BBACB}"/>
@@ -27,7 +29,9 @@
 				</StateGroup>
 				<StateGroup Name="GameState" ID="{3B8D3FCA-A7A0-448A-B851-E251D3B31071}">
 					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
 						<Property Name="DefaultTransitionTime" Type="Real64" Value="0.5"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ChildrenList>
 						<State Name="None" ID="{65C0D360-9FB3-4EA5-91F5-EED73D5EB045}"/>
@@ -51,7 +55,9 @@
 				</StateGroup>
 				<StateGroup Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}">
 					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
 						<Property Name="DefaultTransitionTime" Type="Real64" Value="1.2"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ChildrenList>
 						<State Name="None" ID="{94299E2C-4E46-4F73-A23F-89D6C7B50DFD}"/>

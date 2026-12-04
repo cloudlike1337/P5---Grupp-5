@@ -15,7 +15,6 @@ Event	ID	Name			Wwise Object Path	Notes
 	817598862	Play_Menu_Confirm			\Default Work Unit\Audio\SFX\UI\Play_Menu_Confirm	
 	909513944	Set_Music_To_LevelTwo			\Default Work Unit\Audio\Music\Set_Music_To_LevelTwo	
 	925767337	Play_Player_Cleave_Abillity			\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_Cleave_Abillity	
-	1049578131	Play_Intro_Cutscene			\Default Work Unit\Audio\Music\Play_Intro_Cutscene	
 	1056422470	Set_Music_To_LevelOne			\Default Work Unit\Audio\Music\Set_Music_To_LevelOne	
 	1161564153	Play_Player_LevelUp			\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_LevelUp	
 	1172205655	Play_Player_Take_Damage			\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_Take_Damage	
@@ -23,7 +22,6 @@ Event	ID	Name			Wwise Object Path	Notes
 	1297509074	Play_Warning_Sound			\Default Work Unit\Audio\SFX\UI\Play_Warning_Sound	
 	1319327521	Play_Enemy_Summoner_Surface			\Default Work Unit\Audio\SFX\Enemy\Summoner\Play_Enemy_Summoner_Surface	
 	1454168108	Play_Enemy_Summoner_Attack			\Default Work Unit\Audio\SFX\Enemy\Summoner\Play_Enemy_Summoner_Attack	
-	1478662086	Play_End_Title			\Default Work Unit\Audio\Music\Play_End_Title	
 	1490314788	Resume_Music_System			\Default Work Unit\Audio\Music\Resume_Music_System	
 	1528054008	Play_Ability_Unlocked			\Default Work Unit\Audio\SFX\UI\Play_Ability_Unlocked	
 	1535617374	Play_Enemy_Summoner_Death			\Default Work Unit\Audio\SFX\Enemy\Summoner\Play_Enemy_Summoner_Death	
@@ -53,12 +51,12 @@ Event	ID	Name			Wwise Object Path	Notes
 	3230625255	Stop_Music_System			\Default Work Unit\Audio\Music\Stop_Music_System	
 	3259693490	Play_Campfire_Burning_Loop			\Default Work Unit\Audio\SFX\Environment\Play_Campfire_Burning_Loop	
 	3294915283	Play_Start_Game			\Default Work Unit\Audio\SFX\UI\Play_Start_Game	
+	3321055501	Set_Music_To_Intro_Cutscene			\Default Work Unit\Audio\Music\Set_Music_To_Intro_Cutscene	
 	3326215491	Play_Boss_Scream			\Default Work Unit\Audio\SFX\Boss\Play_Boss_Scream	
 	3346947221	Stop_Boss_Idle_Loop			\Default Work Unit\Audio\SFX\Boss\Stop_Boss_Idle_Loop	
 	3453525588	Play_Enemy_Popcorn_Walk			\Default Work Unit\Audio\SFX\Enemy\Popcorn\Play_Enemy_Popcorn_Walk	
 	3499502665	Play_Enemy_Ranged_AOE_Warning			\Default Work Unit\Audio\SFX\Enemy\Ranged\Play_Enemy_Ranged_AOE_Warning	
 	3695176782	Play_Boss_Death			\Default Work Unit\Audio\SFX\Boss\Play_Boss_Death	
-	3809197641	Play_Boss_Music_Outro			\Default Work Unit\Audio\Music\Play_Boss_Music_Outro	
 	3835684012	Play_Menu_Hover			\Default Work Unit\Audio\SFX\UI\Play_Menu_Hover	
 	3909938981	Play_Heal_Fruit_Fall			\Default Work Unit\Audio\SFX\Environment\Play_Heal_Fruit_Fall	
 	3914235351	Play_Enemy_Ranged_Death			\Default Work Unit\Audio\SFX\Enemy\Ranged\Play_Enemy_Ranged_Death	
@@ -203,7 +201,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	611567304	SFX_Player_Level_Up	.cache\33\{3347B9E0-F9D6-6365-1814-EF77E0C98662}.wem		\Containers\Default Work Unit\Audio\SFX\UI\SFX_Player_Level_Up		112929
 	614794952	Popcorn_Attack_05	.cache\4B\{4BC8B775-C469-74D5-350C-11BCD1F1DC7B}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Attack\Popcorn_Attack_05		8780
 	618988095	sfx_player_ranged_ability_04	.cache\A2\{A2CC93A8-5ECC-2CE8-9251-4FD89713CF08}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Ranged_Attack\sfx_player_ranged_ability_04		6037
-	631050920	End_Title	.cache\E6\{E68828D1-35B8-AB9D-A653-F7A901003064}.wem		\Containers\Default Work Unit\Audio\Music\End_Title		12777
 	633662490	sfx_spotsound_branches_04	.cache\61\{61FABD8C-8550-D433-11D1-F4A426A93D85}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Branches\sfx_spotsound_branches_04		36550
 	644405884	Boss_GoFromWeak01	.cache\85\{85B5631B-8874-C158-F42E-E6FA1D5DB476}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\Boss_GoFromWeak01		15192
 	664316527	Popcorn_WalkV2_05	.cache\9A\{9A0172D9-B287-705A-6FCA-D462C539228F}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Walk\Popcorn_WalkV2_05		4374

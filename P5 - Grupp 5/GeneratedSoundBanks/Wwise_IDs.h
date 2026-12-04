@@ -28,7 +28,6 @@ namespace AK
         static const AkUniqueID PLAY_BOSS_GOTOWEAK = 2763303885U;
         static const AkUniqueID PLAY_BOSS_IDLE_LOOP = 2970262295U;
         static const AkUniqueID PLAY_BOSS_INTRO_ANIMATION = 2224259325U;
-        static const AkUniqueID PLAY_BOSS_MUSIC_OUTRO = 3809197641U;
         static const AkUniqueID PLAY_BOSS_SCREAM = 3326215491U;
         static const AkUniqueID PLAY_BOSS_SPAWNING_POPCORN = 763268173U;
         static const AkUniqueID PLAY_BOSS_TAKE_DAMAGE = 438645199U;
@@ -36,7 +35,6 @@ namespace AK
         static const AkUniqueID PLAY_CAMPFIRE_BURNING_LOOP = 3259693490U;
         static const AkUniqueID PLAY_CHECKPOINT_REACHED = 2875652371U;
         static const AkUniqueID PLAY_DIALOGUE_BOX_APPEARS = 1643609085U;
-        static const AkUniqueID PLAY_END_TITLE = 1478662086U;
         static const AkUniqueID PLAY_ENEMY_POPCORN_ATTACK = 4254872019U;
         static const AkUniqueID PLAY_ENEMY_POPCORN_DEATH = 1966043283U;
         static const AkUniqueID PLAY_ENEMY_POPCORN_TAKE_DAMAGE = 4214071090U;
@@ -50,7 +48,6 @@ namespace AK
         static const AkUniqueID PLAY_ENEMY_SUMMONER_SURFACE = 1319327521U;
         static const AkUniqueID PLAY_ENEMY_SUMMONER_TAKE_DAMAGE = 2134822783U;
         static const AkUniqueID PLAY_HEAL_FRUIT_FALL = 3909938981U;
-        static const AkUniqueID PLAY_INTRO_CUTSCENE = 1049578131U;
         static const AkUniqueID PLAY_INVALID_ACTION = 2264668508U;
         static const AkUniqueID PLAY_MENU_BACK = 455571771U;
         static const AkUniqueID PLAY_MENU_CONFIRM = 817598862U;
@@ -78,6 +75,7 @@ namespace AK
         static const AkUniqueID RESUME_MUSIC_SYSTEM = 1490314788U;
         static const AkUniqueID SET_MUSIC_TO_BOSS_DEFEATED = 395070428U;
         static const AkUniqueID SET_MUSIC_TO_BOSS_FIGHT = 118758400U;
+        static const AkUniqueID SET_MUSIC_TO_INTRO_CUTSCENE = 3321055501U;
         static const AkUniqueID SET_MUSIC_TO_LEVELONE = 1056422470U;
         static const AkUniqueID SET_MUSIC_TO_LEVELTWO = 909513944U;
         static const AkUniqueID SET_MUSIC_TO_MAIN_TITLE = 699459892U;
