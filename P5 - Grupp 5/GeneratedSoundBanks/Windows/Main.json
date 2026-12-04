@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{369908D9-2F84-6E22-1D53-2A628E74B6C1}",
+    "Hash": "{45D76C4A-76D6-7310-4089-BDA674D58E72}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -437,14 +437,6 @@
       "CachePath": "27/{270B52DC-C9E3-E8ED-FF75-6B201DED80E6}.wem"
      },
      {
-      "Id": "220009200",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "Boss_boss changes phase.wav",
-      "CachePath": "EE/{EEA9AC5B-635A-6BC4-F3A8-089D0E8CE9BD}.wem"
-     },
-     {
       "Id": "220032456",
       "Language": "SFX",
       "Streaming": "true",
@@ -583,14 +575,6 @@
       "Location": "Memory",
       "ShortName": "Popcorn_Attack_04.wav",
       "CachePath": "B1/{B1C2C5AE-2958-0E65-B097-FD99743C172D}.wem"
-     },
-     {
-      "Id": "294735641",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "sfx_boss_AOE_warning.wav",
-      "CachePath": "FE/{FE02E22F-9F5B-1E1D-466B-51C1F8EC0708}.wem"
      },
      {
       "Id": "299421971",
@@ -734,6 +718,14 @@
       "Location": "Memory",
       "ShortName": "SFX_Ability_Unlocked.wav",
       "CachePath": "D8/{D8DC5A1B-747E-7955-AEF7-5F5CCEC3A52B}.wem"
+     },
+     {
+      "Id": "453593207",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Boss_Intro_01.wav",
+      "CachePath": "65/{65C41764-2E4C-4EE1-D4C1-2BD3A6905AA2}.wem"
      },
      {
       "Id": "454996688",
@@ -3010,10 +3002,10 @@
       "DurationMax": "2.51198",
       "MediaRefs": [
        {
-        "Id": "278092720"
+        "Id": "18914104"
        },
        {
-        "Id": "294735641"
+        "Id": "278092720"
        },
        {
         "Id": "817286456"
@@ -3039,22 +3031,8 @@
       "GUID": "{67F0AA2E-2D60-47E8-96D6-53BC3D44E5F4}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "1.5335",
-      "DurationMax": "1.5335",
-      "MediaRefs": [
-       {
-        "Id": "220009200"
-       }
-      ],
-      "AuxBusRefs": [
-       {
-        "Id": "1416253857",
-        "Name": "Boss_Reverb",
-        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Boss_Reverb",
-        "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
-        "Color": "4"
-       }
-      ]
+      "DurationMin": "0",
+      "DurationMax": "0"
      },
      {
       "Id": "3695176782",
@@ -3087,8 +3065,8 @@
       "GUID": "{5BCB8EB9-1654-4F94-8EFB-2F4B163B1F14}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "1.3217083",
-      "DurationMax": "1.3217083",
+      "DurationMin": "2.3217082",
+      "DurationMax": "2.3217082",
       "MediaRefs": [
        {
         "Id": "644405884"
@@ -3157,20 +3135,11 @@
       "GUID": "{0B961C40-4BBD-4AD1-AE59-D8CC03535247}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "1.3181459",
-      "DurationMax": "1.8699583",
+      "DurationMin": "20.354313",
+      "DurationMax": "20.354313",
       "MediaRefs": [
        {
-        "Id": "79956619"
-       },
-       {
-        "Id": "134170183"
-       },
-       {
-        "Id": "337088715"
-       },
-       {
-        "Id": "575091567"
+        "Id": "453593207"
        }
       ],
       "AuxBusRefs": [
@@ -4593,6 +4562,6 @@
     ]
    }
   ],
-  "FileHash": "{28377E32-AA4A-6436-F4C7-DCB718E59308}"
+  "FileHash": "{AF6AC578-0107-EFAB-F3BF-F6F2FE304A4A}"
  }
 }

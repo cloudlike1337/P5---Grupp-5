@@ -850,7 +850,7 @@
 				</Attenuation>
 				<Attenuation Name="Torch_Attenuation" ID="{2CA92CFD-276F-4722-94E8-7FE6DCAB1899}" ShortID="812266603">
 					<PropertyList>
-						<Property Name="RadiusMax" Type="Real64" Value="1000"/>
+						<Property Name="RadiusMax" Type="Real64" Value="2000"/>
 					</PropertyList>
 					<CurveUsageInfoList>
 						<VolumeDryUsage>
@@ -867,13 +867,13 @@
 											<SegmentShape>InvertedSCurve</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>501.440925</XPos>
+											<XPos>1002.88185</XPos>
 											<YPos>-10.32394</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Log1</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>1000</XPos>
+											<XPos>2000</XPos>
 											<YPos>-200</YPos>
 											<Flags>37</Flags>
 										</Point>
@@ -900,19 +900,19 @@
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>300.14225</XPos>
+											<XPos>600.2845</XPos>
 											<YPos>0</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Exp2</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>800.853485064011</XPos>
+											<XPos>1601.70697012802</XPos>
 											<YPos>57</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Log2</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>1000</XPos>
+											<XPos>2000</XPos>
 											<YPos>100</YPos>
 											<Flags>37</Flags>
 										</Point>
@@ -933,19 +933,19 @@
 											<Flags>5</Flags>
 										</Point>
 										<Point>
-											<XPos>99.57326</XPos>
+											<XPos>199.14652</XPos>
 											<YPos>0</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>InvertedSCurve</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>800.85349</XPos>
+											<XPos>1601.70698</XPos>
 											<YPos>89</YPos>
 											<Flags>0</Flags>
 											<SegmentShape>Log2</SegmentShape>
 										</Point>
 										<Point>
-											<XPos>1000</XPos>
+											<XPos>2000</XPos>
 											<YPos>100</YPos>
 											<Flags>37</Flags>
 										</Point>

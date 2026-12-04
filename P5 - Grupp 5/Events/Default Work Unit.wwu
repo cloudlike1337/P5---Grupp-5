@@ -417,6 +417,13 @@
 											</ChildrenList>
 										</Event>
 										<Event Name="Play_Torch_Burning_Loop" ID="{2B2138A3-B481-4AF0-8A43-902FC360F035}">
+											<PropertyList>
+												<Property Name="InstanceLimit" Type="int16">
+													<ValueList>
+														<Value>5</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ChildrenList>
 												<Action Name="" ID="{F265C164-4E7A-46F9-BB7D-7B12D562BB98}" ShortID="461566677">
 													<ReferenceList>

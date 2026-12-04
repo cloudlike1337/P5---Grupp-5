@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{369908D9-2F84-6E22-1D53-2A628E74B6C1}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{45D76C4A-76D6-7310-4089-BDA674D58E72}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -223,10 +223,6 @@
 					<ShortName>music_lvl2_horror_choir_phase_3.wav</ShortName>
 					<CachePath>27/{270B52DC-C9E3-E8ED-FF75-6B201DED80E6}.wem</CachePath>
 				</File>
-				<File Id="220009200" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>Boss_boss changes phase.wav</ShortName>
-					<CachePath>EE/{EEA9AC5B-635A-6BC4-F3A8-089D0E8CE9BD}.wem</CachePath>
-				</File>
 				<File Id="220032456" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Eric_Solo_3_115_bpm_4_4.wav</ShortName>
 					<Path>Media/220032456.wem</Path>
@@ -298,10 +294,6 @@
 				<File Id="294414217" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_Attack_04.wav</ShortName>
 					<CachePath>B1/{B1C2C5AE-2958-0E65-B097-FD99743C172D}.wem</CachePath>
-				</File>
-				<File Id="294735641" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>sfx_boss_AOE_warning.wav</ShortName>
-					<CachePath>FE/{FE02E22F-9F5B-1E1D-466B-51C1F8EC0708}.wem</CachePath>
 				</File>
 				<File Id="299421971" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Komp_Kaos_Allt_Fas_2_115bpm_4_4.wav</ShortName>
@@ -377,6 +369,10 @@
 				<File Id="445265876" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX_Ability_Unlocked.wav</ShortName>
 					<CachePath>D8/{D8DC5A1B-747E-7955-AEF7-5F5CCEC3A52B}.wem</CachePath>
+				</File>
+				<File Id="453593207" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Boss_Intro_01.wav</ShortName>
+					<CachePath>65/{65C41764-2E4C-4EE1-D4C1-2BD3A6905AA2}.wem</CachePath>
 				</File>
 				<File Id="454996688" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_footsteps_grass_06.wav</ShortName>
@@ -1418,8 +1414,8 @@
 				<Event Id="227360424" Name="Play_Boss_AOE_Attack" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_AOE_Attack" GUID="{60A83385-9DDA-4F09-9929-057C2EC8851E}" Color="2" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="4219410224" Name="Play_Boss_AOE_Warning" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_AOE_Warning" GUID="{C4F24378-E52C-4FC3-9073-66879A55C468}" Color="2" DurationType="OneShot" DurationMin="2.3963933" DurationMax="2.51198">
 					<MediaRefs>
+						<MediaRef Id="18914104"/>
 						<MediaRef Id="278092720"/>
-						<MediaRef Id="294735641"/>
 						<MediaRef Id="817286456"/>
 						<MediaRef Id="909039309"/>
 					</MediaRefs>
@@ -1427,14 +1423,7 @@
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="1268859200" Name="Play_Boss_Change_Phase" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Change_Phase" GUID="{67F0AA2E-2D60-47E8-96D6-53BC3D44E5F4}" Color="2" DurationType="OneShot" DurationMin="1.5335" DurationMax="1.5335">
-					<MediaRefs>
-						<MediaRef Id="220009200"/>
-					</MediaRefs>
-					<AuxBusRefs>
-						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
-					</AuxBusRefs>
-				</Event>
+				<Event Id="1268859200" Name="Play_Boss_Change_Phase" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Change_Phase" GUID="{67F0AA2E-2D60-47E8-96D6-53BC3D44E5F4}" Color="2" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="3695176782" Name="Play_Boss_Death" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Death" GUID="{0126F672-5EAC-461C-B617-87B109D2325F}" Color="2" DurationType="OneShot" DurationMin="27.633291" DurationMax="27.633291">
 					<MediaRefs>
 						<MediaRef Id="184031719"/>
@@ -1443,7 +1432,7 @@
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="2584104022" Name="Play_Boss_GoFromWeak" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_GoFromWeak" GUID="{5BCB8EB9-1654-4F94-8EFB-2F4B163B1F14}" Color="2" DurationType="OneShot" DurationMin="1.3217083" DurationMax="1.3217083">
+				<Event Id="2584104022" Name="Play_Boss_GoFromWeak" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_GoFromWeak" GUID="{5BCB8EB9-1654-4F94-8EFB-2F4B163B1F14}" Color="2" DurationType="OneShot" DurationMin="2.3217082" DurationMax="2.3217082">
 					<MediaRefs>
 						<MediaRef Id="644405884"/>
 					</MediaRefs>
@@ -1467,12 +1456,9 @@
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="2224259325" Name="Play_Boss_Intro_Animation" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Intro_Animation" GUID="{0B961C40-4BBD-4AD1-AE59-D8CC03535247}" Color="2" DurationType="OneShot" DurationMin="1.3181459" DurationMax="1.8699583">
+				<Event Id="2224259325" Name="Play_Boss_Intro_Animation" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Intro_Animation" GUID="{0B961C40-4BBD-4AD1-AE59-D8CC03535247}" Color="2" DurationType="OneShot" DurationMin="20.354313" DurationMax="20.354313">
 					<MediaRefs>
-						<MediaRef Id="79956619"/>
-						<MediaRef Id="134170183"/>
-						<MediaRef Id="337088715"/>
-						<MediaRef Id="575091567"/>
+						<MediaRef Id="453593207"/>
 					</MediaRefs>
 					<AuxBusRefs>
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
@@ -1919,5 +1905,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{D247C16D-D8F7-0EE7-44A1-8365C029FDE9}</FileHash>
+	<FileHash>{0BC8E205-A1B5-FE76-D144-CA14545032EA}</FileHash>
 </SoundBanksInfo>

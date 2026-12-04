@@ -9,6 +9,7 @@ State	ID	Name	State Group			Notes
 	1290008370	Level_2	MusicState			
 	1560169506	Boss	MusicState			
 	1902328555	Boss_Defeated	MusicState			
+	2868612066	Boss_Outro	MusicState			
 	3604647259	MainMenu	MusicState			
 	748895195	None	CombatState			
 	2582085496	Exploration	CombatState			

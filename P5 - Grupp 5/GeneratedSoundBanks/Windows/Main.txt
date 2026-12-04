@@ -146,7 +146,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	198394824	sfx_spotsound_cursed_swamp_05	.cache\2F\{2F056EC1-7220-0ADE-A80E-5EEF9F0DA7E2}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_2\SpotSounds_Cursed_Swamp\sfx_spotsound_cursed_swamp_05		46665
 	201041031	SFX_Player_Death	.cache\29\{29008A2A-6420-671E-B9C1-F7455951DA5B}.wem		\Containers\Default Work Unit\Audio\SFX\UI\SFX_Player_Death		32039
 	208622560	Choir_Phase_3	.cache\27\{270B52DC-C9E3-E8ED-FF75-6B201DED80E6}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Choir_Phase_3		696422
-	220009200	SFX_Boss_Changes_Phase	.cache\EE\{EEA9AC5B-635A-6BC4-F3A8-089D0E8CE9BD}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_Changes_Phase		17332
 	227956053	SFX_Summoner_Surface	.cache\B3\{B3B43573-CD80-F7BC-93F0-76E743FB6E2A}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Summoner\SFX_Summoner_Surface		23085
 	241595053	Boss_Spawning_Popcorn_02	.cache\64\{649204C6-F356-DF44-6C2E-7C1EDE74FC23}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_Spawns_Popcorn_Enemy\Boss_Spawning_Popcorn_02		16016
 	247422614	Choir_Drive_2	.cache\B4\{B40C5739-6758-A85B-AAD1-43E10BD7514C}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_1\Boss_Phase_1\Choir_Drive_2		331048
@@ -160,7 +159,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	281390166	Brass_Phrases	.cache\D9\{D94AAEE4-3875-E39B-485C-37204A7F7635}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_1\Boss_Phase_1\Brass_Phrases		1320539
 	285235228	Intro_Cutscene	.cache\F1\{F10CAD50-423B-958E-E559-9D5BCD9BF026}.wem		\Containers\Default Work Unit\Audio\Music\Intro_Cutscene\Intro_Cutscene		271729
 	294414217	Popcorn_Attack_04	.cache\B1\{B1C2C5AE-2958-0E65-B097-FD99743C172D}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Attack\Popcorn_Attack_04		7549
-	294735641	SFX_Boss_AOE_Warning	.cache\FE\{FE02E22F-9F5B-1E1D-466B-51C1F8EC0708}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_AOE_Warning		26513
 	311552003	sfx_spotsound_swamp_01	.cache\89\{8982385E-6233-21FE-D96C-C7AC3A505A77}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Swamp\sfx_spotsound_swamp_01		29805
 	327692223	Popcorn_Attack_01	.cache\6F\{6FA4CF48-B2F7-E7A5-656D-44753636C080}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Attack\Popcorn_Attack_01		8603
 	330506489	sfx_player_vine_ability_01	.cache\A5\{A5490AA1-AD8E-CF5A-1FAA-1B8027F782B8}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Vine_Ability\sfx_player_vine_ability_01		19545
@@ -171,6 +169,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	397979913	sfx_player_footsteps_wood_03	.cache\85\{8588108B-122E-A1ED-E2AD-8086CBEDD61A}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Movement\Footstep_Switch_Container\Player_Footstep_Wood\sfx_player_footsteps_wood_03		3656
 	407653392	sfx_spotsound_branches_01	.cache\65\{655E671C-9769-DD6B-DC35-6FDEBB6E714F}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Branches\sfx_spotsound_branches_01		26350
 	445265876	SFX_Ability_Unlocked	.cache\D8\{D8DC5A1B-747E-7955-AEF7-5F5CCEC3A52B}.wem		\Containers\Default Work Unit\Audio\SFX\UI\SFX_Ability_Unlocked		26953
+	453593207	SFX_Boss_Intro_Animation	.cache\65\{65C41764-2E4C-4EE1-D4C1-2BD3A6905AA2}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_Intro_Animation		221877
 	454996688	sfx_footsteps_grass_06	.cache\5B\{5BA99693-4E57-0910-92A5-F0338B9203C7}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Movement\Footstep_Switch_Container\Player_Footstep_Grass\sfx_footsteps_grass_06		4194
 	464424974	SFX_Ambience_Level_2_Wood_Bending_Loop	.cache\E5\{E52B8D79-DC57-7DF5-E836-B4F1BA544B59}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_2\SFX_Ambience_Level_2_Wood_Bending_Loop		749526
 	469689034	SFX_Ambience_Level_2_Splashes_Loop	.cache\13\{13065013-FB31-ADF0-5961-DFECDF07B5AB}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_2\SFX_Ambience_Level_2_Splashes_Loop		792572
