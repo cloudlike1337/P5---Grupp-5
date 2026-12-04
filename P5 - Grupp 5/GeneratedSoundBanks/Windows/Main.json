@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{66985677-A890-10E5-3F8F-B50EDABF5F9A}",
+    "Hash": "{E2D73E71-218E-DDF1-9357-00EBE8085241}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -130,15 +130,6 @@
       "ShortName": "Violin_Fras_3_115_bpm_4_4.wav",
       "Path": "Media/72616946.wem",
       "CachePath": "22/{2234DE4F-5570-9FB4-146F-A056108D52FA}.wem"
-     },
-     {
-      "Id": "76275800",
-      "Language": "SFX",
-      "Streaming": "true",
-      "Location": "Loose",
-      "ShortName": "music_main_menu.wav",
-      "Path": "Media/76275800.wem",
-      "CachePath": "47/{47EA9A7D-AF1C-5B99-AADA-60D271D844EB}.wem"
      },
      {
       "Id": "79956619",
@@ -552,14 +543,6 @@
       "CachePath": "D9/{D94AAEE4-3875-E39B-485C-37204A7F7635}.wem"
      },
      {
-      "Id": "285235228",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "TGA_3_Intro_Cutscene.wav",
-      "CachePath": "F1/{F10CAD50-423B-958E-E559-9D5BCD9BF026}.wem"
-     },
-     {
       "Id": "288952151",
       "Language": "SFX",
       "Streaming": "true",
@@ -592,6 +575,15 @@
       "Location": "Memory",
       "ShortName": "sfx_spotsound_swamp_01.wav",
       "CachePath": "89/{8982385E-6233-21FE-D96C-C7AC3A505A77}.wem"
+     },
+     {
+      "Id": "325589091",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "music_intro_cutscene.wav",
+      "Path": "Media/325589091.wem",
+      "CachePath": "93/{933B1C3C-A816-E7DD-4C43-15EFFFF58196}.wem"
      },
      {
       "Id": "327692223",
@@ -887,6 +879,15 @@
       "Location": "Memory",
       "ShortName": "sfx_player_dash_loop.wav",
       "CachePath": "B7/{B7DA809D-0BF8-F171-B7EF-EC96FB6C20EE}.wem"
+     },
+     {
+      "Id": "513308098",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "music_min_menu.wav",
+      "Path": "Media/513308098.wem",
+      "CachePath": "41/{418C1038-5DDE-30DC-8C55-E98E00091866}.wem"
      },
      {
       "Id": "518234363",
@@ -1349,6 +1350,15 @@
       "CachePath": "7D/{7D705C2A-9AB4-3ABA-C56D-35F7CC27481B}.wem"
      },
      {
+      "Id": "729140597",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "music_intro_cutscene_transition.wav",
+      "Path": "Media/729140597.wem",
+      "CachePath": "A2/{A2616AB5-DA16-51C8-350C-A52E8C1AF644}.wem"
+     },
+     {
       "Id": "729662168",
       "Language": "SFX",
       "Streaming": "false",
@@ -1404,14 +1414,6 @@
       "ShortName": "Horror_Cymbaler_2_115_bpm_4_4.wav",
       "Path": "Media/752030728.wem",
       "CachePath": "63/{63EB0BDF-2289-84C1-9B8D-EAB6882D4EA5}.wem"
-     },
-     {
-      "Id": "777956919",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "P5_Cinematic3.wav",
-      "CachePath": "25/{25CE45AD-9172-AD02-B95C-BD37F2A93383}.wem"
      },
      {
       "Id": "781835202",
@@ -2104,7 +2106,38 @@
             },
             "MediaRefs": [
              {
-              "Id": "76275800"
+              "Id": "729140597"
+             },
+             {
+              "Id": "944053499"
+             }
+            ],
+            "Children": [
+             {
+              "SwitchValue": {
+               "GroupType": "Switch",
+               "GroupId": "255720269",
+               "Id": "435005117",
+               "GUID": "{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}"
+              },
+              "MediaRefs": [
+               {
+                "Id": "325589091"
+               }
+              ]
+             },
+             {
+              "SwitchValue": {
+               "GroupType": "Switch",
+               "GroupId": "255720269",
+               "Id": "3604647259",
+               "GUID": "{82B439CF-CD04-4AED-99DF-C8C79947E1B6}"
+              },
+              "MediaRefs": [
+               {
+                "Id": "513308098"
+               }
+              ]
              }
             ]
            }
@@ -3660,17 +3693,10 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\Music\\Play_Intro_Cutscene",
       "GUID": "{BFBA1E68-76CE-46CB-8BAC-3E85D0488541}",
       "Color": "10",
+      "MaxAttenuation": "0",
       "DurationType": "OneShot",
-      "DurationMin": "18.262167",
-      "DurationMax": "18.262167",
-      "MediaRefs": [
-       {
-        "Id": "285235228"
-       },
-       {
-        "Id": "777956919"
-       }
-      ]
+      "DurationMin": "0",
+      "DurationMax": "0"
      },
      {
       "Id": "2264668508",
@@ -4509,6 +4535,26 @@
     ],
     "SwitchGroups": [
      {
+      "Id": "255720269",
+      "Name": "MainThemeSwitch",
+      "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch",
+      "GUID": "{F678C133-757B-4818-BA7A-355D78D8DB8C}",
+      "Switches": [
+       {
+        "Id": "435005117",
+        "Name": "IntroCutscene",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch\\IntroCutscene",
+        "GUID": "{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}"
+       },
+       {
+        "Id": "3604647259",
+        "Name": "MainMenu",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch\\MainMenu",
+        "GUID": "{82B439CF-CD04-4AED-99DF-C8C79947E1B6}"
+       }
+      ]
+     },
+     {
       "Id": "1255199230",
       "Name": "LevelPhase",
       "ObjectPath": "\\Switches\\Default Work Unit\\LevelPhase",
@@ -4603,6 +4649,6 @@
     ]
    }
   ],
-  "FileHash": "{92602620-58D1-FD38-7C52-1CA6C041FEB5}"
+  "FileHash": "{0CF7FDB9-4107-EF2F-FA8C-900DC7FC5974}"
  }
 }

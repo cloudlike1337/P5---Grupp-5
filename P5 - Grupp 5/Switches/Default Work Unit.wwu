@@ -25,6 +25,12 @@
 						<Switch Name="Phase_3" ID="{08705478-DD0C-4493-B003-C1D609AF0DD8}"/>
 					</ChildrenList>
 				</SwitchGroup>
+				<SwitchGroup Name="MainThemeSwitch" ID="{F678C133-757B-4818-BA7A-355D78D8DB8C}">
+					<ChildrenList>
+						<Switch Name="MainMenu" ID="{82B439CF-CD04-4AED-99DF-C8C79947E1B6}"/>
+						<Switch Name="IntroCutscene" ID="{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}"/>
+					</ChildrenList>
+				</SwitchGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</Switches>

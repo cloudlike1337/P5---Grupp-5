@@ -970,24 +970,7 @@
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Play_Intro_Cutscene" ID="{BFBA1E68-76CE-46CB-8BAC-3E85D0488541}">
-									<ChildrenList>
-										<Action Name="" ID="{A51A580E-0F1C-42F9-99EB-A4A883D3F091}" ShortID="844226858">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Intro_Cutscene" ID="{1D9F6119-F926-47B3-AC25-6DF4E97FD1A7}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{2CD39E1A-91DD-4F69-9838-EE45EB2BF871}" ShortID="1004030439">
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Intro_Cutscene_SFX" ID="{ACAB9414-26EB-4DCE-9A09-C5516C836F74}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-									</ChildrenList>
-								</Event>
+								<Event Name="Play_Intro_Cutscene" ID="{BFBA1E68-76CE-46CB-8BAC-3E85D0488541}"/>
 								<Event Name="Play_End_Title" ID="{B77F494D-0262-4175-BA01-704933E92961}">
 									<ChildrenList>
 										<Action Name="" ID="{7C536272-B47D-4710-9616-03E8A0C95A2F}" ShortID="888421786">

@@ -135,6 +135,12 @@
 				</StateGroup>
 			</StateGroups>
 			<SwitchGroups>
+				<SwitchGroup Id="255720269" Name="MainThemeSwitch" ObjectPath="\Switches\Default Work Unit\MainThemeSwitch" GUID="{F678C133-757B-4818-BA7A-355D78D8DB8C}">
+					<Switches>
+						<Switch Id="435005117" Name="IntroCutscene" ObjectPath="\Switches\Default Work Unit\MainThemeSwitch\IntroCutscene" GUID="{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}"/>
+						<Switch Id="3604647259" Name="MainMenu" ObjectPath="\Switches\Default Work Unit\MainThemeSwitch\MainMenu" GUID="{82B439CF-CD04-4AED-99DF-C8C79947E1B6}"/>
+					</Switches>
+				</SwitchGroup>
 				<SwitchGroup Id="1255199230" Name="LevelPhase" ObjectPath="\Switches\Default Work Unit\LevelPhase" GUID="{5A3A131D-2992-4DC6-8965-ABC121062022}">
 					<Switches>
 						<Switch Id="1622949420" Name="Phase_3" ObjectPath="\Switches\Default Work Unit\LevelPhase\Phase_3" GUID="{08705478-DD0C-4493-B003-C1D609AF0DD8}"/>
@@ -288,5 +294,5 @@
 			</AcousticTextures>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{96160834-CD21-4E5E-BE61-C85A80FBA546}</FileHash>
+	<FileHash>{56971D53-D118-57BD-977B-635A4AF958C4}</FileHash>
 </SoundBanksInfo>

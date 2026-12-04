@@ -455,6 +455,26 @@
     ],
     "SwitchGroups": [
      {
+      "Id": "255720269",
+      "Name": "MainThemeSwitch",
+      "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch",
+      "GUID": "{F678C133-757B-4818-BA7A-355D78D8DB8C}",
+      "Switches": [
+       {
+        "Id": "435005117",
+        "Name": "IntroCutscene",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch\\IntroCutscene",
+        "GUID": "{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}"
+       },
+       {
+        "Id": "3604647259",
+        "Name": "MainMenu",
+        "ObjectPath": "\\Switches\\Default Work Unit\\MainThemeSwitch\\MainMenu",
+        "GUID": "{82B439CF-CD04-4AED-99DF-C8C79947E1B6}"
+       }
+      ]
+     },
+     {
       "Id": "1255199230",
       "Name": "LevelPhase",
       "ObjectPath": "\\Switches\\Default Work Unit\\LevelPhase",
@@ -1018,6 +1038,6 @@
     ]
    }
   ],
-  "FileHash": "{E8AB7939-FD46-B04F-19E6-F0AF6C06C697}"
+  "FileHash": "{E5808EC6-AC9E-502C-3994-C73FB7AEF0B4}"
  }
 }

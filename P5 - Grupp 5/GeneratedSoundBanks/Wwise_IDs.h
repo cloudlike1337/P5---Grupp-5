@@ -169,6 +169,17 @@ namespace AK
             } // namespace SWITCH
         } // namespace LEVELPHASE
 
+        namespace MAINTHEMESWITCH
+        {
+            static const AkUniqueID GROUP = 255720269U;
+
+            namespace SWITCH
+            {
+                static const AkUniqueID INTROCUTSCENE = 435005117U;
+                static const AkUniqueID MAINMENU = 3604647259U;
+            } // namespace SWITCH
+        } // namespace MAINTHEMESWITCH
+
     } // namespace SWITCHES
 
     namespace GAME_PARAMETERS
