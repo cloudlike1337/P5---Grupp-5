@@ -68,18 +68,11 @@
 											</ChildrenList>
 										</Event>
 										<Event Name="Play_Boss_AOE_Warning" ID="{C4F24378-E52C-4FC3-9073-66879A55C468}">
-											<PropertyList>
-												<Property Name="InstanceLimit" Type="int16">
-													<ValueList>
-														<Value>1</Value>
-													</ValueList>
-												</Property>
-											</PropertyList>
 											<ChildrenList>
 												<Action Name="" ID="{C8B778B4-2180-47D8-B274-1F9E3E1ECFC4}" ShortID="580162895">
 													<ReferenceList>
 														<Reference Name="Target">
-															<ObjectRef Name="SFX_Boss_AOE_Warning" ID="{ED301C9E-62D0-4D92-BFA3-1F6CFB8CBEAE}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+															<ObjectRef Name="SFX_Ranged_Enemy_AOE_Attack_Warning" ID="{35D24928-D701-42CA-998A-A34F031166EB}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 														</Reference>
 													</ReferenceList>
 												</Action>
@@ -92,15 +85,7 @@
 												</Action>
 											</ChildrenList>
 										</Event>
-										<Event Name="Play_Boss_AOE_Attack" ID="{60A83385-9DDA-4F09-9929-057C2EC8851E}">
-											<PropertyList>
-												<Property Name="InstanceLimit" Type="int16">
-													<ValueList>
-														<Value>1</Value>
-													</ValueList>
-												</Property>
-											</PropertyList>
-										</Event>
+										<Event Name="Play_Boss_AOE_Attack" ID="{60A83385-9DDA-4F09-9929-057C2EC8851E}"/>
 										<Event Name="Play_Boss_Take_Damage" ID="{D5F1D162-6C83-49EB-A996-958F87206FE0}">
 											<ChildrenList>
 												<Action Name="" ID="{BC97660E-F247-4699-912C-7020BBDB17C0}" ShortID="392545709">
@@ -192,7 +177,7 @@
 												<Action Name="" ID="{A65A5886-AF97-42F8-9147-E595F2BE1B45}" ShortID="743208044">
 													<ReferenceList>
 														<Reference Name="Target">
-															<ObjectRef Name="SFX_Boss_Scream" ID="{D052D5C0-7A87-487C-A431-941F44053AC7}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+															<ObjectRef Name="SFX_Boss_Intro_Animation" ID="{2D11B854-A253-4751-B133-675FA6C8CA3F}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 														</Reference>
 													</ReferenceList>
 												</Action>
@@ -831,6 +816,16 @@
 												</Reference>
 											</ReferenceList>
 										</Action>
+										<Action Name="" ID="{72509A3F-9745-4A0F-87C8-663F3A191484}" ShortID="446543984">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Boss_Idle_Loop" ID="{E5E9DA97-C6A0-4AED-AD35-18DF90FAD01B}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
 									</ChildrenList>
 								</Event>
 								<Event Name="Set_Music_To_Main_Title" ID="{D716300F-497B-44DE-8570-81351273B717}">
@@ -842,6 +837,16 @@
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{6191F8DC-3009-4809-A0A8-27604505A508}" ShortID="301146901">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Boss_Idle_Loop" ID="{E5E9DA97-C6A0-4AED-AD35-18DF90FAD01B}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>
