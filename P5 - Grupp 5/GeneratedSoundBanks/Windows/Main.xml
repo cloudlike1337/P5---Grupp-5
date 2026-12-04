@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{C919F6F7-602D-8FF3-5FB0-1A18C864F598}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{B81CDF3D-23F4-4F3E-8DC1-C082112E1E3B}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -167,6 +167,10 @@
 				<File Id="169769757" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_ranged_ability_02.wav</ShortName>
 					<CachePath>19/{1913E815-ED33-A900-CFB8-05CDD9BFA976}.wem</CachePath>
+				</File>
+				<File Id="170046782" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>boss_amb_layer_wind.wav</ShortName>
+					<CachePath>DD/{DD403252-15D3-73F9-1251-93922419E089}.wem</CachePath>
 				</File>
 				<File Id="171917817" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_take_damage_01.wav</ShortName>
@@ -392,10 +396,6 @@
 					<Path>Media/472672620.wem</Path>
 					<CachePath>D1/{D12145F1-47DC-863E-C0A4-824BAD9EBA62}.wem</CachePath>
 				</File>
-				<File Id="475941799" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>Soundly Voice Designer, Abbi 24.wav</ShortName>
-					<CachePath>D5/{D51BC4E3-25E0-EC9B-9929-2EA486F6E128}.wem</CachePath>
-				</File>
 				<File Id="480085336" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Lvl1_ViolinFX_Pad.wav</ShortName>
 					<Path>Media/480085336.wem</Path>
@@ -567,7 +567,7 @@
 				</File>
 				<File Id="611567304" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX_Player_LevelUp.wav</ShortName>
-					<CachePath>33/{3347B9E0-F9D6-6365-1814-EF77E0C98662}.wem</CachePath>
+					<CachePath>AF/{AF9AAE9C-5D2F-7BE7-5A76-5355ED73BC83}.wem</CachePath>
 				</File>
 				<File Id="614794952" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_Attack_05.wav</ShortName>
@@ -821,6 +821,10 @@
 				<File Id="877279286" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_WalkV2_02.wav</ShortName>
 					<CachePath>47/{47C1BD17-7C7A-F8E6-3BD2-9F58D6812EE4}.wem</CachePath>
+				</File>
+				<File Id="877382028" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>boss_amb_layer_tonal.wav</ShortName>
+					<CachePath>7E/{7EA3574E-F6E5-C531-4714-436BD062AF04}.wem</CachePath>
 				</File>
 				<File Id="879045665" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_spotsound_swamp_07.wav</ShortName>
@@ -1350,22 +1354,6 @@
 								</SwitchContainer>
 							</Children>
 						</SwitchContainer>
-						<SwitchContainer>
-							<SwitchValue GroupType="State" GroupId="1021618141" Id="2868612066" GUID="{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}" Color="10"/>
-							<Children>
-								<SwitchContainer>
-									<SwitchValue GroupType="Switch" GroupId="3011728793" Id="0" GUID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}" Color="10"/>
-									<Children>
-										<SwitchContainer>
-											<SwitchValue GroupType="State" GroupId="1071758680" Id="0" GUID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" Color="10"/>
-											<MediaRefs>
-												<MediaRef Id="475941799"/>
-											</MediaRefs>
-										</SwitchContainer>
-									</Children>
-								</SwitchContainer>
-							</Children>
-						</SwitchContainer>
 					</SwitchContainers>
 					<ActionSetState>
 						<ActionSetStateEntry GroupId="1071758680" Id="2582085496" Name="Exploration" ObjectPath="\States\Default Work Unit\CombatState\Exploration" GUID="{A65E5550-6FAC-4205-B003-DE460AC4D628}" Color="10"/>
@@ -1417,11 +1405,13 @@
 				</Event>
 				<Event Id="2274326930" Name="Play_Ambience_Level_2" ObjectPath="\Events\Default Work Unit\Audio\SFX\Ambience\Play_Ambience_Level_2" GUID="{2EFB3E02-6EC4-4816-8CC8-5C67A0AE919C}" Color="2" DurationType="Infinite">
 					<MediaRefs>
+						<MediaRef Id="170046782"/>
 						<MediaRef Id="187407118"/>
 						<MediaRef Id="198394824"/>
 						<MediaRef Id="349873581"/>
 						<MediaRef Id="464424974"/>
 						<MediaRef Id="469689034"/>
+						<MediaRef Id="877382028"/>
 						<MediaRef Id="888943405"/>
 						<MediaRef Id="960441896"/>
 						<MediaRef Id="1044930723"/>
@@ -1744,7 +1734,7 @@
 						<MediaRef Id="722936638"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="1161564153" Name="Play_Player_LevelUp" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_LevelUp" GUID="{D7A270D9-61CC-4BC6-90CF-287E7DAE1948}" Color="2" DurationType="OneShot" DurationMin="7" DurationMax="7">
+				<Event Id="1161564153" Name="Play_Player_LevelUp" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_LevelUp" GUID="{D7A270D9-61CC-4BC6-90CF-287E7DAE1948}" Color="2" DurationType="OneShot" DurationMin="5.67697" DurationMax="5.67697">
 					<MediaRefs>
 						<MediaRef Id="611567304"/>
 					</MediaRefs>
@@ -1940,5 +1930,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{40F81058-E677-C6E5-F201-7011977F10D9}</FileHash>
+	<FileHash>{B9B22752-6D8B-BC8A-54B1-2B29350D3DC6}</FileHash>
 </SoundBanksInfo>
