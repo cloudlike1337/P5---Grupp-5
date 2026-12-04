@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{482F4235-065E-0695-8E10-A086E885C560}",
+    "Hash": "{92271D2A-806A-F6CD-D0A9-BF9530CB6155}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -292,6 +292,12 @@
       "ObjectPath": "\\Game Parameters\\Default Work Unit\\Volume_Parameters\\SFX_Volume",
       "GUID": "{A6FE15B2-C0DD-4E7B-B844-A0C0B468DED4}",
       "Color": "2"
+     },
+     {
+      "Id": "1849387387",
+      "Name": "RTPC_Player_Death_Ducking",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Sidechain_Parameters\\RTPC_Player_Death_Ducking",
+      "GUID": "{13470A19-4503-4681-9C2E-C676F67DA36F}"
      },
      {
       "Id": "2648548617",
@@ -1012,6 +1018,6 @@
     ]
    }
   ],
-  "FileHash": "{43D53BE5-AF4F-1225-4279-263C42A0172D}"
+  "FileHash": "{E8AB7939-FD46-B04F-19E6-F0AF6C06C697}"
  }
 }

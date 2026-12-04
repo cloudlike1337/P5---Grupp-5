@@ -107,6 +107,9 @@ State	ID	Name	State Group			Notes
 Trigger	ID	Name			Wwise Object Path	Notes
 	1138576356	Stinger_Walls_Rising			\Default Work Unit\Stinger_Walls_Rising	
 
+Effect plug-ins	ID	Name	Type				Notes
+	1596943939	Player_Death_Meter	Wwise Meter			
+
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	1298052	Summoner_Attack_01	.cache\66\{66972F70-17E2-0924-5F9D-1568472C1126}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Summoner\SFX_Summoner_Attack\Summoner_Attack_01		20166
 	11886547	sfx_player_footsteps_wood_02	.cache\30\{30C30A5A-909F-BD16-7D16-8D7A6F180EE3}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Movement\Footstep_Switch_Container\Player_Footstep_Wood\sfx_player_footsteps_wood_02		2400
@@ -272,6 +275,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	1005779537	sfx_player_footsteps_wood_01	.cache\75\{756F87CB-5B11-5360-3B8C-22A30882B92F}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Movement\Footstep_Switch_Container\Player_Footstep_Roots\sfx_player_footsteps_wood_01		3876
 	1014385393	sfx_player_take_damage_02	.cache\BB\{BB8459EF-A305-0B68-0DBD-F84A07E4A80D}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Take_Damage\sfx_player_take_damage_02		6254
 	1036642023	SFX_Barrel_Break_1	.cache\5C\{5CA35AA6-5EBC-086F-641B-68A4BE29E7D7}.wem		\Containers\Default Work Unit\Audio\SFX\Environment\SFX_Barrel_Break\SFX_Barrel_Break_1		37720
+	1044930723	SFX_Ambience_Level_2_Water_Loop	.cache\3D\{3DCFE35F-7235-E681-C373-EA1AA525A44E}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_2\SFX_Ambience_Level_2_Water_Loop		357742
 	1047310084	SFX_Menu_Back	.cache\5F\{5F5F010B-0553-DCEB-4C3E-6C8BE3DF9D09}.wem		\Containers\Default Work Unit\Audio\SFX\UI\SFX_Menu_Back		7136
 	1050406248	sfx_spotsound_swamp_09	.cache\48\{48587425-5790-F873-FDBF-02613D32AA3C}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Swamp\sfx_spotsound_swamp_09		48575
 	1050669357	sfx_player_heal_03	.cache\AE\{AE58B38C-04E0-1CD9-4825-77E5AED0ADF2}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Heal\sfx_player_heal_03		19616
@@ -282,6 +286,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	1064688644	sfx_spotsound_cursed_swamp_03	.cache\42\{4246BBC6-B9CA-9E56-140F-264F99DCDF9F}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_2\SpotSounds_Cursed_Swamp\sfx_spotsound_cursed_swamp_03		73872
 	1065365955	Enemy_Ranged_Walk_02	.cache\B4\{B4069E5F-F71D-E889-024D-46E1BFA16F75}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Ranged\SFX_Ranged_Enemy_Footstep\Enemy_Ranged_Walk_02		11633
 	1070351173	Summoner_Attack_03	.cache\31\{3108467F-2D1E-5562-E992-2FFCF2D50CDB}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Summoner\SFX_Summoner_Attack\Summoner_Attack_03		16024
+	1071366476	Choir_Phase_1	.cache\72\{720E1040-0F97-9E54-B183-D9211784BE50}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Choir_Phase_1		728662
 	1072121260	sfx_player_ranged_ability_03	.cache\2A\{2A75BE8E-279C-DBB3-8BE5-037340B19368}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Ranged_Attack\sfx_player_ranged_ability_03		6062
 
 Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes

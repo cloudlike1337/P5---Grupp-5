@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{45D76C4A-76D6-7310-4089-BDA674D58E72}",
+    "Hash": "{66985677-A890-10E5-3F8F-B50EDABF5F9A}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -1949,6 +1949,14 @@
       "CachePath": "5C/{5CA35AA6-5EBC-086F-641B-68A4BE29E7D7}.wem"
      },
      {
+      "Id": "1044930723",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "SFX_Ambience_Level_2_Water_Loop.wav",
+      "CachePath": "3D/{3DCFE35F-7235-E681-C373-EA1AA525A44E}.wem"
+     },
+     {
       "Id": "1047310084",
       "Language": "SFX",
       "Streaming": "false",
@@ -2029,6 +2037,14 @@
       "CachePath": "31/{3108467F-2D1E-5562-E992-2FFCF2D50CDB}.wem"
      },
      {
+      "Id": "1071366476",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "music_lvl2_choir_pad_phase_1.wav",
+      "CachePath": "72/{720E1040-0F97-9E54-B183-D9211784BE50}.wem"
+     },
+     {
       "Id": "1072121260",
       "Language": "SFX",
       "Streaming": "false",
@@ -2037,6 +2053,18 @@
       "CachePath": "2A/{2A75BE8E-279C-DBB3-8BE5-037340B19368}.wem"
      }
     ],
+    "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "1596943939",
+       "Name": "Player_Death_Meter",
+       "ObjectPath": "\\Effects\\Default Work Unit\\Player_Death_Meter",
+       "GUID": "{B3F26B06-9212-47E2-A636-E8C3E62CAE1E}",
+       "LibName": "Wwise Meter",
+       "LibId": "8454147"
+      }
+     ]
+    },
     "Events": [
      {
       "Id": "4166188501",
@@ -2686,6 +2714,9 @@
              },
              {
               "Id": "930928911"
+             },
+             {
+              "Id": "1071366476"
              }
             ]
            }
@@ -2941,6 +2972,9 @@
        },
        {
         "Id": "960441896"
+       },
+       {
+        "Id": "1044930723"
        },
        {
         "Id": "1064688644"
@@ -3284,7 +3318,7 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Environment\\Play_Campfire_Burning_Loop",
       "GUID": "{B842D294-9352-48D3-83D8-35C7724F06F3}",
       "Color": "2",
-      "MaxAttenuation": "1000",
+      "MaxAttenuation": "2000",
       "DurationType": "Infinite",
       "MediaRefs": [
        {
@@ -3749,7 +3783,14 @@
        {
         "Id": "201041031"
        }
-      ]
+      ],
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "1596943939"
+        }
+       ]
+      }
      },
      {
       "Id": "1724675634",
@@ -4118,7 +4159,7 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Environment\\Play_Torch_Burning_Loop",
       "GUID": "{2B2138A3-B481-4AF0-8A43-902FC360F035}",
       "Color": "2",
-      "MaxAttenuation": "1000",
+      "MaxAttenuation": "2000",
       "DurationType": "Infinite",
       "MediaRefs": [
        {
@@ -4562,6 +4603,6 @@
     ]
    }
   ],
-  "FileHash": "{AF6AC578-0107-EFAB-F3BF-F6F2FE304A4A}"
+  "FileHash": "{92602620-58D1-FD38-7C52-1CA6C041FEB5}"
  }
 }

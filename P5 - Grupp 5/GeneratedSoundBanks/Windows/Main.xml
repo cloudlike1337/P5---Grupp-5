@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{45D76C4A-76D6-7310-4089-BDA674D58E72}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{66985677-A890-10E5-3F8F-B50EDABF5F9A}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -1007,6 +1007,10 @@
 					<ShortName>SFX_Barrel_Break_1.wav</ShortName>
 					<CachePath>5C/{5CA35AA6-5EBC-086F-641B-68A4BE29E7D7}.wem</CachePath>
 				</File>
+				<File Id="1044930723" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>SFX_Ambience_Level_2_Water_Loop.wav</ShortName>
+					<CachePath>3D/{3DCFE35F-7235-E681-C373-EA1AA525A44E}.wem</CachePath>
+				</File>
 				<File Id="1047310084" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_menu_back.wav</ShortName>
 					<CachePath>5F/{5F5F010B-0553-DCEB-4C3E-6C8BE3DF9D09}.wem</CachePath>
@@ -1047,11 +1051,20 @@
 					<ShortName>Summoner_Attack_03.wav</ShortName>
 					<CachePath>31/{3108467F-2D1E-5562-E992-2FFCF2D50CDB}.wem</CachePath>
 				</File>
+				<File Id="1071366476" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>music_lvl2_choir_pad_phase_1.wav</ShortName>
+					<CachePath>72/{720E1040-0F97-9E54-B183-D9211784BE50}.wem</CachePath>
+				</File>
 				<File Id="1072121260" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_ranged_ability_03.wav</ShortName>
 					<CachePath>2A/{2A75BE8E-279C-DBB3-8BE5-037340B19368}.wem</CachePath>
 				</File>
 			</Media>
+			<Plugins>
+				<ShareSets>
+					<Plugin Id="1596943939" Name="Player_Death_Meter" ObjectPath="\Effects\Default Work Unit\Player_Death_Meter" GUID="{B3F26B06-9212-47E2-A636-E8C3E62CAE1E}" LibName="Wwise Meter" LibId="8454147"/>
+				</ShareSets>
+			</Plugins>
 			<Events>
 				<Event Id="4166188501" Name="Initialize_Music_System" ObjectPath="\Events\Default Work Unit\Audio\Music\Initialize_Music_System" GUID="{D5328475-3A7A-4F8E-904A-BC3E26956906}" Color="10" DurationType="Infinite">
 					<MediaRefs>
@@ -1301,6 +1314,7 @@
 												<MediaRef Id="696946437"/>
 												<MediaRef Id="702160197"/>
 												<MediaRef Id="930928911"/>
+												<MediaRef Id="1071366476"/>
 											</MediaRefs>
 										</SwitchContainer>
 									</Children>
@@ -1397,6 +1411,7 @@
 						<MediaRef Id="469689034"/>
 						<MediaRef Id="888943405"/>
 						<MediaRef Id="960441896"/>
+						<MediaRef Id="1044930723"/>
 						<MediaRef Id="1064688644"/>
 					</MediaRefs>
 					<AuxBusRefs>
@@ -1504,7 +1519,7 @@
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="3259693490" Name="Play_Campfire_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Campfire_Burning_Loop" GUID="{B842D294-9352-48D3-83D8-35C7724F06F3}" Color="2" MaxAttenuation="1000" DurationType="Infinite">
+				<Event Id="3259693490" Name="Play_Campfire_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Campfire_Burning_Loop" GUID="{B842D294-9352-48D3-83D8-35C7724F06F3}" Color="2" MaxAttenuation="2000" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="927526906"/>
 					</MediaRefs>
@@ -1658,6 +1673,11 @@
 					<MediaRefs>
 						<MediaRef Id="201041031"/>
 					</MediaRefs>
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="1596943939"/>
+						</ShareSets>
+					</PluginRefs>
 				</Event>
 				<Event Id="1724675634" Name="Play_Player_Footstep" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Movement\Play_Player_Footstep" GUID="{FB47FA47-2DBD-46BE-80B0-CC06D73B4029}" Color="2" DurationType="OneShot" DurationMin="0.16539195" DurationMax="0.41468686">
 					<SwitchContainers>
@@ -1785,7 +1805,7 @@
 						<MediaRef Id="491416357"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="679959529" Name="Play_Torch_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Torch_Burning_Loop" GUID="{2B2138A3-B481-4AF0-8A43-902FC360F035}" Color="2" MaxAttenuation="1000" DurationType="Infinite">
+				<Event Id="679959529" Name="Play_Torch_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Torch_Burning_Loop" GUID="{2B2138A3-B481-4AF0-8A43-902FC360F035}" Color="2" MaxAttenuation="2000" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="927526906"/>
 					</MediaRefs>
@@ -1905,5 +1925,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{0BC8E205-A1B5-FE76-D144-CA14545032EA}</FileHash>
+	<FileHash>{2DEB3E9B-299B-A27A-9060-6D00A818F318}</FileHash>
 </SoundBanksInfo>

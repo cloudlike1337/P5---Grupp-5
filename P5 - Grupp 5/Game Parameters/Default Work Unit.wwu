@@ -51,6 +51,13 @@
 								<Property Name="Min" Type="Real64" Value="-48"/>
 							</PropertyList>
 						</GameParameter>
+						<GameParameter Name="RTPC_Player_Death_Ducking" ID="{13470A19-4503-4681-9C2E-C676F67DA36F}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="-48"/>
+								<Property Name="Max" Type="Real64" Value="0"/>
+								<Property Name="Min" Type="Real64" Value="-48"/>
+							</PropertyList>
+						</GameParameter>
 					</ChildrenList>
 				</Folder>
 			</ChildrenList>

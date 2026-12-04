@@ -178,6 +178,7 @@ namespace AK
         static const AkUniqueID MUSIC_VOLUME = 1006694123U;
         static const AkUniqueID RTPC_AMB_DUCKING = 1520141025U;
         static const AkUniqueID RTPC_MUSIC_DUCKING = 534515532U;
+        static const AkUniqueID RTPC_PLAYER_DEATH_DUCKING = 1849387387U;
         static const AkUniqueID SFX_VOLUME = 1564184899U;
         static const AkUniqueID SS_AIR_FEAR = 1351367891U;
         static const AkUniqueID SS_AIR_FREEFALL = 3002758120U;

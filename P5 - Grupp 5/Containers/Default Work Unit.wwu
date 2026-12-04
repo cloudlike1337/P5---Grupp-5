@@ -4710,11 +4710,6 @@
 												</RandomSequenceContainer>
 												<Sound Name="SFX_Ambience_Level_2_Water_Loop" ID="{C249E27D-CFBD-4353-A831-85A2763E00A1}" ShortID="19786578">
 													<PropertyList>
-														<Property Name="Inclusion" Type="bool">
-															<ValueList>
-																<Value>False</Value>
-															</ValueList>
-														</Property>
 														<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
 														<Property Name="Volume" Type="Real64">
 															<ValueList>
@@ -5014,6 +5009,17 @@
 													</MediaIDList>
 												</AudioFileSource>
 											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Effects">
+													<EffectSlot Name="" ID="{6E77504D-C647-4E61-B5BB-E05A8B187655}" ShortID="864919040">
+														<ReferenceList>
+															<Reference Name="Effect" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+																<ObjectRef Name="Player_Death_Meter" ID="{B3F26B06-9212-47E2-A636-E8C3E62CAE1E}" WorkUnitID="{660FC56B-30C6-4533-B638-031F22E5759F}"/>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</ObjectList>
+											</ObjectLists>
 											<ActiveSourceList>
 												<ActiveSource Name="sfx_player_death" ID="{2E294A22-A08B-4181-B8A2-8413848BCAFC}" Platform="Linked"/>
 											</ActiveSourceList>
@@ -8788,6 +8794,105 @@
 																		<ReferenceList>
 																			<Reference Name="TrackSequenceSwitch">
 																				<ObjectRef Name="Phase_3" ID="{08705478-DD0C-4493-B003-C1D609AF0DD8}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																			</Reference>
+																		</ReferenceList>
+																	</MusicTrackSequence>
+																</ObjectList>
+															</ObjectLists>
+														</MusicTrack>
+														<MusicTrack Name="Choir_Phase_1" ID="{1A87E163-7BC1-4C08-80B5-221876C41B8E}" ShortID="303539901">
+															<PropertyList>
+																<Property Name="MusicTrackType" Type="int16" Value="3"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="DefaultSwitchOrState">
+																	<ObjectRef Name="Phase_1" ID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																</Reference>
+																<Reference Name="SwitchGroupOrStateGroup">
+																	<ObjectRef Name="LevelPhase" ID="{5A3A131D-2992-4DC6-8965-ABC121062022}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+																<Reference Name="TransitionRoot">
+																	<Custom>
+																		<MusicTransition Name="Root" ID="{9A1AB982-23E1-4EF4-9E23-5C1CC88DF1A4}">
+																			<PropertyList>
+																				<Property Name="IsFolder" Type="bool" Value="True"/>
+																			</PropertyList>
+																			<ChildrenList>
+																				<MusicTransition Name="Transition" ID="{EA86FFDE-0320-40E0-AF7A-03440266A047}">
+																					<TransitionInfo/>
+																				</MusicTransition>
+																			</ChildrenList>
+																			<TransitionInfo/>
+																		</MusicTransition>
+																	</Custom>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="music_lvl2_choir_pad_phase_1" ID="{F11AA4D8-5B2F-4B2E-951C-B539AD025377}">
+																	<Language>SFX</Language>
+																	<AudioFile>music_lvl2_choir_pad_phase_1.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="1071366476"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ObjectLists>
+																<ObjectList Name="Sequences">
+																	<MusicTrackSequence Name="" ID="{F94EA6AE-6E63-4378-A0A9-7477C3AB7C40}">
+																		<ObjectLists>
+																			<ObjectList Name="Clips">
+																				<MusicClip Name="music_lvl2_choir_pad_phase_1" ID="{F22F74D8-7AB9-4B57-8A8C-3196C8867FAB}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																						<Property Name="PlayAt" Type="Real64" Value="1.55431223447522E-12"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="music_lvl2_choir_pad_phase_1" ID="{F11AA4D8-5B2F-4B2E-951C-B539AD025377}"/>
+																				</MusicClip>
+																				<MusicClip Name="music_lvl2_choir_pad_phase_1" ID="{E4C43F75-D00A-47F1-ACAF-7EB1EFAD6D03}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="music_lvl2_choir_pad_phase_1" ID="{F11AA4D8-5B2F-4B2E-951C-B539AD025377}"/>
+																				</MusicClip>
+																				<MusicClip Name="music_lvl2_choir_pad_phase_1" ID="{3865B400-C599-4EDE-AEA9-4C32A261FD8F}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="music_lvl2_choir_pad_phase_1" ID="{F11AA4D8-5B2F-4B2E-951C-B539AD025377}"/>
+																				</MusicClip>
+																			</ObjectList>
+																		</ObjectLists>
+																		<ReferenceList>
+																			<Reference Name="TrackSequenceSwitch">
+																				<ObjectRef Name="Phase_1" ID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																			</Reference>
+																		</ReferenceList>
+																	</MusicTrackSequence>
+																	<MusicTrackSequence Name="" ID="{7AE439A1-C997-40A0-A8A7-036A7AA889DB}">
+																		<ObjectLists>
+																			<ObjectList Name="Clips">
+																				<MusicClip Name="music_lvl2_choir_pad_phase_1" ID="{0764ED00-27B0-4516-94A8-E0C7B734E26F}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="music_lvl2_choir_pad_phase_1" ID="{F11AA4D8-5B2F-4B2E-951C-B539AD025377}"/>
+																				</MusicClip>
+																			</ObjectList>
+																		</ObjectLists>
+																		<ReferenceList>
+																			<Reference Name="TrackSequenceSwitch">
+																				<ObjectRef Name="Phase_2" ID="{DEDE47E0-6B05-4D87-869B-168D932ADAE7}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																			</Reference>
 																		</ReferenceList>
 																	</MusicTrackSequence>

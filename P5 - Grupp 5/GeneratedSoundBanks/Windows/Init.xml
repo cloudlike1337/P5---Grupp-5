@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="1355168291" Type="User" GUID="{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}" Language="SFX" Hash="{482F4235-065E-0695-8E10-A086E885C560}">
+		<SoundBank Id="1355168291" Type="User" GUID="{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}" Language="SFX" Hash="{92271D2A-806A-F6CD-D0A9-BF9530CB6155}">
 			<ObjectPath>Init</ObjectPath>
 			<ShortName>Init</ShortName>
 			<Path>Init.bnk</Path>
@@ -97,6 +97,7 @@
 				<GameParameter Id="1351367891" Name="SS_Air_Fear" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Fear" GUID="{F72E0659-4346-4E1C-A1B1-DAB46A05101E}"/>
 				<GameParameter Id="1520141025" Name="RTPC_AMB_Ducking" ObjectPath="\Game Parameters\Default Work Unit\Sidechain_Parameters\RTPC_AMB_Ducking" GUID="{9ABC8413-022B-473D-9CDA-49DB664CA77F}"/>
 				<GameParameter Id="1564184899" Name="SFX_Volume" ObjectPath="\Game Parameters\Default Work Unit\Volume_Parameters\SFX_Volume" GUID="{A6FE15B2-C0DD-4E7B-B844-A0C0B468DED4}" Color="2"/>
+				<GameParameter Id="1849387387" Name="RTPC_Player_Death_Ducking" ObjectPath="\Game Parameters\Default Work Unit\Sidechain_Parameters\RTPC_Player_Death_Ducking" GUID="{13470A19-4503-4681-9C2E-C676F67DA36F}"/>
 				<GameParameter Id="2648548617" Name="SS_Air_Month" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Month" GUID="{09E2B445-C4A3-447F-B3CA-818A1D925EF7}"/>
 				<GameParameter Id="3002758120" Name="SS_Air_Freefall" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Freefall" GUID="{2F2DFE37-4F9E-4D94-83D8-53CCA39781AD}"/>
 				<GameParameter Id="3074696722" Name="SS_Air_Size" ObjectPath="\Game Parameters\Factory Soundseed Air Game Syncs\SS_Air_Size" GUID="{1329EBEF-A193-472E-A38C-64668B494879}"/>
@@ -287,5 +288,5 @@
 			</AcousticTextures>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{B79721B3-EB7B-050B-529C-8E9C5F6FE37B}</FileHash>
+	<FileHash>{96160834-CD21-4E5E-BE61-C85A80FBA546}</FileHash>
 </SoundBanksInfo>

@@ -36,6 +36,18 @@
 						</Reference>
 					</ReferenceList>
 				</Effect>
+				<Effect Name="Player_Death_Meter" ID="{B3F26B06-9212-47E2-A636-E8C3E62CAE1E}" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+					<PropertyList>
+						<Property Name="AttackTime" Type="Real32" Value="0.21"/>
+						<Property Name="Hold" Type="Real32" Value="0.16"/>
+						<Property Name="ReleaseTime" Type="Real32" Value="1.25"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="GameParameter">
+							<ObjectRef Name="RTPC_Player_Death_Ducking" ID="{13470A19-4503-4681-9C2E-C676F67DA36F}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
+						</Reference>
+					</ReferenceList>
+				</Effect>
 			</ChildrenList>
 		</WorkUnit>
 	</Effects>
