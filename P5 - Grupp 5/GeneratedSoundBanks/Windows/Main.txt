@@ -107,6 +107,7 @@ Trigger	ID	Name			Wwise Object Path	Notes
 
 Effect plug-ins	ID	Name	Type				Notes
 	1596943939	Player_Death_Meter	Wwise Meter			
+	3527060320	Boss_Animation_Intro_Meter	Wwise Meter			
 
 In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	1298052	Summoner_Attack_01	.cache\66\{66972F70-17E2-0924-5F9D-1568472C1126}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Summoner\SFX_Summoner_Attack\Summoner_Attack_01		20166

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{4DA9BF68-CFEE-8FF2-C7F5-B842EBA04DAD}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{A1099943-D0DE-8E22-C774-8136A7FA3EA7}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -1069,6 +1069,7 @@
 			<Plugins>
 				<ShareSets>
 					<Plugin Id="1596943939" Name="Player_Death_Meter" ObjectPath="\Effects\Default Work Unit\Player_Death_Meter" GUID="{B3F26B06-9212-47E2-A636-E8C3E62CAE1E}" LibName="Wwise Meter" LibId="8454147"/>
+					<Plugin Id="3527060320" Name="Boss_Animation_Intro_Meter" ObjectPath="\Effects\Default Work Unit\Boss_Animation_Intro_Meter" GUID="{D000D27C-2999-444B-A909-27A1611CE1ED}" LibName="Wwise Meter" LibId="8454147"/>
 				</ShareSets>
 			</Plugins>
 			<Events>
@@ -1464,6 +1465,11 @@
 						<MediaRef Id="453593207"/>
 						<MediaRef Id="716101964"/>
 					</MediaRefs>
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="3527060320"/>
+						</ShareSets>
+					</PluginRefs>
 					<AuxBusRefs>
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
@@ -1996,5 +2002,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{A4E8E780-A20E-47B5-82A2-0904CB457E7D}</FileHash>
+	<FileHash>{5E6A4416-D93C-98F6-CACC-F72B1BA87180}</FileHash>
 </SoundBanksInfo>

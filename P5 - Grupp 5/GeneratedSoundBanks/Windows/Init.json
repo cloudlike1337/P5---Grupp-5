@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{68177D55-F36E-600B-D80E-36FD08706F05}",
+    "Hash": "{82A6752B-699C-3925-A5A2-4FC24AEF04A4}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -325,6 +325,13 @@
       "Name": "SS_Air_TimeOfDay",
       "ObjectPath": "\\Game Parameters\\Factory Soundseed Air Game Syncs\\SS_Air_TimeOfDay",
       "GUID": "{536FA72C-8C7E-4C8B-AE03-EF34FDADC314}"
+     },
+     {
+      "Id": "3238402480",
+      "Name": "RTPC_Boss_Music_Duck",
+      "ObjectPath": "\\Game Parameters\\Default Work Unit\\Sidechain_Parameters\\RTPC_Boss_Music_Duck",
+      "GUID": "{51AE3E97-E64C-4171-AB28-4A3456FFBD9A}",
+      "Color": "26"
      },
      {
       "Id": "3715662592",
@@ -1073,6 +1080,6 @@
     ]
    }
   ],
-  "FileHash": "{7F2E67EB-58DF-93EA-151D-682EB1FEB415}"
+  "FileHash": "{2E472511-E080-6492-3337-D563A974CF30}"
  }
 }

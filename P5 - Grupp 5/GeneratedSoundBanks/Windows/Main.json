@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{4DA9BF68-CFEE-8FF2-C7F5-B842EBA04DAD}",
+    "Hash": "{A1099943-D0DE-8E22-C774-8136A7FA3EA7}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -2072,6 +2072,14 @@
        "GUID": "{B3F26B06-9212-47E2-A636-E8C3E62CAE1E}",
        "LibName": "Wwise Meter",
        "LibId": "8454147"
+      },
+      {
+       "Id": "3527060320",
+       "Name": "Boss_Animation_Intro_Meter",
+       "ObjectPath": "\\Effects\\Default Work Unit\\Boss_Animation_Intro_Meter",
+       "GUID": "{D000D27C-2999-444B-A909-27A1611CE1ED}",
+       "LibName": "Wwise Meter",
+       "LibId": "8454147"
       }
      ]
     },
@@ -3145,6 +3153,13 @@
         "Id": "716101964"
        }
       ],
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "3527060320"
+        }
+       ]
+      },
       "AuxBusRefs": [
        {
         "Id": "1416253857",
@@ -4833,6 +4848,6 @@
     ]
    }
   ],
-  "FileHash": "{A6BFE1F1-2CF6-1ADF-2507-5248E5180A8D}"
+  "FileHash": "{3F7B85FE-B069-F043-D973-D4E9E15F7050}"
  }
 }
