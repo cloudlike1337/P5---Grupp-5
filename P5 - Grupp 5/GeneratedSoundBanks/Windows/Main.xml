@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{A1099943-D0DE-8E22-C774-8136A7FA3EA7}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{CB5A684F-2BA8-2A72-5730-77A73CBE3848}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -146,11 +146,6 @@
 				<File Id="155366661" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_spotsound_branches_06.wav</ShortName>
 					<CachePath>67/{677F5B25-1C82-AE2D-65B1-C24D080EE3DB}.wem</CachePath>
-				</File>
-				<File Id="158977092" Language="SFX" Streaming="true" Location="Loose">
-					<ShortName>lvl2_horror_phase_3.wav</ShortName>
-					<Path>Media/158977092.wem</Path>
-					<CachePath>5D/{5D0E6E5B-809A-DAAE-C633-C02BE8B008DB}.wem</CachePath>
 				</File>
 				<File Id="162339100" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Walk_01.wav</ShortName>
@@ -822,6 +817,10 @@
 					<ShortName>sfx_footsteps_grass_05.wav</ShortName>
 					<CachePath>6C/{6CCE4DA7-C692-A700-C8A4-E0B860F17F7A}.wem</CachePath>
 				</File>
+				<File Id="876203562" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>music_lvl2_choir_phase_3.wav</ShortName>
+					<CachePath>4A/{4A99A40B-1012-367C-B934-5AAD13AAB13D}.wem</CachePath>
+				</File>
 				<File Id="877279286" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_WalkV2_02.wav</ShortName>
 					<CachePath>47/{47C1BD17-7C7A-F8E6-3BD2-9F58D6812EE4}.wem</CachePath>
@@ -930,6 +929,11 @@
 					<ShortName>Violin_Fras_1_115_bpm_4_4.wav</ShortName>
 					<Path>Media/933204981.wem</Path>
 					<CachePath>AE/{AE0A696D-FB77-92F8-7C02-6C538FE86B01}.wem</CachePath>
+				</File>
+				<File Id="936385003" Language="SFX" Streaming="true" Location="Loose">
+					<ShortName>music_lvl2_horror__phase_3.wav</ShortName>
+					<Path>Media/936385003.wem</Path>
+					<CachePath>A0/{A047EE78-95EA-561F-C4DE-0DA55D636D79}.wem</CachePath>
 				</File>
 				<File Id="937596068" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Komp_Kaos_Allt_Fas_3_115bpm_4_4.wav</ShortName>
@@ -1059,7 +1063,7 @@
 				</File>
 				<File Id="1071366476" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>music_lvl2_choir_pad_phase_1.wav</ShortName>
-					<CachePath>72/{720E1040-0F97-9E54-B183-D9211784BE50}.wem</CachePath>
+					<CachePath>32/{323355F9-FC2F-F368-48C6-FFE8E93B3D99}.wem</CachePath>
 				</File>
 				<File Id="1072121260" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_ranged_ability_03.wav</ShortName>
@@ -1306,7 +1310,6 @@
 														<MediaRef Id="46055768"/>
 														<MediaRef Id="108913125"/>
 														<MediaRef Id="132421368"/>
-														<MediaRef Id="158977092"/>
 														<MediaRef Id="208622560"/>
 														<MediaRef Id="251761951"/>
 														<MediaRef Id="402255390"/>
@@ -1318,7 +1321,9 @@
 														<MediaRef Id="627406204"/>
 														<MediaRef Id="696946437"/>
 														<MediaRef Id="702160197"/>
+														<MediaRef Id="876203562"/>
 														<MediaRef Id="930928911"/>
+														<MediaRef Id="936385003"/>
 														<MediaRef Id="1071366476"/>
 													</MediaRefs>
 												</SwitchContainer>
@@ -2002,5 +2007,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{5E6A4416-D93C-98F6-CACC-F72B1BA87180}</FileHash>
+	<FileHash>{70CB21E1-A4AB-F319-7928-ED831872778E}</FileHash>
 </SoundBanksInfo>

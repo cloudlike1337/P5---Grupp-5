@@ -239,6 +239,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	855724915	sfx_player_cleave_ability_03	.cache\3F\{3F8A3CD0-9290-6CB4-745A-719B1F1E4103}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Cleave_Ability\sfx_player_cleave_ability_03		13106
 	861398929	sfx_player_footsteps_flesh_02	.cache\2C\{2C1AEF98-AC59-9F04-92E6-47E0E3B34A3E}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Movement\Footstep_Switch_Container\Player_Footstep_Flesh\sfx_player_footsteps_flesh_02		5233
 	863383401	sfx_footsteps_grass_05	.cache\6C\{6CCE4DA7-C692-A700-C8A4-E0B860F17F7A}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Movement\Footstep_Switch_Container\Player_Footstep_Grass\sfx_footsteps_grass_05		4218
+	876203562	Choir_Exploration	.cache\4A\{4A99A40B-1012-367C-B934-5AAD13AAB13D}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Choir_Exploration		727284
 	877279286	Popcorn_WalkV2_02	.cache\47\{47C1BD17-7C7A-F8E6-3BD2-9F58D6812EE4}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Walk\Popcorn_WalkV2_02		4554
 	877382028	SFX_boss_amb_layer_tonal	.cache\7E\{7EA3574E-F6E5-C531-4714-436BD062AF04}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_2\SFX_boss_amb_layer_tonal		494486
 	879045665	sfx_spotsound_swamp_07	.cache\C6\{C66E7AEF-6B72-E2BB-3E4B-AD3E23005239}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Swamp\sfx_spotsound_swamp_07		20738
@@ -284,7 +285,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	1064688644	sfx_spotsound_cursed_swamp_03	.cache\42\{4246BBC6-B9CA-9E56-140F-264F99DCDF9F}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_2\SpotSounds_Cursed_Swamp\sfx_spotsound_cursed_swamp_03		73872
 	1065365955	Enemy_Ranged_Walk_02	.cache\B4\{B4069E5F-F71D-E889-024D-46E1BFA16F75}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Ranged\SFX_Ranged_Enemy_Footstep\Enemy_Ranged_Walk_02		11633
 	1070351173	Summoner_Attack_03	.cache\31\{3108467F-2D1E-5562-E992-2FFCF2D50CDB}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Summoner\SFX_Summoner_Attack\Summoner_Attack_03		16024
-	1071366476	Choir_Phase_1	.cache\72\{720E1040-0F97-9E54-B183-D9211784BE50}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Choir_Phase_1		728662
+	1071366476	Choir_Exploration	.cache\32\{323355F9-FC2F-F368-48C6-FFE8E93B3D99}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Choir_Exploration		699656
 	1072121260	sfx_player_ranged_ability_03	.cache\2A\{2A75BE8E-279C-DBB3-8BE5-037340B19368}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Ranged_Attack\sfx_player_ranged_ability_03		6062
 
 Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	Notes
@@ -297,7 +298,6 @@ Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	
 	127462967	Solo Violin	.cache\99\{996AF262-7834-AE9E-768A-30BBA6AE6C52}.wem	127462967.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Solo Violin	
 	132421368	Phase_Stems	.cache\19\{194E47F8-642B-1884-EC2B-B453931861C3}.wem	132421368.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Phase_Stems	
 	149096794	Lvl1_Guitar_Rythm	.cache\D2\{D2BC2DC9-697B-A2E7-45E7-1102CE08C511}.wem	149096794.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Lvl1_Guitar_Rythm	
-	158977092	Horror_Switch	.cache\5D\{5D0E6E5B-809A-DAAE-C633-C02BE8B008DB}.wem	158977092.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Horror_Switch	
 	181680646	Horror Kirar	.cache\B7\{B71701E7-8A04-3076-AB05-CE1B726460E2}.wem	181680646.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Horror Kirar	
 	193162057	Harp	.cache\0A\{0AA50338-6421-E2C2-9611-A11B880E4551}.wem	193162057.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_1\Boss_Phase_1\Harp	
 	220032456	Eric_Solo	.cache\08\{08AB5B47-3C6D-C818-B420-5A69D1BEA0A8}.wem	220032456.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Eric_Solo	
@@ -353,6 +353,7 @@ Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	
 	924405913	String Phrase 1	.cache\76\{76A08463-24BC-5396-7DD1-FF0582A1107A}.wem	924405913.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_2\Boss_Phase_2\String Phrase 1	
 	930928911	Steam	.cache\31\{31738299-3313-9BA5-69F3-0812BA9DBFCA}.wem	930928911.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Steam	
 	933204981	Violin Phrases	.cache\AE\{AE0A696D-FB77-92F8-7C02-6C538FE86B01}.wem	933204981.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_2\Boss_Phase_2\Violin Phrases	
+	936385003	Horror_Switch	.cache\A0\{A047EE78-95EA-561F-C4DE-0DA55D636D79}.wem	936385003.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Horror_Switch	
 	937596068	Komp	.cache\28\{28F2934A-9336-A3B7-709C-383C5C584863}.wem	937596068.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Komp	
 	968378269	Eric_Solo	.cache\36\{369FB043-FF09-2A50-53B9-4D66D2773A91}.wem	968378269.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Eric_Solo	
 	971124998	Eric_Solo	.cache\B6\{B6295410-C338-6E82-E6BB-97B992FA0F8D}.wem	971124998.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Eric_Solo	

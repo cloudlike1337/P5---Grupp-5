@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{A1099943-D0DE-8E22-C774-8136A7FA3EA7}",
+    "Hash": "{CB5A684F-2BA8-2A72-5730-77A73CBE3848}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -287,15 +287,6 @@
       "Location": "Memory",
       "ShortName": "sfx_spotsound_branches_06.wav",
       "CachePath": "67/{677F5B25-1C82-AE2D-65B1-C24D080EE3DB}.wem"
-     },
-     {
-      "Id": "158977092",
-      "Language": "SFX",
-      "Streaming": "true",
-      "Location": "Loose",
-      "ShortName": "lvl2_horror_phase_3.wav",
-      "Path": "Media/158977092.wem",
-      "CachePath": "5D/{5D0E6E5B-809A-DAAE-C633-C02BE8B008DB}.wem"
      },
      {
       "Id": "162339100",
@@ -1588,6 +1579,14 @@
       "CachePath": "6C/{6CCE4DA7-C692-A700-C8A4-E0B860F17F7A}.wem"
      },
      {
+      "Id": "876203562",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "music_lvl2_choir_phase_3.wav",
+      "CachePath": "4A/{4A99A40B-1012-367C-B934-5AAD13AAB13D}.wem"
+     },
+     {
       "Id": "877279286",
       "Language": "SFX",
       "Streaming": "false",
@@ -1799,6 +1798,15 @@
       "ShortName": "Violin_Fras_1_115_bpm_4_4.wav",
       "Path": "Media/933204981.wem",
       "CachePath": "AE/{AE0A696D-FB77-92F8-7C02-6C538FE86B01}.wem"
+     },
+     {
+      "Id": "936385003",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "music_lvl2_horror__phase_3.wav",
+      "Path": "Media/936385003.wem",
+      "CachePath": "A0/{A047EE78-95EA-561F-C4DE-0DA55D636D79}.wem"
      },
      {
       "Id": "937596068",
@@ -2052,7 +2060,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "music_lvl2_choir_pad_phase_1.wav",
-      "CachePath": "72/{720E1040-0F97-9E54-B183-D9211784BE50}.wem"
+      "CachePath": "32/{323355F9-FC2F-F368-48C6-FFE8E93B3D99}.wem"
      },
      {
       "Id": "1072121260",
@@ -2714,9 +2722,6 @@
                 "Id": "132421368"
                },
                {
-                "Id": "158977092"
-               },
-               {
                 "Id": "208622560"
                },
                {
@@ -2750,7 +2755,13 @@
                 "Id": "702160197"
                },
                {
+                "Id": "876203562"
+               },
+               {
                 "Id": "930928911"
+               },
+               {
+                "Id": "936385003"
                },
                {
                 "Id": "1071366476"
@@ -4848,6 +4859,6 @@
     ]
    }
   ],
-  "FileHash": "{3F7B85FE-B069-F043-D973-D4E9E15F7050}"
+  "FileHash": "{62F9C9D7-2B6E-E7F7-ABE9-8457156BDD27}"
  }
 }
