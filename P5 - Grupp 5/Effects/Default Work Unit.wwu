@@ -48,6 +48,13 @@
 						</Reference>
 					</ReferenceList>
 				</Effect>
+				<Effect Name="Boss_Animation_Intro_Meter" ID="{D000D27C-2999-444B-A909-27A1611CE1ED}" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+					<ReferenceList>
+						<Reference Name="GameParameter">
+							<ObjectRef Name="RTPC_Boss_Music_Duck" ID="{51AE3E97-E64C-4171-AB28-4A3456FFBD9A}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
+						</Reference>
+					</ReferenceList>
+				</Effect>
 			</ChildrenList>
 		</WorkUnit>
 	</Effects>

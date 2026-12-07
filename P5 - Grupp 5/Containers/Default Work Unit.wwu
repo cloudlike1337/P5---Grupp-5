@@ -5935,6 +5935,17 @@
 											</MediaIDList>
 										</AudioFileSource>
 									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<EffectSlot Name="" ID="{C5EA7FC1-1C4C-4A84-B062-86BD4B284C47}" ShortID="798243026">
+												<ReferenceList>
+													<Reference Name="Effect" PluginName="Wwise Meter" CompanyID="0" PluginID="129" PluginType="3">
+														<ObjectRef Name="Boss_Animation_Intro_Meter" ID="{D000D27C-2999-444B-A909-27A1611CE1ED}" WorkUnitID="{660FC56B-30C6-4533-B638-031F22E5759F}"/>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</ObjectList>
+									</ObjectLists>
 									<ActiveSourceList>
 										<ActiveSource Name="TGA_3_Intro_Cutscene(1)" ID="{2368FD0F-EB88-4375-9822-C1C4E213A0F9}" Platform="Linked"/>
 									</ActiveSourceList>
@@ -18654,7 +18665,7 @@
 											<ChildrenList>
 												<MusicSegment Name="IntroCutscene_Segment" ID="{21CB3363-6F04-4B47-85A4-22E1EDB830A7}" ShortID="218573470">
 													<PropertyList>
-														<Property Name="EndPosition" Type="Real64" Value="63725.8439894806"/>
+														<Property Name="EndPosition" Type="Real64" Value="65024.2281395501"/>
 														<Property Name="MaxSoundPerInstance" Type="int16">
 															<ValueList>
 																<Value>1</Value>
@@ -18718,11 +18729,71 @@
 																			<ObjectList Name="Clips">
 																				<MusicClip Name="music_intro_cutscene" ID="{53BA729B-DA1D-4AC2-949B-FB62B9AEDE6E}">
 																					<PropertyList>
-																						<Property Name="EndTrimOffset" Type="Real64" Value="39685.0625"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="34218.8464494602"/>
 																						<Property Name="FadeInDuration" Type="Real64" Value="578.449428171683"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="7539.87730169701"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="5146.13052630706"/>
+																						<Property Name="FadeOutShape" Type="int16" Value="2"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="music_intro_cutscene" ID="{535533D3-B120-4B9B-8CD1-932040114B6B}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{DA9E401A-4993-4D86-8B84-DBFBB9C3D2BA}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>34.21885</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{DAB93AC5-BAEC-4425-86B3-E2EA46C096D0}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>34.21885</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{E498BC48-4C35-4FD7-A9BE-12BEBC86889A}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>34.21885</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -18774,7 +18845,6 @@
 														</ObjectLists>
 													</MultiSwitchEntry>
 													<MultiSwitchEntry Name="" ID="{7CEC3A2F-8864-4662-8403-50CE50CAF9A0}">
-														<ReferenceList/>
 														<ObjectLists>
 															<ObjectList Name="EntryPath">
 																<PluginInnerObject Name="" ID="{73213E92-35C4-4CD9-9531-DBDDAF86BD81}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">

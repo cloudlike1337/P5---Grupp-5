@@ -31,6 +31,12 @@
 							<Time>3</Time>
 							<IsShared>false</IsShared>
 						</Transition>
+						<Transition>
+							<StartState Name="None" ID="{199A87F7-ED8A-4ECC-A386-6955F72BBACB}"/>
+							<EndState Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}"/>
+							<Time>0</Time>
+							<IsShared>false</IsShared>
+						</Transition>
 					</TransitionList>
 				</StateGroup>
 				<StateGroup Name="GameState" ID="{3B8D3FCA-A7A0-448A-B851-E251D3B31071}">

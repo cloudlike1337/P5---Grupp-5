@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{3C485326-CB8F-B459-DE4C-FB4104119A9C}",
+    "Hash": "{4DA9BF68-CFEE-8FF2-C7F5-B842EBA04DAD}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -1324,6 +1324,14 @@
       "Location": "Memory",
       "ShortName": "sfx_spotsound_swamp_04.wav",
       "CachePath": "B0/{B0A9FF00-3B6D-22FC-B2DE-C075B3872EC3}.wem"
+     },
+     {
+      "Id": "716101964",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "TGA_3_Intro_Cutscene(1).wav",
+      "CachePath": "F1/{F10CAD50-423B-958E-E559-9D5BCD9BF026}.wem"
      },
      {
       "Id": "719679212",
@@ -3103,6 +3111,7 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Boss\\Play_Boss_Idle_Loop",
       "GUID": "{84F32CDF-C191-4152-AD95-9BBC0945A8EF}",
       "Color": "2",
+      "MaxAttenuation": "100",
       "DurationType": "Infinite",
       "MediaRefs": [
        {
@@ -3126,11 +3135,14 @@
       "GUID": "{0B961C40-4BBD-4AD1-AE59-D8CC03535247}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "20.354313",
-      "DurationMax": "20.354313",
+      "DurationMin": "22.462166",
+      "DurationMax": "22.462166",
       "MediaRefs": [
        {
         "Id": "453593207"
+       },
+       {
+        "Id": "716101964"
        }
       ],
       "AuxBusRefs": [
@@ -3140,6 +3152,14 @@
         "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Boss_Reverb",
         "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
         "Color": "4"
+       }
+      ],
+      "ActionTrigger": [
+       {
+        "Id": "1138576356",
+        "Name": "Stinger_Walls_Rising",
+        "ObjectPath": "\\Triggers\\Default Work Unit\\Stinger_Walls_Rising",
+        "GUID": "{3AE5C70C-32AC-42E0-A213-14F0B5FA73AB}"
        }
       ]
      },
@@ -3264,7 +3284,7 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Environment\\Play_Campfire_Burning_Loop",
       "GUID": "{B842D294-9352-48D3-83D8-35C7724F06F3}",
       "Color": "2",
-      "MaxAttenuation": "2600",
+      "MaxAttenuation": "2000",
       "DurationType": "Infinite",
       "MediaRefs": [
        {
@@ -3540,8 +3560,8 @@
       "Color": "2",
       "MaxAttenuation": "3000",
       "DurationType": "OneShot",
-      "DurationMin": "4.973125",
-      "DurationMax": "4.973125",
+      "DurationMin": "4.2731247",
+      "DurationMax": "4.2731247",
       "MediaRefs": [
        {
         "Id": "227956053"
@@ -4076,7 +4096,7 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Environment\\Play_Torch_Burning_Loop",
       "GUID": "{2B2138A3-B481-4AF0-8A43-902FC360F035}",
       "Color": "2",
-      "MaxAttenuation": "2600",
+      "MaxAttenuation": "2000",
       "DurationType": "Infinite",
       "MediaRefs": [
        {
@@ -4813,6 +4833,6 @@
     ]
    }
   ],
-  "FileHash": "{7505B6B2-8992-90E1-4A25-929DAEFF5D98}"
+  "FileHash": "{A6BFE1F1-2CF6-1ADF-2507-5248E5180A8D}"
  }
 }
