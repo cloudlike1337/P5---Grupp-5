@@ -17,8 +17,6 @@ namespace AK
         static const AkUniqueID PAUSE_GAME = 528278262U;
         static const AkUniqueID PAUSE_MUSIC_SYSTEM = 475498527U;
         static const AkUniqueID PLAY_ABILITY_UNLOCKED = 1528054008U;
-        static const AkUniqueID PLAY_AMBIENCE_LEVEL_1 = 2274326929U;
-        static const AkUniqueID PLAY_AMBIENCE_LEVEL_2 = 2274326930U;
         static const AkUniqueID PLAY_BARREL_BREAK = 2447562338U;
         static const AkUniqueID PLAY_BOSS_AOE_ATTACK = 227360424U;
         static const AkUniqueID PLAY_BOSS_AOE_WARNING = 4219410224U;

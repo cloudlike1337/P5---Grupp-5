@@ -37,8 +37,6 @@ Event	ID	Name			Wwise Object Path	Notes
 	2195822293	Play_Player_Vine_Abillity			\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_Vine_Abillity	
 	2224259325	Play_Boss_Intro_Animation			\Default Work Unit\Audio\SFX\Boss\Play_Boss_Intro_Animation	
 	2264668508	Play_Invalid_Action			\Default Work Unit\Audio\SFX\UI\Play_Invalid_Action	
-	2274326929	Play_Ambience_Level_1			\Default Work Unit\Audio\SFX\Ambience\Play_Ambience_Level_1	
-	2274326930	Play_Ambience_Level_2			\Default Work Unit\Audio\SFX\Ambience\Play_Ambience_Level_2	
 	2301239065	Play_Player_Use_Ultimate			\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_Use_Ultimate	
 	2391442630	Play_Enemy_Ranged_Take_Damage			\Default Work Unit\Audio\SFX\Enemy\Ranged\Play_Enemy_Ranged_Take_Damage	
 	2447562338	Play_Barrel_Break			\Default Work Unit\Audio\SFX\Environment\Play_Barrel_Break	
@@ -321,7 +319,7 @@ Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	
 	487269058	Violin Horror - Picking	.cache\3E\{3E5546EE-A911-963C-2FA3-C1FD82C2B2F6}.wem	487269058.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Violin Horror - Picking	
 	493590723	Phrases	.cache\33\{33EE790F-F319-84ED-5841-844957635075}.wem	493590723.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_2\Boss_Phase_2\Phrases	
 	496961361	Ethiopian_Pad	.cache\EA\{EA4DAAFE-5D73-8C5C-225F-B162FBBA716D}.wem	496961361.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Ethiopian_Pad	
-	513308098	music_main_menu	.cache\41\{418C1038-5DDE-30DC-8C55-E98E00091866}.wem	513308098.wem	\Containers\Default Work Unit\Audio\Music\Music_System\MainThemeSwitch\MainMenu__Segment\music_main_menu	
+	513308098	music_main_menu	.cache\41\{418C1038-5DDE-30DC-8C55-E98E00091866}.wem	513308098.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Main_Menu_Music\MainMenu__Segment\music_main_menu	
 	529358614	Lvl1_Cymbal_Pad	.cache\14\{146DD9BD-A813-71BE-4799-2BCE1A537D8B}.wem	529358614.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Lvl1_Cymbal_Pad	
 	537618569	Cello	.cache\B3\{B3A2C54C-2643-A58A-9444-4A3BB27989F3}.wem	537618569.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_2\Boss_Phase_2\Cello	
 	539508559	Lvl1_DaGamba_Pad	.cache\73\{7355179E-D7BA-03DC-5B54-F35B1771FC7E}.wem	539508559.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Lvl1_DaGamba_Pad	

@@ -174,10 +174,27 @@
 										</Event>
 										<Event Name="Play_Boss_Intro_Animation" ID="{0B961C40-4BBD-4AD1-AE59-D8CC03535247}">
 											<ChildrenList>
+												<Action Name="" ID="{ABCC4D64-5A15-404A-A4E8-A13DAD504AF2}" ShortID="667313714">
+													<PropertyList>
+														<Property Name="ActionType" Type="int16" Value="35"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Stinger_Walls_Rising" ID="{3AE5C70C-32AC-42E0-A213-14F0B5FA73AB}" WorkUnitID="{ACA77AB8-461E-4A7B-87BB-4CC884FC7E20}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
 												<Action Name="" ID="{A65A5886-AF97-42F8-9147-E595F2BE1B45}" ShortID="743208044">
 													<ReferenceList>
 														<Reference Name="Target">
 															<ObjectRef Name="SFX_Boss_Intro_Animation" ID="{2D11B854-A253-4751-B133-675FA6C8CA3F}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+												<Action Name="" ID="{7E170F42-A112-48C1-BEFB-1E88E58C308C}" ShortID="980678827">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="TGA_3_Intro_Cutscene(1)" ID="{FFFD08C6-2A29-4F61-9A48-51760CAFA1C1}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 														</Reference>
 													</ReferenceList>
 												</Action>
@@ -417,13 +434,6 @@
 											</ChildrenList>
 										</Event>
 										<Event Name="Play_Torch_Burning_Loop" ID="{2B2138A3-B481-4AF0-8A43-902FC360F035}">
-											<PropertyList>
-												<Property Name="InstanceLimit" Type="int16">
-													<ValueList>
-														<Value>5</Value>
-													</ValueList>
-												</Property>
-											</PropertyList>
 											<ChildrenList>
 												<Action Name="" ID="{F265C164-4E7A-46F9-BB7D-7B12D562BB98}" ShortID="461566677">
 													<ReferenceList>
@@ -749,6 +759,7 @@
 									<ChildrenList>
 										<Event Name="Play_Ambience_Level_2" ID="{2EFB3E02-6EC4-4816-8CC8-5C67A0AE919C}">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool" Value="False"/>
 												<Property Name="InstanceLimit" Type="int16">
 													<ValueList>
 														<Value>1</Value>
@@ -777,6 +788,7 @@
 										</Event>
 										<Event Name="Play_Ambience_Level_1" ID="{6A61915F-4F09-47FD-9136-D21EFA196623}">
 											<PropertyList>
+												<Property Name="Inclusion" Type="bool" Value="False"/>
 												<Property Name="InstanceLimit" Type="int16">
 													<ValueList>
 														<Value>1</Value>
@@ -843,9 +855,23 @@
 												</Reference>
 											</ReferenceList>
 										</Action>
+										<Action Name="" ID="{67CB431A-EA53-40BA-BE26-7F50CDC90495}" ShortID="266138693">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
 									</ChildrenList>
 								</Event>
 								<Event Name="Set_Music_To_LevelTwo" ID="{E06E6279-2809-471A-9694-24EA1FC3C79C}">
+									<PropertyList>
+										<Property Name="InstanceLimit" Type="int16">
+											<ValueList>
+												<Value>1</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ChildrenList>
 										<Action Name="" ID="{C8FD4962-9220-4BEE-9F60-390BE69486DC}" ShortID="975055235">
 											<PropertyList>
@@ -864,6 +890,23 @@
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="Boss_Idle_Loop" ID="{E5E9DA97-C6A0-4AED-AD35-18DF90FAD01B}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{6F12095D-3B2E-4231-ABA2-FA3647994BF0}" ShortID="239835535">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{ACE2FEC5-3DCA-4DD4-B865-803B5DF2E455}" ShortID="355883053">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Ambience_Level_2" ID="{4C91FE85-6F0F-43D2-8E72-6EC9E385A5E6}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>
@@ -898,6 +941,53 @@
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="Boss_Idle_Loop" ID="{E5E9DA97-C6A0-4AED-AD35-18DF90FAD01B}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{1E20D3C7-6574-4612-9FB0-3D23D96C4361}" ShortID="524719438">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFX_Boss_Death" ID="{97F5883D-6CE2-491C-A67D-27E6CF237F07}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{807A709D-CB85-4187-BAB8-316962940B83}" ShortID="20014111">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFX_Boss_Intro_Animation" ID="{2D11B854-A253-4751-B133-675FA6C8CA3F}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{5DB035B5-0A8E-4B3D-A0BC-F19AF35A0422}" ShortID="867680278">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{78255C3E-10BF-4AEA-9AC6-F167314BC9C1}" ShortID="446368072">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Ambience_Level_2" ID="{4C91FE85-6F0F-43D2-8E72-6EC9E385A5E6}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{43643B40-01EC-4324-BA55-76031B3B4FE6}" ShortID="986449865">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>
@@ -1046,6 +1136,16 @@
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="IntroCutscene" ID="{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{0C1A6CA7-2D61-4643-9727-43BE61AEAF84}" ShortID="1048930156">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="2"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>
