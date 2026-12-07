@@ -5788,6 +5788,7 @@
 												<Value>1</Value>
 											</ValueList>
 										</Property>
+										<Property Name="Mode" Type="int16" Value="1"/>
 										<Property Name="Tempo" Type="Real64" Value="115"/>
 									</PropertyList>
 									<ReferenceList>
@@ -5900,6 +5901,62 @@
 																		</PropertyList>
 																	</MusicFade>
 																</DestinationFadeIn>
+															</TransitionInfo>
+														</MusicTransition>
+														<MusicTransition Name="Transition" ID="{6B74E05F-5D05-4434-A932-0EB229F16F35}">
+															<PropertyList>
+																<Property Name="DestinationContextType" Type="int16" Value="2"/>
+																<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+																<Property Name="ExitSourceAt" Type="int16" Value="3"/>
+																<Property Name="SourceContextType" Type="int16" Value="2"/>
+																<Property Name="UseTransitionObject" Type="bool" Value="True"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="DestinationContextObject">
+																	<ObjectRef Name="IntroCutscene_Segment" ID="{21CB3363-6F04-4B47-85A4-22E1EDB830A7}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+																</Reference>
+																<Reference Name="SourceContextObject">
+																	<ObjectRef Name="MainMenu__Segment" ID="{1345D333-4E3C-4EAC-A50A-D13C13F04DA0}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+																</Reference>
+															</ReferenceList>
+															<TransitionInfo>
+																<TransitionObjectRef Name="Intro_Cutscene_Transition" ID="{63E9C236-F48B-4FF8-B710-AAA4EBEA96C0}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+																<SourceFadeOut>
+																	<MusicFade Name="Source Fade-out" ID="{1F80CF5B-9E4C-410D-8205-DFA56486BC62}">
+																		<PropertyList>
+																			<Property Name="FadeCurve" Type="int16" Value="2"/>
+																			<Property Name="FadeTime" Type="Real64" Value="3"/>
+																			<Property Name="FadeType" Type="int16" Value="1"/>
+																		</PropertyList>
+																	</MusicFade>
+																</SourceFadeOut>
+															</TransitionInfo>
+														</MusicTransition>
+														<MusicTransition Name="Transition" ID="{C26723A6-DA56-4139-B88A-B891E1B15257}">
+															<PropertyList>
+																<Property Name="DestinationContextType" Type="int16" Value="2"/>
+																<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+																<Property Name="ExitSourceAt" Type="int16" Value="3"/>
+																<Property Name="SourceContextType" Type="int16" Value="2"/>
+															</PropertyList>
+															<ReferenceList>
+																<Reference Name="DestinationContextObject">
+																	<ObjectRef Name="Level_1" ID="{B5839933-D50C-450C-8C1A-99239D68FC1A}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+																</Reference>
+																<Reference Name="SourceContextObject">
+																	<ObjectRef Name="IntroCutscene_Segment" ID="{21CB3363-6F04-4B47-85A4-22E1EDB830A7}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+																</Reference>
+															</ReferenceList>
+															<TransitionInfo>
+																<SourceFadeOut>
+																	<MusicFade Name="Source Fade-out" ID="{F50FB8DF-3C06-4472-80A4-086CEB174598}">
+																		<PropertyList>
+																			<Property Name="FadeCurve" Type="int16" Value="2"/>
+																			<Property Name="FadeTime" Type="Real64" Value="3"/>
+																			<Property Name="FadeType" Type="int16" Value="1"/>
+																		</PropertyList>
+																	</MusicFade>
+																</SourceFadeOut>
 															</TransitionInfo>
 														</MusicTransition>
 													</ChildrenList>
@@ -18411,35 +18468,6 @@
 																<MusicTransition Name="Transition" ID="{A79D72B0-EACC-47CD-98BC-22B9515841CA}">
 																	<TransitionInfo/>
 																</MusicTransition>
-																<MusicTransition Name="Transition" ID="{4C5E4180-A1F8-409F-8879-6F14DCCB313D}">
-																	<PropertyList>
-																		<Property Name="DestinationContextType" Type="int16" Value="2"/>
-																		<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
-																		<Property Name="ExitSourceAt" Type="int16" Value="3"/>
-																		<Property Name="SourceContextType" Type="int16" Value="2"/>
-																		<Property Name="UseTransitionObject" Type="bool" Value="True"/>
-																	</PropertyList>
-																	<ReferenceList>
-																		<Reference Name="DestinationContextObject">
-																			<ObjectRef Name="IntroCutscene_Segment" ID="{21CB3363-6F04-4B47-85A4-22E1EDB830A7}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
-																		</Reference>
-																		<Reference Name="SourceContextObject">
-																			<ObjectRef Name="MainMenu__Segment" ID="{1345D333-4E3C-4EAC-A50A-D13C13F04DA0}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
-																		</Reference>
-																	</ReferenceList>
-																	<TransitionInfo>
-																		<TransitionObjectRef Name="Intro_Cutscene_Transition" ID="{63E9C236-F48B-4FF8-B710-AAA4EBEA96C0}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
-																		<SourceFadeOut>
-																			<MusicFade Name="Source Fade-out" ID="{400EB811-963E-4940-BC95-62958262E2A3}">
-																				<PropertyList>
-																					<Property Name="FadeCurve" Type="int16" Value="2"/>
-																					<Property Name="FadeTime" Type="Real64" Value="3"/>
-																					<Property Name="FadeType" Type="int16" Value="1"/>
-																				</PropertyList>
-																			</MusicFade>
-																		</SourceFadeOut>
-																	</TransitionInfo>
-																</MusicTransition>
 															</ChildrenList>
 															<TransitionInfo/>
 														</MusicTransition>
@@ -18514,7 +18542,7 @@
 																				<MusicClip Name="music_intro_cutscene" ID="{53BA729B-DA1D-4AC2-949B-FB62B9AEDE6E}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="39685.0625"/>
-																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeInDuration" Type="Real64" Value="578.449428171683"/>
 																						<Property Name="FadeOutDuration" Type="Real64" Value="7539.87730169701"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="music_intro_cutscene" ID="{535533D3-B120-4B9B-8CD1-932040114B6B}"/>
@@ -18701,40 +18729,15 @@
 													</Reference>
 												</ReferenceList>
 											</PluginInnerObject>
-										</ObjectList>
-										<ObjectList Name="Entries">
-											<MultiSwitchEntry Name="" ID="{CAE806AC-6D45-498C-BB64-E1BC19E5C1A5}">
+											<PluginInnerObject Name="" ID="{7724F9E5-4689-4B00-BA8E-29E31945FD5E}" PluginName="MusicArgumentsSlot" CompanyID="0" PluginID="89">
 												<ReferenceList>
-													<Reference Name="AudioNode">
-														<ObjectRef Name="MainThemeSwitch" ID="{6F8C5F55-903F-437D-8D36-E3F8AA8BCE37}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+													<Reference Name="Argument">
+														<ObjectRef Name="MainThemeSwitch" ID="{F678C133-757B-4818-BA7A-355D78D8DB8C}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 													</Reference>
 												</ReferenceList>
-												<ObjectLists>
-													<ObjectList Name="EntryPath">
-														<PluginInnerObject Name="" ID="{A09388CE-852D-42B5-86AC-DF2BA4D74926}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
-															<ReferenceList>
-																<Reference Name="EntryPathObject">
-																	<ObjectRef Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
-																</Reference>
-															</ReferenceList>
-														</PluginInnerObject>
-														<PluginInnerObject Name="" ID="{229C8AB6-B900-4A09-AC71-5DD20DF32CAD}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
-															<ReferenceList>
-																<Reference Name="EntryPathObject">
-																	<ObjectRef Name="BossState" ID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
-																</Reference>
-															</ReferenceList>
-														</PluginInnerObject>
-														<PluginInnerObject Name="" ID="{80A2BED0-37E5-44A7-A003-C879BBEA703D}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
-															<ReferenceList>
-																<Reference Name="EntryPathObject">
-																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
-																</Reference>
-															</ReferenceList>
-														</PluginInnerObject>
-													</ObjectList>
-												</ObjectLists>
-											</MultiSwitchEntry>
+											</PluginInnerObject>
+										</ObjectList>
+										<ObjectList Name="Entries">
 											<MultiSwitchEntry Name="" ID="{D110A518-0369-4525-AF4B-65798669F9E9}">
 												<ReferenceList>
 													<Reference Name="AudioNode">
@@ -18761,6 +18764,13 @@
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
 																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{4B3EC4CD-6E2A-48BA-88A3-3655DD9FA120}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="MainThemeSwitch" ID="{F678C133-757B-4818-BA7A-355D78D8DB8C}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
@@ -18796,6 +18806,13 @@
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{7A38AF4F-1C48-4451-BD7F-6787FE290D96}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="MainThemeSwitch" ID="{F678C133-757B-4818-BA7A-355D78D8DB8C}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
 													</ObjectList>
 												</ObjectLists>
 											</MultiSwitchEntry>
@@ -18825,6 +18842,13 @@
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
 																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{17388D93-A30B-4C1D-918D-E9782FABDF5B}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="MainThemeSwitch" ID="{F678C133-757B-4818-BA7A-355D78D8DB8C}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
@@ -18860,6 +18884,13 @@
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{C8BD6C39-3921-45CB-BC11-79DB88D22336}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="MainThemeSwitch" ID="{F678C133-757B-4818-BA7A-355D78D8DB8C}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
 													</ObjectList>
 												</ObjectLists>
 											</MultiSwitchEntry>
@@ -18884,6 +18915,91 @@
 															<ReferenceList>
 																<Reference Name="EntryPathObject">
 																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{75BFA90C-DA00-4C78-91A7-930A2FD07D56}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="MainThemeSwitch" ID="{F678C133-757B-4818-BA7A-355D78D8DB8C}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+													</ObjectList>
+												</ObjectLists>
+											</MultiSwitchEntry>
+											<MultiSwitchEntry Name="" ID="{5AFA1E68-AB77-4C28-93E8-E0F9E4265EB6}">
+												<ReferenceList>
+													<Reference Name="AudioNode">
+														<ObjectRef Name="IntroCutscene_Segment" ID="{21CB3363-6F04-4B47-85A4-22E1EDB830A7}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+													</Reference>
+												</ReferenceList>
+												<ObjectLists>
+													<ObjectList Name="EntryPath">
+														<PluginInnerObject Name="" ID="{DB02BEF9-88AF-4D24-ACC4-6DE885605BBA}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{C97DD8EC-87DA-4943-8703-8C6184D62886}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="BossState" ID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{DBAE0CDA-D6FE-49F3-B363-81B514D04AF3}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{4BCBD20C-8AA7-461A-A78C-AFF578CC40B3}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="IntroCutscene" ID="{E054A60E-8FA6-4D95-A9A5-00EBBA99832A}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+													</ObjectList>
+												</ObjectLists>
+											</MultiSwitchEntry>
+											<MultiSwitchEntry Name="" ID="{12BD3954-705C-40C0-970E-9BD498CD07B7}">
+												<ReferenceList>
+													<Reference Name="AudioNode">
+														<ObjectRef Name="MainMenu__Segment" ID="{1345D333-4E3C-4EAC-A50A-D13C13F04DA0}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+													</Reference>
+												</ReferenceList>
+												<ObjectLists>
+													<ObjectList Name="EntryPath">
+														<PluginInnerObject Name="" ID="{49C78017-FE3E-4A58-849B-701D1EF82567}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{88754486-D038-47CF-82FA-E7C396626E89}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="BossState" ID="{BF5FFE5E-5AC7-4BE0-8390-7E5B2601D470}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{0705F744-D6B9-4A93-8584-86E269CC41F0}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="CombatState" ID="{47ECB9A4-4CD8-4796-98E0-A79A9583DDAF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+																</Reference>
+															</ReferenceList>
+														</PluginInnerObject>
+														<PluginInnerObject Name="" ID="{5294EC26-2232-4D02-B953-C87275D23A81}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
+															<ReferenceList>
+																<Reference Name="EntryPathObject">
+																	<ObjectRef Name="MainMenu" ID="{82B439CF-CD04-4AED-99DF-C8C79947E1B6}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 																</Reference>
 															</ReferenceList>
 														</PluginInnerObject>

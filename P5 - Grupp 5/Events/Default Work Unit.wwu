@@ -748,6 +748,13 @@
 									</PropertyList>
 									<ChildrenList>
 										<Event Name="Play_Ambience_Level_2" ID="{2EFB3E02-6EC4-4816-8CC8-5C67A0AE919C}">
+											<PropertyList>
+												<Property Name="InstanceLimit" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ChildrenList>
 												<Action Name="" ID="{4CB6CF07-2408-4D66-AEFE-8B038134795A}" ShortID="66211317">
 													<ReferenceList>
@@ -756,9 +763,26 @@
 														</Reference>
 													</ReferenceList>
 												</Action>
+												<Action Name="" ID="{5B4D132D-980B-4C18-ABE6-EF8A158804C0}" ShortID="564785326">
+													<PropertyList>
+														<Property Name="ActionType" Type="int16" Value="2"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
 											</ChildrenList>
 										</Event>
 										<Event Name="Play_Ambience_Level_1" ID="{6A61915F-4F09-47FD-9136-D21EFA196623}">
+											<PropertyList>
+												<Property Name="InstanceLimit" Type="int16">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ChildrenList>
 												<Action Name="" ID="{A18430CD-5A04-4752-A1ED-03067DCDCCFA}" ShortID="794462636">
 													<PropertyList>
@@ -768,6 +792,16 @@
 													<ReferenceList>
 														<Reference Name="Target">
 															<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+												<Action Name="" ID="{E077338D-AF65-474A-8543-A309AE2D7679}" ShortID="799133963">
+													<PropertyList>
+														<Property Name="ActionType" Type="int16" Value="2"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Ambience_Level_2" ID="{4C91FE85-6F0F-43D2-8E72-6EC9E385A5E6}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 														</Reference>
 													</ReferenceList>
 												</Action>
@@ -835,18 +869,8 @@
 										</Action>
 									</ChildrenList>
 								</Event>
-								<Event Name="Set_Music_To_Main_Title" ID="{D716300F-497B-44DE-8570-81351273B717}">
+								<Event Name="Set_Music_To_Main_Menu" ID="{D716300F-497B-44DE-8570-81351273B717}">
 									<ChildrenList>
-										<Action Name="" ID="{240F3B90-39F4-4712-9E99-80F96C2D6673}" ShortID="859770938">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="22"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
 										<Action Name="" ID="{98E0965F-30DF-40AB-A332-315227CAE50C}" ShortID="456563623">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="23"/>
@@ -854,6 +878,16 @@
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="MainMenu" ID="{82B439CF-CD04-4AED-99DF-C8C79947E1B6}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{000C9FD0-1804-4841-B8A3-37C65513DA06}" ShortID="725291039">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="22"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>
@@ -870,13 +904,14 @@
 									</ChildrenList>
 								</Event>
 								<Event Name="Initialize_Music_System" ID="{D5328475-3A7A-4F8E-904A-BC3E26956906}">
+									<PropertyList>
+										<Property Name="InstanceLimit" Type="int16">
+											<ValueList>
+												<Value>1</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
 									<ChildrenList>
-										<Action Name="" ID="{DEEBF671-BE1A-4E82-ACB4-CE31D1239749}" ShortID="352313736">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="3"/>
-											</PropertyList>
-											<ReferenceList/>
-										</Action>
 										<Action Name="" ID="{8C51ABF0-F96A-4193-93D6-806522F9F618}" ShortID="336152821">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="22"/>
@@ -890,6 +925,11 @@
 										<Action Name="" ID="{47468FD5-0C96-40EF-BB37-042B5C735137}" ShortID="672048645">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="Inclusion" Type="bool">
+													<ValueList>
+														<Value>False</Value>
+													</ValueList>
+												</Property>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
@@ -907,6 +947,9 @@
 									</ChildrenList>
 								</Event>
 								<Event Name="Stop_Music_System" ID="{3AAE6521-7849-4456-844F-E02F8A99F6AE}">
+									<PropertyList>
+										<Property Name="Inclusion" Type="bool" Value="False"/>
+									</PropertyList>
 									<ChildrenList>
 										<Action Name="" ID="{D597CD39-DDC7-4E91-A46E-1DB70E8E13FD}" ShortID="1037062561">
 											<PropertyList>

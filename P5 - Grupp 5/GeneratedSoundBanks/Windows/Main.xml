@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{718D1395-6B65-A8F4-DA85-8CE6D5FF69FD}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{B87ADCFC-F699-D227-FFB0-DDF995ED69E5}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -474,7 +474,7 @@
 				</File>
 				<File Id="522183298" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_menu_hover.wav</ShortName>
-					<CachePath>E3/{E374BA15-1577-F70D-3A22-78103ADB49A9}.wem</CachePath>
+					<CachePath>CC/{CC3A23AE-5138-DB7E-E9D2-EA4807410372}.wem</CachePath>
 				</File>
 				<File Id="528665901" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Boss_GoToWeak_01.wav</ShortName>
@@ -1521,7 +1521,7 @@
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="3259693490" Name="Play_Campfire_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Campfire_Burning_Loop" GUID="{B842D294-9352-48D3-83D8-35C7724F06F3}" Color="2" MaxAttenuation="2000" DurationType="Infinite">
+				<Event Id="3259693490" Name="Play_Campfire_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Campfire_Burning_Loop" GUID="{B842D294-9352-48D3-83D8-35C7724F06F3}" Color="2" MaxAttenuation="2600" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="927526906"/>
 					</MediaRefs>
@@ -1796,7 +1796,7 @@
 						<MediaRef Id="491416357"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="679959529" Name="Play_Torch_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Torch_Burning_Loop" GUID="{2B2138A3-B481-4AF0-8A43-902FC360F035}" Color="2" MaxAttenuation="2000" DurationType="Infinite">
+				<Event Id="679959529" Name="Play_Torch_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Torch_Burning_Loop" GUID="{2B2138A3-B481-4AF0-8A43-902FC360F035}" Color="2" MaxAttenuation="2600" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="927526906"/>
 					</MediaRefs>
@@ -1856,7 +1856,7 @@
 						<ActionSetStateEntry GroupId="1021618141" Id="1290008370" Name="Level_2" ObjectPath="\States\Default Work Unit\MusicState\Level_2" GUID="{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}" Color="10"/>
 					</ActionSetState>
 				</Event>
-				<Event Id="699459892" Name="Set_Music_To_Main_Title" ObjectPath="\Events\Default Work Unit\Audio\Music\Set_Music_To_Main_Title" GUID="{D716300F-497B-44DE-8570-81351273B717}" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+				<Event Id="1314665023" Name="Set_Music_To_Main_Menu" ObjectPath="\Events\Default Work Unit\Audio\Music\Set_Music_To_Main_Menu" GUID="{D716300F-497B-44DE-8570-81351273B717}" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
 					<ActionSetState>
 						<ActionSetStateEntry GroupId="1021618141" Id="3604647259" Name="MainMenu" ObjectPath="\States\Default Work Unit\MusicState\MainMenu" GUID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" Color="10"/>
 					</ActionSetState>
@@ -1865,7 +1865,6 @@
 					</ActionSetSwitch>
 				</Event>
 				<Event Id="3346947221" Name="Stop_Boss_Idle_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Stop_Boss_Idle_Loop" GUID="{A86EEEE4-85F0-47AB-90E6-0AE3ABE03A2F}" Color="2" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
-				<Event Id="3230625255" Name="Stop_Music_System" ObjectPath="\Events\Default Work Unit\Audio\Music\Stop_Music_System" GUID="{3AAE6521-7849-4456-844F-E02F8A99F6AE}" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="2643068714" Name="Stop_Player_Dash" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Combat\Stop_Player_Dash" GUID="{914EE7F8-D5FD-46D2-8694-AA7117C8DFD7}" Color="2" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 			</Events>
 			<StateGroups>
@@ -1930,5 +1929,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{AAAF6A69-6A6E-10DC-5299-58C673206D98}</FileHash>
+	<FileHash>{42B15C75-CC7C-F063-935D-3EA0E6E6E3BA}</FileHash>
 </SoundBanksInfo>

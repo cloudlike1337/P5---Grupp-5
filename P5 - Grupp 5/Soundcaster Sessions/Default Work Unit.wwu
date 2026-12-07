@@ -54,24 +54,28 @@
 							<Position X="2" Y="0"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="Set_Music_To_Main_Title" ID="{D716300F-497B-44DE-8570-81351273B717}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
+							<ObjectRef Name="Set_Music_To_Main_Menu" ID="{D716300F-497B-44DE-8570-81351273B717}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="2" Y="1"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="Pause_Music_System" ID="{0ACD2323-E556-46D9-9CE7-7A7582725DB4}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
+							<ObjectRef Name="Set_Music_To_Main_Menu" ID="{D716300F-497B-44DE-8570-81351273B717}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="2" Y="2"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="SFX_Player_Melee_Attack" ID="{8D804B4B-263E-479D-9A86-04631C6CA264}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<ObjectRef Name="Pause_Music_System" ID="{0ACD2323-E556-46D9-9CE7-7A7582725DB4}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="2" Y="3"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="SFX_Player_Ranged_Attack" ID="{C9ED12D1-15FF-4945-B503-945C188BA927}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<ObjectRef Name="SFX_Player_Melee_Attack" ID="{8D804B4B-263E-479D-9A86-04631C6CA264}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 							<Position X="2" Y="4"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="SFX_Player_Cleave_Ability" ID="{A9405122-DF1A-46FE-89B5-492D73578E2D}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<ObjectRef Name="SFX_Player_Ranged_Attack" ID="{C9ED12D1-15FF-4945-B503-945C188BA927}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 							<Position X="2" Y="5"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="SFX_Player_Cleave_Ability" ID="{A9405122-DF1A-46FE-89B5-492D73578E2D}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+							<Position X="2" Y="6"/>
 						</Module>
 						<Module>
 							<ObjectRef Name="Set_Music_To_LevelOne" ID="{B2719B54-351D-4FD8-AFFB-C84AE0D97779}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
@@ -100,6 +104,10 @@
 						<Module>
 							<ObjectRef Name="Set_Music_To_Boss_Defeated" ID="{A1881D00-C23F-479B-B41B-E6D752FFF1EF}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="4" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Set_Music_To_Intro_Cutscene" ID="{EA703D2D-288D-491D-8206-5B552482628F}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
+							<Position X="4" Y="2"/>
 						</Module>
 					</ModuleList>
 				</SoundcasterSession>

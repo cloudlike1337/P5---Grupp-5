@@ -78,9 +78,8 @@ namespace AK
         static const AkUniqueID SET_MUSIC_TO_INTRO_CUTSCENE = 3321055501U;
         static const AkUniqueID SET_MUSIC_TO_LEVELONE = 1056422470U;
         static const AkUniqueID SET_MUSIC_TO_LEVELTWO = 909513944U;
-        static const AkUniqueID SET_MUSIC_TO_MAIN_TITLE = 699459892U;
+        static const AkUniqueID SET_MUSIC_TO_MAIN_MENU = 1314665023U;
         static const AkUniqueID STOP_BOSS_IDLE_LOOP = 3346947221U;
-        static const AkUniqueID STOP_MUSIC_SYSTEM = 3230625255U;
         static const AkUniqueID STOP_PLAYER_DASH = 2643068714U;
     } // namespace EVENTS
 
