@@ -8537,6 +8537,7 @@
 																			</ObjectList>
 																		</ObjectLists>
 																	</MusicTrackSequence>
+																	<MusicTrackSequence Name="" ID="{BDC66EA5-B787-48B8-89E1-2CB4C1B12267}"/>
 																</ObjectList>
 															</ObjectLists>
 														</MusicTrack>
@@ -8662,6 +8663,7 @@
 																			</ObjectList>
 																		</ObjectLists>
 																	</MusicTrackSequence>
+																	<MusicTrackSequence Name="" ID="{BE833712-69EF-4D45-BF0B-121367D91F27}"/>
 																</ObjectList>
 															</ObjectLists>
 														</MusicTrack>
@@ -8782,6 +8784,7 @@
 																			</ObjectList>
 																		</ObjectLists>
 																	</MusicTrackSequence>
+																	<MusicTrackSequence Name="" ID="{C685B958-F6D1-4309-AE19-1FDFCB6E07C1}"/>
 																</ObjectList>
 															</ObjectLists>
 														</MusicTrack>
@@ -9273,13 +9276,6 @@
 																</Reference>
 															</ReferenceList>
 															<ChildrenList>
-																<AudioFileSource Name="music_lvl2_choir_pad_phase_1" ID="{F11AA4D8-5B2F-4B2E-951C-B539AD025377}">
-																	<Language>SFX</Language>
-																	<AudioFile>music_lvl2_choir_pad_phase_1.wav</AudioFile>
-																	<MediaIDList>
-																		<MediaID ID="1071366476"/>
-																	</MediaIDList>
-																</AudioFileSource>
 																<AudioFileSource Name="music_lvl2_choir_pad_phase_01" ID="{03D1F860-E24D-46F2-B88C-E4E0AE6473EC}">
 																	<Language>SFX</Language>
 																	<AudioFile>music_lvl2_choir_pad_phase_1.wav</AudioFile>
@@ -9287,11 +9283,11 @@
 																		<MediaID ID="1071366476"/>
 																	</MediaIDList>
 																</AudioFileSource>
-																<AudioFileSource Name="music_lvl2_choir_phase_3" ID="{46FAFB12-A6FE-4222-8F04-7F5EC118806A}">
+																<AudioFileSource Name="music_lvl2_choir_pad_phase_2" ID="{1C020024-125C-44EA-8CEF-848D6EC53679}">
 																	<Language>SFX</Language>
-																	<AudioFile>music_lvl2_choir_phase_3.wav</AudioFile>
+																	<AudioFile>music_lvl2_choir_pad_phase_2.wav</AudioFile>
 																	<MediaIDList>
-																		<MediaID ID="876203562"/>
+																		<MediaID ID="1030598717"/>
 																	</MediaIDList>
 																</AudioFileSource>
 															</ChildrenList>
@@ -9320,14 +9316,14 @@
 																	<MusicTrackSequence Name="" ID="{7AE439A1-C997-40A0-A8A7-036A7AA889DB}">
 																		<ObjectLists>
 																			<ObjectList Name="Clips">
-																				<MusicClip Name="music_lvl2_choir_pad_phase_01" ID="{9FAE7AD7-3514-40BB-8946-137268FBCD68}">
+																				<MusicClip Name="music_lvl2_choir_pad_phase_2" ID="{A784AB5F-E019-4CBC-8BFD-DAD3AF33AC49}">
 																					<PropertyList>
 																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
 																						<Property Name="FadeInMode" Type="int16" Value="0"/>
 																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
 																						<Property Name="PlayAt" Type="Real64" Value="1.55431223447522E-12"/>
 																					</PropertyList>
-																					<AudioSourceRef Name="music_lvl2_choir_pad_phase_01" ID="{03D1F860-E24D-46F2-B88C-E4E0AE6473EC}"/>
+																					<AudioSourceRef Name="music_lvl2_choir_pad_phase_2" ID="{1C020024-125C-44EA-8CEF-848D6EC53679}"/>
 																				</MusicClip>
 																			</ObjectList>
 																		</ObjectLists>
@@ -9338,19 +9334,6 @@
 																		</ReferenceList>
 																	</MusicTrackSequence>
 																	<MusicTrackSequence Name="" ID="{21699084-B4FC-4255-ADCE-2C6D153C623D}">
-																		<ObjectLists>
-																			<ObjectList Name="Clips">
-																				<MusicClip Name="music_lvl2_choir_phase_3" ID="{10B4A968-3779-49B0-B562-BC8D9E787086}">
-																					<PropertyList>
-																						<Property Name="EndTrimOffset" Type="Real64" Value="50000"/>
-																						<Property Name="FadeInMode" Type="int16" Value="0"/>
-																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
-																						<Property Name="PlayAt" Type="Real64" Value="1.55431223447522E-12"/>
-																					</PropertyList>
-																					<AudioSourceRef Name="music_lvl2_choir_phase_3" ID="{46FAFB12-A6FE-4222-8F04-7F5EC118806A}"/>
-																				</MusicClip>
-																			</ObjectList>
-																		</ObjectLists>
 																		<ReferenceList>
 																			<Reference Name="TrackSequenceSwitch">
 																				<ObjectRef Name="Phase_3" ID="{08705478-DD0C-4493-B003-C1D609AF0DD8}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
