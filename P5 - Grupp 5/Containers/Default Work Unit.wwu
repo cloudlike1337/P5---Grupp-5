@@ -5098,6 +5098,13 @@
 										</Sound>
 										<Sound Name="SFX_Menu_Hover" ID="{945630C5-B298-442B-827D-8A063EEEA5FB}" ShortID="164644334">
 											<PropertyList>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>2</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1"/>
 												<Property Name="Pitch" Type="int32">
 													<ModifierList>
 														<ModifierInfo>
@@ -5111,6 +5118,16 @@
 														</ModifierInfo>
 													</ModifierList>
 												</Property>
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>12</Value>
+													</ValueList>
+												</Property>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
@@ -5122,6 +5139,11 @@
 											</ReferenceList>
 											<ChildrenList>
 												<AudioFileSource Name="sfx_menu_hover" ID="{5D44B20C-DDC8-4196-B54E-B2091B076E79}">
+													<PropertyList>
+														<Property Name="FadeInDuration" Type="Real64" Value="0.11835"/>
+														<Property Name="FadeInShape" Type="int16" Value="7"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
 													<Language>SFX</Language>
 													<AudioFile>sfx_menu_hover.wav</AudioFile>
 													<MediaIDList>
@@ -5535,7 +5557,13 @@
 										<Sound Name="SFX_Torch_Burning_Loop" ID="{61D3FE9C-784E-4150-82C1-59477A5A4709}" ShortID="849485094">
 											<PropertyList>
 												<Property Name="3DSpatialization" Type="int16" Value="2"/>
+												<Property Name="AttenuationDistanceScaling" Type="Real32" Value="1.3"/>
 												<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+												<Property Name="Highpass" Type="int16">
+													<ValueList>
+														<Value>20</Value>
+													</ValueList>
+												</Property>
 												<Property Name="InitialDelay" Type="Real64">
 													<ModifierList>
 														<ModifierInfo>
@@ -5561,7 +5589,7 @@
 														<Value>-50</Value>
 													</ValueList>
 												</Property>
-												<Property Name="SpeakerPanning3DSpatializationMix" Type="int32" Value="66"/>
+												<Property Name="SpeakerPanning3DSpatializationMix" Type="int32" Value="46"/>
 												<Property Name="UseMaxSoundPerInstance" Type="bool">
 													<ValueList>
 														<Value>True</Value>
@@ -18836,7 +18864,6 @@
 												</ObjectLists>
 											</MultiSwitchEntry>
 											<MultiSwitchEntry Name="" ID="{E4118F4D-32DC-4FA8-AA87-6D743F24CA18}">
-												<ReferenceList/>
 												<ObjectLists>
 													<ObjectList Name="EntryPath">
 														<PluginInnerObject Name="" ID="{A7998481-3A6B-429F-BBFF-5E7FA238CBC8}" PluginName="EntryPathSlot" CompanyID="0" PluginID="88">
