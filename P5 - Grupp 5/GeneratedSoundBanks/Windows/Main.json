@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{7F66D784-39DC-D462-F838-070377A3A353}",
+    "Hash": "{90175D80-1033-2721-0553-D991440EF888}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -196,14 +196,6 @@
       "Location": "Memory",
       "ShortName": "sfx_amb_lvl_1_loop.wav",
       "CachePath": "89/{89FE4F2E-08C2-3B02-DF43-73F15813B1CE}.wem"
-     },
-     {
-      "Id": "108913125",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "music_lvl2_cello_phase_3.wav",
-      "CachePath": "4A/{4AF1793A-A07C-FA0C-98D8-25449B59976C}.wem"
      },
      {
       "Id": "121590885",
@@ -419,14 +411,6 @@
       "CachePath": "29/{29008A2A-6420-671E-B9C1-F7455951DA5B}.wem"
      },
      {
-      "Id": "208622560",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "music_lvl2_horror_choir_phase_3.wav",
-      "CachePath": "27/{270B52DC-C9E3-E8ED-FF75-6B201DED80E6}.wem"
-     },
-     {
       "Id": "220032456",
       "Language": "SFX",
       "Streaming": "true",
@@ -566,6 +550,14 @@
       "ShortName": "Komp_Kaos_Allt_Fas_2_115bpm_4_4.wav",
       "Path": "Media/299421971.wem",
       "CachePath": "A3/{A3FAF3A6-9E50-13B3-9F4B-ECDF0E6E43DB}.wem"
+     },
+     {
+      "Id": "302392378",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "music_lvl2_perc_phase_3_combat.wav",
+      "CachePath": "52/{52DEF949-BBF7-6656-E55C-EE050C3C7A90}.wem"
      },
      {
       "Id": "311552003",
@@ -810,7 +802,7 @@
       "Location": "Loose",
       "ShortName": "music_lvl2_komp_phase_3.wav",
       "Path": "Media/485202166.wem",
-      "CachePath": "DF/{DFB1FC3D-FD92-9704-6CE1-39C76683A60F}.wem"
+      "CachePath": "FA/{FA5F3378-6763-B34F-BFA7-365A7CEA25D5}.wem"
      },
      {
       "Id": "487269058",
@@ -854,6 +846,14 @@
       "ShortName": "lvl2_ethiopian_pad_02.wav",
       "Path": "Media/496961361.wem",
       "CachePath": "EA/{EA4DAAFE-5D73-8C5C-225F-B162FBBA716D}.wem"
+     },
+     {
+      "Id": "499873155",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "music_lvl2_strings_phase_3.wav",
+      "CachePath": "52/{5217DA5E-C3DC-D39A-79FF-DEE33D8A8C26}.wem"
      },
      {
       "Id": "501924970",
@@ -1055,6 +1055,14 @@
       "Location": "Memory",
       "ShortName": "Boss_VO_2_04.wav",
       "CachePath": "55/{556FD72F-94B1-280D-AA9D-259773DA8CD0}.wem"
+     },
+     {
+      "Id": "581664436",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "music_lvl2_choir_phase_3.wav",
+      "CachePath": "81/{81C3034A-35C1-B649-3FB0-ADEC35A8193E}.wem"
      },
      {
       "Id": "592143505",
@@ -1397,6 +1405,15 @@
       "ShortName": "Horror_Cymbaler_2_115_bpm_4_4.wav",
       "Path": "Media/752030728.wem",
       "CachePath": "63/{63EB0BDF-2289-84C1-9B8D-EAB6882D4EA5}.wem"
+     },
+     {
+      "Id": "752044075",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "music_lvl2_horror_phase_3.wav",
+      "Path": "Media/752044075.wem",
+      "CachePath": "4C/{4C1F806C-2B14-3270-C8EC-34EBCDD1CBFB}.wem"
      },
      {
       "Id": "781835202",
@@ -1792,15 +1809,6 @@
       "CachePath": "AE/{AE0A696D-FB77-92F8-7C02-6C538FE86B01}.wem"
      },
      {
-      "Id": "936385003",
-      "Language": "SFX",
-      "Streaming": "true",
-      "Location": "Loose",
-      "ShortName": "music_lvl2_horror__phase_3.wav",
-      "Path": "Media/936385003.wem",
-      "CachePath": "A0/{A047EE78-95EA-561F-C4DE-0DA55D636D79}.wem"
-     },
-     {
       "Id": "937596068",
       "Language": "SFX",
       "Streaming": "true",
@@ -1933,14 +1941,6 @@
       "CachePath": "BB/{BB8459EF-A305-0B68-0DBD-F84A07E4A80D}.wem"
      },
      {
-      "Id": "1030598717",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "music_lvl2_choir_pad_phase_2.wav",
-      "CachePath": "5C/{5C11FB2E-5C81-47DE-2ED2-8999FAE09A64}.wem"
-     },
-     {
       "Id": "1031295622",
       "Language": "SFX",
       "Streaming": "true",
@@ -1965,14 +1965,6 @@
       "Location": "Memory",
       "ShortName": "SFX_Barrel_Break_1.wav",
       "CachePath": "5C/{5CA35AA6-5EBC-086F-641B-68A4BE29E7D7}.wem"
-     },
-     {
-      "Id": "1044930723",
-      "Language": "SFX",
-      "Streaming": "false",
-      "Location": "Memory",
-      "ShortName": "SFX_Ambience_Level_2_Water_Loop.wav",
-      "CachePath": "3D/{3DCFE35F-7235-E681-C373-EA1AA525A44E}.wem"
      },
      {
       "Id": "1047310084",
@@ -2060,7 +2052,7 @@
       "Streaming": "false",
       "Location": "Memory",
       "ShortName": "music_lvl2_choir_pad_phase_1.wav",
-      "CachePath": "32/{323355F9-FC2F-F368-48C6-FFE8E93B3D99}.wem"
+      "CachePath": "34/{3462CA41-FF45-717F-667A-BD9A427A74AB}.wem"
      },
      {
       "Id": "1072121260",
@@ -2716,16 +2708,13 @@
                 "Id": "46055768"
                },
                {
-                "Id": "108913125"
-               },
-               {
                 "Id": "132421368"
                },
                {
-                "Id": "208622560"
+                "Id": "251761951"
                },
                {
-                "Id": "251761951"
+                "Id": "302392378"
                },
                {
                 "Id": "402255390"
@@ -2743,6 +2732,12 @@
                 "Id": "496961361"
                },
                {
+                "Id": "499873155"
+               },
+               {
+                "Id": "581664436"
+               },
+               {
                 "Id": "622920933"
                },
                {
@@ -2755,13 +2750,10 @@
                 "Id": "702160197"
                },
                {
+                "Id": "752044075"
+               },
+               {
                 "Id": "930928911"
-               },
-               {
-                "Id": "936385003"
-               },
-               {
-                "Id": "1030598717"
                },
                {
                 "Id": "1071366476"
@@ -4495,9 +4487,6 @@
         "Id": "960441896"
        },
        {
-        "Id": "1044930723"
-       },
-       {
         "Id": "1064688644"
        }
       ],
@@ -4939,6 +4928,6 @@
     ]
    }
   ],
-  "FileHash": "{97C17C08-EDEC-0F34-01DB-889DC8B91FC2}"
+  "FileHash": "{87DA3321-4042-5067-650F-A44FAA4C3E8C}"
  }
 }

@@ -90,6 +90,10 @@
 							<Position X="1" Y="5"/>
 						</Module>
 						<Module>
+							<ObjectRef Name="Play_Walls_Lowering" ID="{E114B73B-B19E-48D6-8859-2811309448FF}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
+							<Position X="1" Y="6"/>
+						</Module>
+						<Module>
 							<ObjectRef Name="Play_Enemy_Popcorn_Walk" ID="{2CDFE5D2-C81E-4936-B2F6-4E1B8E354890}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="2" Y="0"/>
 						</Module>
@@ -106,7 +110,7 @@
 							<Position X="2" Y="3"/>
 						</Module>
 						<Module>
-							<ObjectRef Name="Play_Walls_Lowering" ID="{E114B73B-B19E-48D6-8859-2811309448FF}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
+							<ObjectRef Name="TGA_3_Intro_Cutscene(1)" ID="{FFFD08C6-2A29-4F61-9A48-51760CAFA1C1}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 							<Position X="2" Y="4"/>
 						</Module>
 						<Module>

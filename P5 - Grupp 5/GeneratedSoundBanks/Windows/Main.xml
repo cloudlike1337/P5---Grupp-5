@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{7F66D784-39DC-D462-F838-070377A3A353}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{90175D80-1033-2721-0553-D991440EF888}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -99,10 +99,6 @@
 				<File Id="108390951" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_amb_lvl_1_loop.wav</ShortName>
 					<CachePath>89/{89FE4F2E-08C2-3B02-DF43-73F15813B1CE}.wem</CachePath>
-				</File>
-				<File Id="108913125" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>music_lvl2_cello_phase_3.wav</ShortName>
-					<CachePath>4A/{4AF1793A-A07C-FA0C-98D8-25449B59976C}.wem</CachePath>
 				</File>
 				<File Id="121590885" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_WalkV2_04.wav</ShortName>
@@ -213,10 +209,6 @@
 					<ShortName>sfx_player_death.wav</ShortName>
 					<CachePath>29/{29008A2A-6420-671E-B9C1-F7455951DA5B}.wem</CachePath>
 				</File>
-				<File Id="208622560" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>music_lvl2_horror_choir_phase_3.wav</ShortName>
-					<CachePath>27/{270B52DC-C9E3-E8ED-FF75-6B201DED80E6}.wem</CachePath>
-				</File>
 				<File Id="220032456" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Eric_Solo_3_115_bpm_4_4.wav</ShortName>
 					<Path>Media/220032456.wem</Path>
@@ -289,6 +281,10 @@
 					<ShortName>Komp_Kaos_Allt_Fas_2_115bpm_4_4.wav</ShortName>
 					<Path>Media/299421971.wem</Path>
 					<CachePath>A3/{A3FAF3A6-9E50-13B3-9F4B-ECDF0E6E43DB}.wem</CachePath>
+				</File>
+				<File Id="302392378" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>music_lvl2_perc_phase_3_combat.wav</ShortName>
+					<CachePath>52/{52DEF949-BBF7-6656-E55C-EE050C3C7A90}.wem</CachePath>
 				</File>
 				<File Id="311552003" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_spotsound_swamp_01.wav</ShortName>
@@ -417,7 +413,7 @@
 				<File Id="485202166" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>music_lvl2_komp_phase_3.wav</ShortName>
 					<Path>Media/485202166.wem</Path>
-					<CachePath>DF/{DFB1FC3D-FD92-9704-6CE1-39C76683A60F}.wem</CachePath>
+					<CachePath>FA/{FA5F3378-6763-B34F-BFA7-365A7CEA25D5}.wem</CachePath>
 				</File>
 				<File Id="487269058" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Horror_Violins_Picking_Mess_115_bpm_4_4.wav</ShortName>
@@ -441,6 +437,10 @@
 					<ShortName>lvl2_ethiopian_pad_02.wav</ShortName>
 					<Path>Media/496961361.wem</Path>
 					<CachePath>EA/{EA4DAAFE-5D73-8C5C-225F-B162FBBA716D}.wem</CachePath>
+				</File>
+				<File Id="499873155" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>music_lvl2_strings_phase_3.wav</ShortName>
+					<CachePath>52/{5217DA5E-C3DC-D39A-79FF-DEE33D8A8C26}.wem</CachePath>
 				</File>
 				<File Id="501924970" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX_Barrel_Break_3.wav</ShortName>
@@ -546,6 +546,10 @@
 				<File Id="575091567" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Boss_VO_2_04.wav</ShortName>
 					<CachePath>55/{556FD72F-94B1-280D-AA9D-259773DA8CD0}.wem</CachePath>
+				</File>
+				<File Id="581664436" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>music_lvl2_choir_phase_3.wav</ShortName>
+					<CachePath>81/{81C3034A-35C1-B649-3FB0-ADEC35A8193E}.wem</CachePath>
 				</File>
 				<File Id="592143505" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Enemy_Ranged_Death01.wav</ShortName>
@@ -724,6 +728,11 @@
 					<ShortName>Horror_Cymbaler_2_115_bpm_4_4.wav</ShortName>
 					<Path>Media/752030728.wem</Path>
 					<CachePath>63/{63EB0BDF-2289-84C1-9B8D-EAB6882D4EA5}.wem</CachePath>
+				</File>
+				<File Id="752044075" Language="SFX" Streaming="true" Location="Loose">
+					<ShortName>music_lvl2_horror_phase_3.wav</ShortName>
+					<Path>Media/752044075.wem</Path>
+					<CachePath>4C/{4C1F806C-2B14-3270-C8EC-34EBCDD1CBFB}.wem</CachePath>
 				</File>
 				<File Id="781835202" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_vine_ability_02.wav</ShortName>
@@ -926,11 +935,6 @@
 					<Path>Media/933204981.wem</Path>
 					<CachePath>AE/{AE0A696D-FB77-92F8-7C02-6C538FE86B01}.wem</CachePath>
 				</File>
-				<File Id="936385003" Language="SFX" Streaming="true" Location="Loose">
-					<ShortName>music_lvl2_horror__phase_3.wav</ShortName>
-					<Path>Media/936385003.wem</Path>
-					<CachePath>A0/{A047EE78-95EA-561F-C4DE-0DA55D636D79}.wem</CachePath>
-				</File>
 				<File Id="937596068" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Komp_Kaos_Allt_Fas_3_115bpm_4_4.wav</ShortName>
 					<Path>Media/937596068.wem</Path>
@@ -999,10 +1003,6 @@
 					<ShortName>sfx_player_take_damage_02.wav</ShortName>
 					<CachePath>BB/{BB8459EF-A305-0B68-0DBD-F84A07E4A80D}.wem</CachePath>
 				</File>
-				<File Id="1030598717" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>music_lvl2_choir_pad_phase_2.wav</ShortName>
-					<CachePath>5C/{5C11FB2E-5C81-47DE-2ED2-8999FAE09A64}.wem</CachePath>
-				</File>
 				<File Id="1031295622" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Elgitarr_Leads_115_bpm_4_4.wav</ShortName>
 					<Path>Media/1031295622.wem</Path>
@@ -1016,10 +1016,6 @@
 				<File Id="1036642023" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX_Barrel_Break_1.wav</ShortName>
 					<CachePath>5C/{5CA35AA6-5EBC-086F-641B-68A4BE29E7D7}.wem</CachePath>
-				</File>
-				<File Id="1044930723" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>SFX_Ambience_Level_2_Water_Loop.wav</ShortName>
-					<CachePath>3D/{3DCFE35F-7235-E681-C373-EA1AA525A44E}.wem</CachePath>
 				</File>
 				<File Id="1047310084" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_menu_back.wav</ShortName>
@@ -1063,7 +1059,7 @@
 				</File>
 				<File Id="1071366476" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>music_lvl2_choir_pad_phase_1.wav</ShortName>
-					<CachePath>32/{323355F9-FC2F-F368-48C6-FFE8E93B3D99}.wem</CachePath>
+					<CachePath>34/{3462CA41-FF45-717F-667A-BD9A427A74AB}.wem</CachePath>
 				</File>
 				<File Id="1072121260" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_ranged_ability_03.wav</ShortName>
@@ -1308,22 +1304,22 @@
 													<SwitchValue GroupType="Switch" GroupId="255720269" Id="0" GUID="{F678C133-757B-4818-BA7A-355D78D8DB8C}" Color="10"/>
 													<MediaRefs>
 														<MediaRef Id="46055768"/>
-														<MediaRef Id="108913125"/>
 														<MediaRef Id="132421368"/>
-														<MediaRef Id="208622560"/>
 														<MediaRef Id="251761951"/>
+														<MediaRef Id="302392378"/>
 														<MediaRef Id="402255390"/>
 														<MediaRef Id="472672620"/>
 														<MediaRef Id="480085336"/>
 														<MediaRef Id="485202166"/>
 														<MediaRef Id="496961361"/>
+														<MediaRef Id="499873155"/>
+														<MediaRef Id="581664436"/>
 														<MediaRef Id="622920933"/>
 														<MediaRef Id="627406204"/>
 														<MediaRef Id="696946437"/>
 														<MediaRef Id="702160197"/>
+														<MediaRef Id="752044075"/>
 														<MediaRef Id="930928911"/>
-														<MediaRef Id="936385003"/>
-														<MediaRef Id="1030598717"/>
 														<MediaRef Id="1071366476"/>
 													</MediaRefs>
 												</SwitchContainer>
@@ -1912,7 +1908,6 @@
 						<MediaRef Id="877382028"/>
 						<MediaRef Id="888943405"/>
 						<MediaRef Id="960441896"/>
-						<MediaRef Id="1044930723"/>
 						<MediaRef Id="1064688644"/>
 					</MediaRefs>
 					<AuxBusRefs>
@@ -2033,5 +2028,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{5A322FC0-125E-6DDB-38E7-BC96BE5B03CD}</FileHash>
+	<FileHash>{6F6ACC0C-A765-049A-4DA2-C719DA718E30}</FileHash>
 </SoundBanksInfo>
