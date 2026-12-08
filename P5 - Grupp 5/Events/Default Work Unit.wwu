@@ -65,6 +65,16 @@
 														</Reference>
 													</ReferenceList>
 												</Action>
+												<Action Name="" ID="{4D38A0CD-15A2-4F4A-82D7-2192D9674CA1}" ShortID="562437133">
+													<PropertyList>
+														<Property Name="ActionType" Type="int16" Value="22"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Normal" ID="{7E391722-1B07-4498-B61D-C9766CC928E8}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
 											</ChildrenList>
 										</Event>
 										<Event Name="Play_Boss_AOE_Warning" ID="{C4F24378-E52C-4FC3-9073-66879A55C468}">
@@ -85,7 +95,15 @@
 												</Action>
 											</ChildrenList>
 										</Event>
-										<Event Name="Play_Boss_AOE_Attack" ID="{60A83385-9DDA-4F09-9929-057C2EC8851E}"/>
+										<Event Name="Play_Boss_AOE_Attack" ID="{60A83385-9DDA-4F09-9929-057C2EC8851E}">
+											<PropertyList>
+												<Property Name="CooldownTime" Type="Real32">
+													<ValueList>
+														<Value>1</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+										</Event>
 										<Event Name="Play_Boss_Take_Damage" ID="{D5F1D162-6C83-49EB-A996-958F87206FE0}">
 											<ChildrenList>
 												<Action Name="" ID="{BC97660E-F247-4699-912C-7020BBDB17C0}" ShortID="392545709">
@@ -167,6 +185,16 @@
 													<ReferenceList>
 														<Reference Name="Target">
 															<ObjectRef Name="Boss_Idle_Loop" ID="{E5E9DA97-C6A0-4AED-AD35-18DF90FAD01B}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+												<Action Name="" ID="{690E3831-EA58-405D-AB96-78F72D5A3E5E}" ShortID="845829426">
+													<PropertyList>
+														<Property Name="ActionType" Type="int16" Value="2"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Boss_Weak_State_01" ID="{4372C620-B920-4CBF-A249-E2E205038068}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 														</Reference>
 													</ReferenceList>
 												</Action>
@@ -841,6 +869,16 @@
 												</Reference>
 											</ReferenceList>
 										</Action>
+										<Action Name="" ID="{F9BB3DA8-A633-4FE7-9AEE-34DE6449AA71}" ShortID="785731621">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="22"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Low" ID="{F4BDEBCB-9838-4068-939B-B8478C49D213}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
 									</ChildrenList>
 								</Event>
 								<Event Name="Set_Music_To_LevelOne" ID="{B2719B54-351D-4FD8-AFFB-C84AE0D97779}">
@@ -856,6 +894,10 @@
 											</ReferenceList>
 										</Action>
 										<Action Name="" ID="{67CB431A-EA53-40BA-BE26-7F50CDC90495}" ShortID="266138693">
+											<PropertyList>
+												<Property Name="FadeInCurve" Type="int16" Value="1"/>
+												<Property Name="FadeTime" Type="Real64" Value="2"/>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
@@ -896,6 +938,8 @@
 										<Action Name="" ID="{6F12095D-3B2E-4231-ABA2-FA3647994BF0}" ShortID="239835535">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeOutCurve" Type="int16" Value="1"/>
+												<Property Name="FadeTime" Type="Real64" Value="1"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
@@ -904,6 +948,10 @@
 											</ReferenceList>
 										</Action>
 										<Action Name="" ID="{ACE2FEC5-3DCA-4DD4-B865-803B5DF2E455}" ShortID="355883053">
+											<PropertyList>
+												<Property Name="FadeInCurve" Type="int16" Value="1"/>
+												<Property Name="FadeTime" Type="Real64" Value="1"/>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="Ambience_Level_2" ID="{4C91FE85-6F0F-43D2-8E72-6EC9E385A5E6}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
@@ -964,19 +1012,11 @@
 												</Reference>
 											</ReferenceList>
 										</Action>
-										<Action Name="" ID="{5DB035B5-0A8E-4B3D-A0BC-F19AF35A0422}" ShortID="867680278">
+										<Action Name="" ID="{F290D95E-EFAB-4F24-866C-ABB6FCE89BE9}" ShortID="333301056">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="2"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{78255C3E-10BF-4AEA-9AC6-F167314BC9C1}" ShortID="446368072">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeOutCurve" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
@@ -985,11 +1025,45 @@
 											</ReferenceList>
 										</Action>
 										<Action Name="" ID="{43643B40-01EC-4324-BA55-76031B3B4FE6}" ShortID="986449865">
+											<PropertyList>
+												<Property Name="FadeInCurve" Type="int16" Value="1"/>
+												<Property Name="FadeTime" Type="Real64" Value="2"/>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 												</Reference>
 											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{65F474EF-CA27-499F-BC6C-C1A9CC08E988}" ShortID="782272328">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="3"/>
+												<Property Name="Scope" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList/>
+											<ChildrenList>
+												<EventActionException Name="" ID="{059A5484-6578-4304-98C2-35BB59E25E9F}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Music_System" ID="{23A456DF-BEF7-4800-B6F5-18D408D0FA2C}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{62806A51-88C7-4B86-90A9-C197FEE67592}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{C6ED194C-78B5-438E-8C90-408797379FA4}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Ambience_Level_2" ID="{4C91FE85-6F0F-43D2-8E72-6EC9E385A5E6}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+											</ChildrenList>
 										</Action>
 									</ChildrenList>
 								</Event>
@@ -1087,6 +1161,71 @@
 								</Event>
 								<Event Name="Pause_Game" ID="{6C0564A2-7B35-44BE-B4B8-8A5701964E53}">
 									<ChildrenList>
+										<Action Name="" ID="{F01BCD01-C32F-459F-92E5-44014472005D}" ShortID="798982502">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="8"/>
+												<Property Name="Scope" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList/>
+											<ChildrenList>
+												<EventActionException Name="" ID="{CDF3FFF7-BA80-4EF5-9165-323A7EF1F229}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Music_System" ID="{23A456DF-BEF7-4800-B6F5-18D408D0FA2C}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{B1D2DDDF-3E3D-4172-83BF-ECAA78E1EE9F}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{7A65EBC1-0BD0-43F4-B041-7C48CCB2AA9E}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Ambience_Level_2" ID="{4C91FE85-6F0F-43D2-8E72-6EC9E385A5E6}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{BE84A998-9B04-4026-A6A1-0309477560F9}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Menu_Back" ID="{FE2B7F2E-9DAB-4BBB-9E68-731A2A6C4F4B}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{3BDFDE9D-5034-41BE-979F-727F418F90F9}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Menu_Confirm" ID="{49ADED64-B5BB-447A-9E16-47AB6AD3609C}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{0615E192-F00D-4BFE-A546-EE606E5A6D4C}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Menu_Hover" ID="{945630C5-B298-442B-827D-8A063EEEA5FB}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{5960720B-821C-4C59-946F-6B894532851C}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Start_Game" ID="{EED8D76C-4256-46DB-A3D7-8DE60AA8C0A4}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{71145BD4-97BF-4B32-9AA0-FCD84530D15A}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Start_Game" ID="{EED8D76C-4256-46DB-A3D7-8DE60AA8C0A4}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+											</ChildrenList>
+										</Action>
 										<Action Name="" ID="{F32D5000-AB50-489F-9EF8-AAE735312A34}" ShortID="474674729">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="22"/>
@@ -1101,6 +1240,72 @@
 								</Event>
 								<Event Name="Resume_Game" ID="{55481C21-1EFB-42B3-966D-D837F6D7212A}">
 									<ChildrenList>
+										<Action Name="" ID="{8EEC55FD-F0D3-4731-A31D-B15B63B5483A}" ShortID="118771414">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="10"/>
+												<Property Name="MasterResume" Type="bool" Value="True"/>
+												<Property Name="Scope" Type="int16" Value="1"/>
+											</PropertyList>
+											<ReferenceList/>
+											<ChildrenList>
+												<EventActionException Name="" ID="{06288D51-4017-454D-843E-5C5791B81CB7}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Music_System" ID="{23A456DF-BEF7-4800-B6F5-18D408D0FA2C}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{D3BF7E8B-6673-4A13-BB3B-B8436880C101}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Ambience_Level_1" ID="{481AC1D0-F02D-42FE-B811-727FCA90EA29}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{95C6E7E4-55F8-40F1-9A03-EA1CF8428EB6}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Ambience_Level_2" ID="{4C91FE85-6F0F-43D2-8E72-6EC9E385A5E6}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{A7ABEEA7-3C5A-4480-9731-52FF7CC5632D}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Menu_Back" ID="{FE2B7F2E-9DAB-4BBB-9E68-731A2A6C4F4B}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{1720954C-DCCD-4246-A172-B8DFEF1E838B}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Menu_Confirm" ID="{49ADED64-B5BB-447A-9E16-47AB6AD3609C}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{F873641F-8C4F-41DB-B798-B977275B543F}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Menu_Hover" ID="{945630C5-B298-442B-827D-8A063EEEA5FB}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{C7416E17-CBEB-423E-80ED-83BF2B847C5F}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Start_Game" ID="{EED8D76C-4256-46DB-A3D7-8DE60AA8C0A4}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+												<EventActionException Name="" ID="{7E8DD88D-95B4-400A-9D88-8677A4AFD8C1}">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Start_Game" ID="{EED8D76C-4256-46DB-A3D7-8DE60AA8C0A4}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</EventActionException>
+											</ChildrenList>
+										</Action>
 										<Action Name="" ID="{5D216897-CBED-48A1-9DA5-9A0FFE957C89}" ShortID="372895336">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="22"/>
@@ -1142,6 +1347,8 @@
 										<Action Name="" ID="{0C1A6CA7-2D61-4643-9727-43BE61AEAF84}" ShortID="1048930156">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="2"/>
+												<Property Name="FadeOutCurve" Type="int16" Value="7"/>
+												<Property Name="FadeTime" Type="Real64" Value="2"/>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">

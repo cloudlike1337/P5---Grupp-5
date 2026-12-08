@@ -239,7 +239,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	855724915	sfx_player_cleave_ability_03	.cache\3F\{3F8A3CD0-9290-6CB4-745A-719B1F1E4103}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Cleave_Ability\sfx_player_cleave_ability_03		13106
 	861398929	sfx_player_footsteps_flesh_02	.cache\2C\{2C1AEF98-AC59-9F04-92E6-47E0E3B34A3E}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Movement\Footstep_Switch_Container\Player_Footstep_Flesh\sfx_player_footsteps_flesh_02		5233
 	863383401	sfx_footsteps_grass_05	.cache\6C\{6CCE4DA7-C692-A700-C8A4-E0B860F17F7A}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Movement\Footstep_Switch_Container\Player_Footstep_Grass\sfx_footsteps_grass_05		4218
-	876203562	Choir_Exploration	.cache\4A\{4A99A40B-1012-367C-B934-5AAD13AAB13D}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Choir_Exploration		727284
 	877279286	Popcorn_WalkV2_02	.cache\47\{47C1BD17-7C7A-F8E6-3BD2-9F58D6812EE4}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Walk\Popcorn_WalkV2_02		4554
 	877382028	SFX_boss_amb_layer_tonal	.cache\7E\{7EA3574E-F6E5-C531-4714-436BD062AF04}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_2\SFX_boss_amb_layer_tonal		494486
 	879045665	sfx_spotsound_swamp_07	.cache\C6\{C66E7AEF-6B72-E2BB-3E4B-AD3E23005239}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Swamp\sfx_spotsound_swamp_07		20738
@@ -273,6 +272,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	1000892860	Popcorn_Attack_02	.cache\C8\{C8E23920-0D3A-98CF-2FED-611DEEC64DDA}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Attack\Popcorn_Attack_02		7527
 	1005779537	sfx_player_footsteps_wood_01	.cache\75\{756F87CB-5B11-5360-3B8C-22A30882B92F}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Movement\Footstep_Switch_Container\Player_Footstep_Roots\sfx_player_footsteps_wood_01		3876
 	1014385393	sfx_player_take_damage_02	.cache\BB\{BB8459EF-A305-0B68-0DBD-F84A07E4A80D}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Take_Damage\sfx_player_take_damage_02		6254
+	1030598717	Choir_Exploration	.cache\5C\{5C11FB2E-5C81-47DE-2ED2-8999FAE09A64}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Choir_Exploration		680585
 	1036642023	SFX_Barrel_Break_1	.cache\5C\{5CA35AA6-5EBC-086F-641B-68A4BE29E7D7}.wem		\Containers\Default Work Unit\Audio\SFX\Environment\SFX_Barrel_Break\SFX_Barrel_Break_1		37720
 	1044930723	SFX_Ambience_Level_2_Water_Loop	.cache\3D\{3DCFE35F-7235-E681-C373-EA1AA525A44E}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_2\SFX_Ambience_Level_2_Water_Loop		357742
 	1047310084	SFX_Menu_Back	.cache\5F\{5F5F010B-0553-DCEB-4C3E-6C8BE3DF9D09}.wem		\Containers\Default Work Unit\Audio\SFX\UI\SFX_Menu_Back		7136

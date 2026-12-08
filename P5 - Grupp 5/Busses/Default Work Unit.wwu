@@ -537,14 +537,34 @@
 							<StateInfo>
 								<StateGroupList>
 									<StateGroupInfo>
+										<StateGroupRef Name="Ambience" ID="{C57DF145-50BE-41EE-A4F8-E659541D9414}"/>
+										<StateGroupInfo Name="" ID="{04658981-A75E-423E-9644-B28968927216}" ShortID="534507720"/>
+									</StateGroupInfo>
+									<StateGroupInfo>
 										<StateGroupRef Name="GameState" ID="{3B8D3FCA-A7A0-448A-B851-E251D3B31071}"/>
 										<StateGroupInfo Name="" ID="{2F26F38C-1585-4B68-9DF4-484E533AC6F3}" ShortID="80156131"/>
 									</StateGroupInfo>
 								</StateGroupList>
 								<CustomStateList>
 									<CustomState>
+										<StateRef Name="Low" ID="{F4BDEBCB-9838-4068-939B-B8478C49D213}"/>
+										<CustomState Name="" ID="{C02D8D0C-0C7A-40D4-BE5B-FC8C7221BC9E}" ShortID="110901355">
+											<PropertyList>
+												<Property Name="Volume" Type="Real64" Value="-12"/>
+											</PropertyList>
+										</CustomState>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
 										<CustomState Name="" ID="{9CF95DB3-C575-497A-8E10-7F674E5CF156}" ShortID="580717132"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="Normal" ID="{7E391722-1B07-4498-B61D-C9766CC928E8}"/>
+										<CustomState Name="" ID="{14C46DC1-4348-4316-AF73-0DCA40F113D5}" ShortID="867157020"/>
+									</CustomState>
+									<CustomState>
+										<StateRef Name="None" ID="{E4329FDA-81BC-47A3-B29A-48018B4711F3}"/>
+										<CustomState Name="" ID="{E2AC80C9-168D-4D36-9298-3CC888CF3556}" ShortID="214328107"/>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>

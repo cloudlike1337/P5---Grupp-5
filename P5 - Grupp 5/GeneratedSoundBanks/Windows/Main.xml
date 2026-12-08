@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{CB5A684F-2BA8-2A72-5730-77A73CBE3848}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{1272D767-6DA4-8348-9BA2-5595A05AD1CE}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -817,10 +817,6 @@
 					<ShortName>sfx_footsteps_grass_05.wav</ShortName>
 					<CachePath>6C/{6CCE4DA7-C692-A700-C8A4-E0B860F17F7A}.wem</CachePath>
 				</File>
-				<File Id="876203562" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>music_lvl2_choir_phase_3.wav</ShortName>
-					<CachePath>4A/{4A99A40B-1012-367C-B934-5AAD13AAB13D}.wem</CachePath>
-				</File>
 				<File Id="877279286" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_WalkV2_02.wav</ShortName>
 					<CachePath>47/{47C1BD17-7C7A-F8E6-3BD2-9F58D6812EE4}.wem</CachePath>
@@ -1002,6 +998,10 @@
 				<File Id="1014385393" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_take_damage_02.wav</ShortName>
 					<CachePath>BB/{BB8459EF-A305-0B68-0DBD-F84A07E4A80D}.wem</CachePath>
+				</File>
+				<File Id="1030598717" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>music_lvl2_choir_pad_phase_2.wav</ShortName>
+					<CachePath>5C/{5C11FB2E-5C81-47DE-2ED2-8999FAE09A64}.wem</CachePath>
 				</File>
 				<File Id="1031295622" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Elgitarr_Leads_115_bpm_4_4.wav</ShortName>
@@ -1321,9 +1321,9 @@
 														<MediaRef Id="627406204"/>
 														<MediaRef Id="696946437"/>
 														<MediaRef Id="702160197"/>
-														<MediaRef Id="876203562"/>
 														<MediaRef Id="930928911"/>
 														<MediaRef Id="936385003"/>
+														<MediaRef Id="1030598717"/>
 														<MediaRef Id="1071366476"/>
 													</MediaRefs>
 												</SwitchContainer>
@@ -2007,5 +2007,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{70CB21E1-A4AB-F319-7928-ED831872778E}</FileHash>
+	<FileHash>{8FB41A1F-92D8-51B9-7907-E31373586616}</FileHash>
 </SoundBanksInfo>

@@ -926,6 +926,13 @@
 													</ActiveSourceList>
 												</Sound>
 												<RandomSequenceContainer Name="SFX_Player_Heal" ID="{535F077F-ED97-4DF5-B581-154C7339D065}" ShortID="546835835">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>4</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Attenuation">
 															<ObjectRef Name="Player_Attack_Impact_Attenuation" ID="{9393125D-A0A1-4BB6-8B34-44D600B36488}" WorkUnitID="{5D4DF0E3-DC5F-45B2-BFB9-0E94BB1EC5E2}"/>
@@ -1023,7 +1030,7 @@
 														</Property>
 														<Property Name="Volume" Type="Real64">
 															<ValueList>
-																<Value>3</Value>
+																<Value>5</Value>
 															</ValueList>
 														</Property>
 													</PropertyList>
@@ -1472,7 +1479,7 @@
 													<PropertyList>
 														<Property Name="Volume" Type="Real64">
 															<ValueList>
-																<Value>6</Value>
+																<Value>9</Value>
 															</ValueList>
 														</Property>
 													</PropertyList>
@@ -1554,6 +1561,13 @@
 													</ChildrenList>
 												</RandomSequenceContainer>
 												<RandomSequenceContainer Name="SFX_Player_Use_Ultimate" ID="{2AD3403C-7F48-47DA-96D2-02FA3E63939B}" ShortID="993469375">
+													<PropertyList>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>4</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -1935,6 +1949,27 @@
 												<RandomSequenceContainer Name="SFX_Popcorn_Death" ID="{5CCEC657-18D4-48E6-9329-FF5B93C8673A}" ShortID="459552045">
 													<PropertyList>
 														<Property Name="3DSpatialization" Type="int16" Value="2"/>
+														<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+														<Property Name="MaxSoundPerInstance" Type="int16">
+															<ValueList>
+																<Value>1</Value>
+															</ValueList>
+														</Property>
+														<Property Name="Pitch" Type="int32">
+															<ValueList>
+																<Value>-350</Value>
+															</ValueList>
+															<ModifierList>
+																<ModifierInfo>
+																	<Modifier Name="" ID="{8CC475AE-B7D2-45AF-8E22-A95661F76FE9}"/>
+																</ModifierInfo>
+															</ModifierList>
+														</Property>
+														<Property Name="UseMaxSoundPerInstance" Type="bool">
+															<ValueList>
+																<Value>True</Value>
+															</ValueList>
+														</Property>
 														<Property Name="Volume" Type="Real64">
 															<ValueList>
 																<Value>3</Value>
@@ -2269,6 +2304,11 @@
 															</ValueList>
 														</Property>
 														<Property Name="SpeakerPanning3DSpatializationMix" Type="int32" Value="60"/>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>9</Value>
+															</ValueList>
+														</Property>
 													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Attenuation">
@@ -2541,6 +2581,13 @@
 													</ChildrenList>
 												</RandomSequenceContainer>
 												<RandomSequenceContainer Name="SFX_Ranged_Enemy_AOE_Attack" ID="{C0AC2E27-0367-480B-BC91-829D8216B719}" ShortID="822100891">
+													<PropertyList>
+														<Property Name="Highpass" Type="int16">
+															<ValueList>
+																<Value>16</Value>
+															</ValueList>
+														</Property>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Conversion">
 															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -3338,9 +3385,25 @@
 												</Sound>
 												<RandomSequenceContainer Name="SFX_Boss_AOE_Attack_Cast" ID="{5059F9EF-00FC-4569-97E7-BF8A3D2C1A81}" ShortID="1549354">
 													<PropertyList>
+														<Property Name="Highpass" Type="int16">
+															<ValueList>
+																<Value>15</Value>
+															</ValueList>
+														</Property>
+														<Property Name="Pitch" Type="int32">
+															<ModifierList>
+																<ModifierInfo>
+																	<Modifier Name="" ID="{499D61CE-25C3-47A6-B3CE-55E9F2BBB41C}">
+																		<PropertyList>
+																			<Property Name="Min" Type="Real64" Value="-200"/>
+																		</PropertyList>
+																	</Modifier>
+																</ModifierInfo>
+															</ModifierList>
+														</Property>
 														<Property Name="Volume" Type="Real64">
 															<ValueList>
-																<Value>6</Value>
+																<Value>5</Value>
 															</ValueList>
 														</Property>
 													</PropertyList>
@@ -3357,6 +3420,15 @@
 													</ReferenceList>
 													<ChildrenList>
 														<Sound Name="Boss_AOE_Attack_Cast01" ID="{B03B4B15-4050-4A03-A49B-98ECF3CA24ED}" ShortID="623750927">
+															<PropertyList>
+																<Property Name="Pitch" Type="int32">
+																	<ModifierList>
+																		<ModifierInfo>
+																			<Modifier Name="" ID="{6C9A4199-E9A2-4D19-969B-A8596F7E34CF}"/>
+																		</ModifierInfo>
+																	</ModifierList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -3442,10 +3514,22 @@
 												</RandomSequenceContainer>
 												<Sound Name="SFX_Boss_Intro_Animation" ID="{2D11B854-A253-4751-B133-675FA6C8CA3F}" ShortID="1015350041">
 													<PropertyList>
+														<Property Name="Highpass" Type="int16">
+															<ValueList>
+																<Value>18</Value>
+															</ValueList>
+														</Property>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
 																<Value>1</Value>
 															</ValueList>
+														</Property>
+														<Property Name="Pitch" Type="int32">
+															<ModifierList>
+																<ModifierInfo>
+																	<Modifier Name="" ID="{D4F1C5C5-FE3C-4A95-88BF-E0294B0D2A73}"/>
+																</ModifierInfo>
+															</ModifierList>
 														</Property>
 														<Property Name="Volume" Type="Real64">
 															<ValueList>
@@ -5472,6 +5556,13 @@
 											</ActiveSourceList>
 										</Sound>
 										<Sound Name="SFX_Player_Level_Up" ID="{CEA77EB7-29F5-4FCA-AF1C-8F9E53E984BB}" ShortID="166473674">
+											<PropertyList>
+												<Property Name="InitialDelay" Type="Real64">
+													<ValueList>
+														<Value>0.6</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -5710,13 +5801,20 @@
 													</ValueList>
 												</Property>
 												<Property Name="OverLimitBehavior" Type="int16" Value="1"/>
+												<Property Name="Pitch" Type="int32">
+													<ModifierList>
+														<ModifierInfo>
+															<Modifier Name="" ID="{B80E7260-84C4-4280-B684-D56BF85358AD}"/>
+														</ModifierInfo>
+													</ModifierList>
+												</Property>
 												<Property Name="PriorityDistanceFactor" Type="bool" Value="True"/>
 												<Property Name="PriorityDistanceOffset" Type="int16">
 													<ValueList>
 														<Value>-50</Value>
 													</ValueList>
 												</Property>
-												<Property Name="SpeakerPanning3DSpatializationMix" Type="int32" Value="46"/>
+												<Property Name="SpeakerPanning3DSpatializationMix" Type="int32" Value="30"/>
 												<Property Name="UseMaxSoundPerInstance" Type="bool">
 													<ValueList>
 														<Value>True</Value>
@@ -5724,7 +5822,7 @@
 												</Property>
 												<Property Name="Volume" Type="Real64">
 													<ValueList>
-														<Value>7</Value>
+														<Value>3</Value>
 													</ValueList>
 												</Property>
 											</PropertyList>
@@ -5912,11 +6010,6 @@
 												<Value>4.2</Value>
 											</ValueList>
 										</Property>
-										<Property Name="Volume" Type="Real64">
-											<ValueList>
-												<Value>6</Value>
-											</ValueList>
-										</Property>
 									</PropertyList>
 									<ReferenceList>
 										<Reference Name="Conversion">
@@ -5927,13 +6020,6 @@
 										</Reference>
 									</ReferenceList>
 									<ChildrenList>
-										<AudioFileSource Name="TGA_3_Intro_Cutscene(1)" ID="{2368FD0F-EB88-4375-9822-C1C4E213A0F9}">
-											<Language>SFX</Language>
-											<AudioFile>TGA_3_Intro_Cutscene(1).wav</AudioFile>
-											<MediaIDList>
-												<MediaID ID="716101964"/>
-											</MediaIDList>
-										</AudioFileSource>
 										<AudioFileSource Name="TGA_3_Intro_Cutscene_Boss_V1_Slower" ID="{8233BA67-23EE-4A26-B4E4-C0EDBC125D1E}">
 											<Language>SFX</Language>
 											<AudioFile>TGA_3_Intro_Cutscene_Boss_V1_Slower.wav</AudioFile>
@@ -11529,8 +11615,7 @@
 																			<MusicFade Name="Source Fade-out" ID="{727753CA-6FA6-44CD-9D23-7C83F694F70D}">
 																				<PropertyList>
 																					<Property Name="FadeCurve" Type="int16" Value="6"/>
-																					<Property Name="FadeOffset" Type="Real64" Value="1"/>
-																					<Property Name="FadeTime" Type="Real64" Value="1"/>
+																					<Property Name="FadeTime" Type="Real64" Value="2"/>
 																					<Property Name="FadeType" Type="int16" Value="1"/>
 																				</PropertyList>
 																			</MusicFade>
@@ -11539,8 +11624,8 @@
 																			<MusicFade Name="Destination Fade-in" ID="{226CE03E-E6C4-4F99-8923-29AFA2E9113D}">
 																				<PropertyList>
 																					<Property Name="FadeCurve" Type="int16" Value="7"/>
-																					<Property Name="FadeOffset" Type="Real64" Value="-0.7"/>
-																					<Property Name="FadeTime" Type="Real64" Value="0.7"/>
+																					<Property Name="FadeOffset" Type="Real64" Value="-2"/>
+																					<Property Name="FadeTime" Type="Real64" Value="2"/>
 																				</PropertyList>
 																			</MusicFade>
 																		</DestinationFadeIn>

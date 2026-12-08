@@ -42,7 +42,7 @@
 				<StateGroup Name="GameState" ID="{3B8D3FCA-A7A0-448A-B851-E251D3B31071}">
 					<PropertyList>
 						<Property Name="Color" Type="int16" Value="10"/>
-						<Property Name="DefaultTransitionTime" Type="Real64" Value="0.5"/>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="0.1"/>
 						<Property Name="OverrideColor" Type="bool" Value="True"/>
 					</PropertyList>
 					<ChildrenList>
@@ -54,13 +54,13 @@
 						<Transition>
 							<StartState Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
 							<EndState Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
-							<Time>0.4</Time>
+							<Time>0.001</Time>
 							<IsShared>false</IsShared>
 						</Transition>
 						<Transition>
 							<StartState Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
 							<EndState Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
-							<Time>0.6</Time>
+							<Time>0.001</Time>
 							<IsShared>false</IsShared>
 						</Transition>
 					</TransitionList>
@@ -90,6 +90,13 @@
 							<IsShared>false</IsShared>
 						</Transition>
 					</TransitionList>
+				</StateGroup>
+				<StateGroup Name="Ambience" ID="{C57DF145-50BE-41EE-A4F8-E659541D9414}">
+					<ChildrenList>
+						<State Name="None" ID="{E4329FDA-81BC-47A3-B29A-48018B4711F3}"/>
+						<State Name="Low" ID="{F4BDEBCB-9838-4068-939B-B8478C49D213}"/>
+						<State Name="Normal" ID="{7E391722-1B07-4498-B61D-C9766CC928E8}"/>
+					</ChildrenList>
 				</StateGroup>
 			</ChildrenList>
 		</WorkUnit>
