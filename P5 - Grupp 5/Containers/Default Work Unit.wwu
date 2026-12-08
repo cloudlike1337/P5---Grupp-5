@@ -5934,6 +5934,13 @@
 												<MediaID ID="716101964"/>
 											</MediaIDList>
 										</AudioFileSource>
+										<AudioFileSource Name="TGA_3_Intro_Cutscene_Boss_V1_Slower" ID="{8233BA67-23EE-4A26-B4E4-C0EDBC125D1E}">
+											<Language>SFX</Language>
+											<AudioFile>TGA_3_Intro_Cutscene_Boss_V1_Slower.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="817914585"/>
+											</MediaIDList>
+										</AudioFileSource>
 									</ChildrenList>
 									<ObjectLists>
 										<ObjectList Name="Effects">
@@ -5947,7 +5954,7 @@
 										</ObjectList>
 									</ObjectLists>
 									<ActiveSourceList>
-										<ActiveSource Name="TGA_3_Intro_Cutscene(1)" ID="{2368FD0F-EB88-4375-9822-C1C4E213A0F9}" Platform="Linked"/>
+										<ActiveSource Name="TGA_3_Intro_Cutscene_Boss_V1_Slower" ID="{8233BA67-23EE-4A26-B4E4-C0EDBC125D1E}" Platform="Linked"/>
 									</ActiveSourceList>
 								</Sound>
 							</ChildrenList>
@@ -18763,9 +18770,9 @@
 																			<ObjectList Name="Clips">
 																				<MusicClip Name="music_intro_cutscene" ID="{53BA729B-DA1D-4AC2-949B-FB62B9AEDE6E}">
 																					<PropertyList>
-																						<Property Name="EndTrimOffset" Type="Real64" Value="34218.8464494602"/>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="39685.0393700788"/>
 																						<Property Name="FadeInDuration" Type="Real64" Value="578.449428171683"/>
-																						<Property Name="FadeOutDuration" Type="Real64" Value="5146.13052630706"/>
+																						<Property Name="FadeOutDuration" Type="Real64" Value="9725.90785030079"/>
 																						<Property Name="FadeOutShape" Type="int16" Value="2"/>
 																					</PropertyList>
 																					<AudioSourceRef Name="music_intro_cutscene" ID="{535533D3-B120-4B9B-8CD1-932040114B6B}"/>
@@ -18782,7 +18789,7 @@
 																										<Flags>5</Flags>
 																									</Point>
 																									<Point>
-																										<XPos>34.21885</XPos>
+																										<XPos>39.68504</XPos>
 																										<YPos>0</YPos>
 																										<Flags>37</Flags>
 																									</Point>
@@ -18801,7 +18808,7 @@
 																										<Flags>5</Flags>
 																									</Point>
 																									<Point>
-																										<XPos>34.21885</XPos>
+																										<XPos>39.68504</XPos>
 																										<YPos>0</YPos>
 																										<Flags>37</Flags>
 																									</Point>
@@ -18820,7 +18827,7 @@
 																										<Flags>5</Flags>
 																									</Point>
 																									<Point>
-																										<XPos>34.21885</XPos>
+																										<XPos>39.68504</XPos>
 																										<YPos>0</YPos>
 																										<Flags>37</Flags>
 																									</Point>
