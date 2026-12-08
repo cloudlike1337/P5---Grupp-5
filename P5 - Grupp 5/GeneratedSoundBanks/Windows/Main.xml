@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{1272D767-6DA4-8348-9BA2-5595A05AD1CE}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{7F66D784-39DC-D462-F838-070377A3A353}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -683,10 +683,6 @@
 					<ShortName>sfx_spotsound_swamp_04.wav</ShortName>
 					<CachePath>B0/{B0A9FF00-3B6D-22FC-B2DE-C075B3872EC3}.wem</CachePath>
 				</File>
-				<File Id="716101964" Language="SFX" Streaming="false" Location="Memory">
-					<ShortName>TGA_3_Intro_Cutscene(1).wav</ShortName>
-					<CachePath>F1/{F10CAD50-423B-958E-E559-9D5BCD9BF026}.wem</CachePath>
-				</File>
 				<File Id="719679212" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>SFX_Dialogue_Box_Appear.wav</ShortName>
 					<CachePath>81/{81BE847E-DDA9-8C01-2194-2D1BF26C33E6}.wem</CachePath>
@@ -763,6 +759,10 @@
 				<File Id="817286456" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Boss_AOE_Attack_Cast03.wav</ShortName>
 					<CachePath>4E/{4EE83491-6C48-A78B-744A-881898851D6D}.wem</CachePath>
+				</File>
+				<File Id="817914585" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>TGA_3_Intro_Cutscene_Boss_V1_Slower.wav</ShortName>
+					<CachePath>D4/{D47B9A58-FF20-4DBB-A545-F536F10D1A72}.wem</CachePath>
 				</File>
 				<File Id="818765956" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>Fras_6_115_bpm_4_4.wav</ShortName>
@@ -1432,10 +1432,28 @@
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="1268859200" Name="Play_Boss_Change_Phase" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Change_Phase" GUID="{67F0AA2E-2D60-47E8-96D6-53BC3D44E5F4}" Color="2" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1268859200" Name="Play_Boss_Change_Phase" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Change_Phase" GUID="{67F0AA2E-2D60-47E8-96D6-53BC3D44E5F4}" Color="2" DurationType="OneShot" DurationMin="2.3217082" DurationMax="2.3217082">
+					<MediaRefs>
+						<MediaRef Id="644405884"/>
+					</MediaRefs>
+					<AuxBusRefs>
+						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
+					</AuxBusRefs>
+				</Event>
 				<Event Id="3695176782" Name="Play_Boss_Death" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Death" GUID="{0126F672-5EAC-461C-B617-87B109D2325F}" Color="2" DurationType="OneShot" DurationMin="27.633291" DurationMax="27.633291">
 					<MediaRefs>
 						<MediaRef Id="184031719"/>
+					</MediaRefs>
+					<AuxBusRefs>
+						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
+					</AuxBusRefs>
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="85412153" Id="1160234136" Name="Normal" ObjectPath="\States\Default Work Unit\Ambience\Normal" GUID="{7E391722-1B07-4498-B61D-C9766CC928E8}"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="2677692567" Name="Play_Boss_Go_From_Weak_Phase_Change" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Go_From_Weak_Phase_Change" GUID="{D73F1CBD-BB75-4BEB-A4A6-80E737BB7D76}" Color="2" DurationType="OneShot" DurationMin="2.3217082" DurationMax="2.3217082">
+					<MediaRefs>
+						<MediaRef Id="644405884"/>
 					</MediaRefs>
 					<AuxBusRefs>
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
@@ -1468,7 +1486,7 @@
 				<Event Id="2224259325" Name="Play_Boss_Intro_Animation" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Intro_Animation" GUID="{0B961C40-4BBD-4AD1-AE59-D8CC03535247}" Color="2" DurationType="OneShot" DurationMin="22.462166" DurationMax="22.462166">
 					<MediaRefs>
 						<MediaRef Id="453593207"/>
-						<MediaRef Id="716101964"/>
+						<MediaRef Id="817914585"/>
 					</MediaRefs>
 					<PluginRefs>
 						<ShareSets>
@@ -1521,7 +1539,7 @@
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="3259693490" Name="Play_Campfire_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Campfire_Burning_Loop" GUID="{B842D294-9352-48D3-83D8-35C7724F06F3}" Color="2" MaxAttenuation="2000" DurationType="Infinite">
+				<Event Id="3259693490" Name="Play_Campfire_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Campfire_Burning_Loop" GUID="{B842D294-9352-48D3-83D8-35C7724F06F3}" Color="2" MaxAttenuation="1000" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="927526906"/>
 					</MediaRefs>
@@ -1546,7 +1564,7 @@
 						<MediaRef Id="1000892860"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="1966043283" Name="Play_Enemy_Popcorn_Death" ObjectPath="\Events\Default Work Unit\Audio\SFX\Enemy\Popcorn\Play_Enemy_Popcorn_Death" GUID="{85BDFD62-418B-4491-95FC-05622C98CC20}" Color="2" MaxAttenuation="1600" DurationType="OneShot" DurationMin="0.22554167" DurationMax="0.61820835">
+				<Event Id="1966043283" Name="Play_Enemy_Popcorn_Death" ObjectPath="\Events\Default Work Unit\Audio\SFX\Enemy\Popcorn\Play_Enemy_Popcorn_Death" GUID="{85BDFD62-418B-4491-95FC-05622C98CC20}" Color="2" MaxAttenuation="1600" DurationType="OneShot" DurationMin="0.2760751" DurationMax="0.7567202">
 					<MediaRefs>
 						<MediaRef Id="16752158"/>
 						<MediaRef Id="339896044"/>
@@ -1734,7 +1752,7 @@
 						<MediaRef Id="722936638"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="1161564153" Name="Play_Player_LevelUp" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_LevelUp" GUID="{D7A270D9-61CC-4BC6-90CF-287E7DAE1948}" Color="2" DurationType="OneShot" DurationMin="5.67697" DurationMax="5.67697">
+				<Event Id="1161564153" Name="Play_Player_LevelUp" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_LevelUp" GUID="{D7A270D9-61CC-4BC6-90CF-287E7DAE1948}" Color="2" DurationType="OneShot" DurationMin="6.27697" DurationMax="6.27697">
 					<MediaRefs>
 						<MediaRef Id="611567304"/>
 					</MediaRefs>
@@ -1796,7 +1814,7 @@
 						<MediaRef Id="491416357"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="679959529" Name="Play_Torch_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Torch_Burning_Loop" GUID="{2B2138A3-B481-4AF0-8A43-902FC360F035}" Color="2" MaxAttenuation="2000" DurationType="Infinite">
+				<Event Id="679959529" Name="Play_Torch_Burning_Loop" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Torch_Burning_Loop" GUID="{2B2138A3-B481-4AF0-8A43-902FC360F035}" Color="2" MaxAttenuation="1000" DurationType="Infinite">
 					<MediaRefs>
 						<MediaRef Id="927526906"/>
 					</MediaRefs>
@@ -1838,6 +1856,7 @@
 				</Event>
 				<Event Id="118758400" Name="Set_Music_To_Boss_Fight" ObjectPath="\Events\Default Work Unit\Audio\Music\Set_Music_To_Boss_Fight" GUID="{C642B624-8B50-41A2-AD74-BA4CDDEA5AC4}" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
 					<ActionSetState>
+						<ActionSetStateEntry GroupId="85412153" Id="545371365" Name="Low" ObjectPath="\States\Default Work Unit\Ambience\Low" GUID="{F4BDEBCB-9838-4068-939B-B8478C49D213}"/>
 						<ActionSetStateEntry GroupId="1021618141" Id="1560169506" Name="Boss" ObjectPath="\States\Default Work Unit\MusicState\Boss" GUID="{55F458D8-CE6A-4445-A999-E4A749DD4646}" Color="10"/>
 					</ActionSetState>
 				</Event>
@@ -1946,6 +1965,13 @@
 				<Event Id="2643068714" Name="Stop_Player_Dash" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Combat\Stop_Player_Dash" GUID="{914EE7F8-D5FD-46D2-8694-AA7117C8DFD7}" Color="2" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 			</Events>
 			<StateGroups>
+				<StateGroup Id="85412153" Name="Ambience" ObjectPath="\States\Default Work Unit\Ambience" GUID="{C57DF145-50BE-41EE-A4F8-E659541D9414}">
+					<States>
+						<State Id="545371365" Name="Low" ObjectPath="\States\Default Work Unit\Ambience\Low" GUID="{F4BDEBCB-9838-4068-939B-B8478C49D213}"/>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\Ambience\None" GUID="{E4329FDA-81BC-47A3-B29A-48018B4711F3}"/>
+						<State Id="1160234136" Name="Normal" ObjectPath="\States\Default Work Unit\Ambience\Normal" GUID="{7E391722-1B07-4498-B61D-C9766CC928E8}"/>
+					</States>
+				</StateGroup>
 				<StateGroup Id="1021618141" Name="MusicState" ObjectPath="\States\Default Work Unit\MusicState" GUID="{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}" Color="10">
 					<States>
 						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\MusicState\None" GUID="{199A87F7-ED8A-4ECC-A386-6955F72BBACB}" Color="10"/>
@@ -2007,5 +2033,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{8FB41A1F-92D8-51B9-7907-E31373586616}</FileHash>
+	<FileHash>{5A322FC0-125E-6DDB-38E7-BC96BE5B03CD}</FileHash>
 </SoundBanksInfo>

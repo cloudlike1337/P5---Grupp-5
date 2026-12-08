@@ -22,6 +22,7 @@ namespace AK
         static const AkUniqueID PLAY_BOSS_AOE_WARNING = 4219410224U;
         static const AkUniqueID PLAY_BOSS_CHANGE_PHASE = 1268859200U;
         static const AkUniqueID PLAY_BOSS_DEATH = 3695176782U;
+        static const AkUniqueID PLAY_BOSS_GO_FROM_WEAK_PHASE_CHANGE = 2677692567U;
         static const AkUniqueID PLAY_BOSS_GOFROMWEAK = 2584104022U;
         static const AkUniqueID PLAY_BOSS_GOTOWEAK = 2763303885U;
         static const AkUniqueID PLAY_BOSS_IDLE_LOOP = 2970262295U;
@@ -83,6 +84,18 @@ namespace AK
 
     namespace STATES
     {
+        namespace AMBIENCE
+        {
+            static const AkUniqueID GROUP = 85412153U;
+
+            namespace STATE
+            {
+                static const AkUniqueID LOW = 545371365U;
+                static const AkUniqueID NONE = 748895195U;
+                static const AkUniqueID NORMAL = 1160234136U;
+            } // namespace STATE
+        } // namespace AMBIENCE
+
         namespace COMBATSTATE
         {
             static const AkUniqueID GROUP = 1071758680U;

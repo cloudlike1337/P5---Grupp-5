@@ -42,6 +42,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	2447562338	Play_Barrel_Break			\Default Work Unit\Audio\SFX\Environment\Play_Barrel_Break	
 	2584104022	Play_Boss_GoFromWeak			\Default Work Unit\Audio\SFX\Boss\Play_Boss_GoFromWeak	
 	2643068714	Stop_Player_Dash			\Default Work Unit\Audio\SFX\Player\Combat\Stop_Player_Dash	
+	2677692567	Play_Boss_Go_From_Weak_Phase_Change			\Default Work Unit\Audio\SFX\Boss\Play_Boss_Go_From_Weak_Phase_Change	
 	2763303885	Play_Boss_GoToWeak			\Default Work Unit\Audio\SFX\Boss\Play_Boss_GoToWeak	
 	2875652371	Play_Checkpoint_Reached			\Default Work Unit\Audio\SFX\UI\Play_Checkpoint_Reached	
 	2970262295	Play_Boss_Idle_Loop			\Default Work Unit\Audio\SFX\Boss\Play_Boss_Idle_Loop	
@@ -213,7 +214,6 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	707042199	SFX_Walls_Lowering	.cache\8D\{8DA9EE0D-E185-61B7-A6B2-5C3433FB8C2D}.wem		\Containers\Default Work Unit\Audio\SFX\Environment\SFX_Walls_Lowering\SFX_Walls_Lowering		40275
 	711413363	Enemy_Ranged_Death03	.cache\72\{72803426-93E7-16EF-6C8C-74A66430FE32}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Ranged\SFX_Ranged_Enemy_Death\Enemy_Ranged_Death03		11239
 	712123991	sfx_spotsound_swamp_04	.cache\B0\{B0A9FF00-3B6D-22FC-B2DE-C075B3872EC3}.wem		\Containers\Default Work Unit\Audio\SFX\Ambience\Ambience_Level_1\SpotSounds_Swamp\sfx_spotsound_swamp_04		32620
-	716101964	TGA_3_Intro_Cutscene(1)	.cache\F1\{F10CAD50-423B-958E-E559-9D5BCD9BF026}.wem		\Containers\Default Work Unit\Audio\SFX\TGA_3_Intro_Cutscene(1)		271729
 	719679212	SFX_Dialogue_Box_Appears	.cache\81\{81BE847E-DDA9-8C01-2194-2D1BF26C33E6}.wem		\Containers\Default Work Unit\Audio\SFX\UI\SFX_Dialogue_Box_Appears		2531
 	722936638	SFX_Player_Pickup_Heal_Fruit	.cache\7D\{7D705C2A-9AB4-3ABA-C56D-35F7CC27481B}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Pickup_Heal_Fruit		2872
 	729662168	sfx_player_cleave_ability_01	.cache\34\{348043F2-B46A-6121-8C3A-B58523DB6131}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Cleave_Ability\sfx_player_cleave_ability_01		10749
@@ -227,6 +227,7 @@ In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
 	793808890	Enemy_Ranged_Walk_04	.cache\63\{6355BA9B-B3C8-0561-A865-FC2371E0DC01}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Ranged\SFX_Ranged_Enemy_Footstep\Enemy_Ranged_Walk_04		10651
 	798936612	Perc_Combat	.cache\4A\{4AC4E431-4776-DC50-5E3E-DD94DD3FCABB}.wem		\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Perc_Combat		1005967
 	817286456	Boss_AOE_Attack_Cast03	.cache\4E\{4EE83491-6C48-A78B-744A-881898851D6D}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Boss\SFX_Boss_AOE_Attack_Cast\Boss_AOE_Attack_Cast03		45065
+	817914585	TGA_3_Intro_Cutscene(1)	.cache\D4\{D47B9A58-FF20-4DBB-A545-F536F10D1A72}.wem		\Containers\Default Work Unit\Audio\SFX\TGA_3_Intro_Cutscene(1)		261495
 	820046013	Popcorn_Death_01	.cache\42\{420CB5DF-421A-0ED5-B215-8402AFCDD1E5}.wem		\Containers\Default Work Unit\Audio\SFX\Enemy\Popcorn\SFX_Popcorn_Death\Popcorn_Death_01		11876
 	830268901	sfx_player_melee_attack_05	.cache\0E\{0E7B8D51-3A9B-3761-A598-D14A55936C49}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Melee_Attack\sfx_player_melee_attack_05		4113
 	831047972	sfx_player_heal_02	.cache\FA\{FA7B087B-935E-74E8-9C31-68352AE151C0}.wem		\Containers\Default Work Unit\Audio\SFX\Player\Combat\SFX_Player_Heal\sfx_player_heal_02		19688

@@ -22,6 +22,13 @@
 														</Reference>
 													</ReferenceList>
 												</Action>
+												<Action Name="" ID="{5A802F4C-5AA9-4973-967F-9303F55EA00D}" ShortID="507898422">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Boss_GoFromWeak01" ID="{7734BB62-9217-48DC-97EE-46ED57AB35FB}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
 											</ChildrenList>
 										</Event>
 										<Event Name="Play_Boss_Spawning_Popcorn" ID="{4F653F19-142D-41BB-8617-0E7F7BFFD026}">
@@ -223,6 +230,17 @@
 													<ReferenceList>
 														<Reference Name="Target">
 															<ObjectRef Name="TGA_3_Intro_Cutscene(1)" ID="{FFFD08C6-2A29-4F61-9A48-51760CAFA1C1}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
+										<Event Name="Play_Boss_Go_From_Weak_Phase_Change" ID="{D73F1CBD-BB75-4BEB-A4A6-80E737BB7D76}">
+											<ChildrenList>
+												<Action Name="" ID="{E1C13D12-DE8A-488D-95C6-C9C3EA901849}" ShortID="833122441">
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="Boss_GoFromWeak01" ID="{7734BB62-9217-48DC-97EE-46ED57AB35FB}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 														</Reference>
 													</ReferenceList>
 												</Action>
