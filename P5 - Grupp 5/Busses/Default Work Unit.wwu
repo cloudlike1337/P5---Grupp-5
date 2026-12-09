@@ -257,86 +257,6 @@
 											</Reference>
 										</ReferenceList>
 									</RTPC>
-									<RTPC Name="" ID="{600678DA-841F-4103-A854-CBF1CCFF1A04}" ShortID="643369674">
-										<PropertyList>
-											<Property Name="PropertyName" Type="string" Value="BusVolume"/>
-										</PropertyList>
-										<ReferenceList>
-											<Reference Name="ControlInput">
-												<ObjectRef Name="RTPC_Music_Ducking" ID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
-											</Reference>
-											<Reference Name="Curve">
-												<Custom>
-													<Curve Name="" ID="{8386E03B-249E-4DD8-9778-1FF2A308C459}">
-														<PropertyList>
-															<Property Name="Flags" Type="int32" Value="3"/>
-														</PropertyList>
-														<PointList>
-															<Point>
-																<XPos>-48</XPos>
-																<YPos>0</YPos>
-																<Flags>5</Flags>
-															</Point>
-															<Point>
-																<XPos>-39.70029</XPos>
-																<YPos>-0.05385</YPos>
-																<Flags>0</Flags>
-																<SegmentShape>Exp2</SegmentShape>
-															</Point>
-															<Point>
-																<XPos>-19.7809798270893</XPos>
-																<YPos>-3.59546353648906</YPos>
-																<Flags>0</Flags>
-																<SegmentShape>Log2</SegmentShape>
-															</Point>
-															<Point>
-																<XPos>0</XPos>
-																<YPos>-200</YPos>
-																<Flags>37</Flags>
-															</Point>
-														</PointList>
-													</Curve>
-												</Custom>
-											</Reference>
-										</ReferenceList>
-									</RTPC>
-									<RTPC Name="" ID="{40F0196A-E226-493E-BFE2-C87E83A0F25C}" ShortID="471289809">
-										<PropertyList>
-											<Property Name="PropertyName" Type="string" Value="Lowpass"/>
-										</PropertyList>
-										<ReferenceList>
-											<Reference Name="ControlInput">
-												<ObjectRef Name="RTPC_Music_Ducking" ID="{C5FEDC7D-A67E-49C0-B303-702DF083C385}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
-											</Reference>
-											<Reference Name="Curve">
-												<Custom>
-													<Curve Name="" ID="{D3F88412-AF0D-4A22-BFAC-BBDB6C8DB5B6}">
-														<PropertyList>
-															<Property Name="Flags" Type="int32" Value="65537"/>
-														</PropertyList>
-														<PointList>
-															<Point>
-																<XPos>-48</XPos>
-																<YPos>0</YPos>
-																<Flags>5</Flags>
-															</Point>
-															<Point>
-																<XPos>-29.93258</XPos>
-																<YPos>0</YPos>
-																<Flags>0</Flags>
-																<SegmentShape>SCurve</SegmentShape>
-															</Point>
-															<Point>
-																<XPos>0</XPos>
-																<YPos>69</YPos>
-																<Flags>37</Flags>
-															</Point>
-														</PointList>
-													</Curve>
-												</Custom>
-											</Reference>
-										</ReferenceList>
-									</RTPC>
 									<RTPC Name="" ID="{C6B94713-DDB7-4753-B490-7042F7BABB3A}" ShortID="992424213">
 										<PropertyList>
 											<Property Name="PropertyName" Type="string" Value="BusVolume"/>
@@ -357,42 +277,6 @@
 																<YPos>-0.15106</YPos>
 																<Flags>5</Flags>
 																<SegmentShape>Log1</SegmentShape>
-															</Point>
-															<Point>
-																<XPos>0</XPos>
-																<YPos>-200</YPos>
-																<Flags>37</Flags>
-															</Point>
-														</PointList>
-													</Curve>
-												</Custom>
-											</Reference>
-										</ReferenceList>
-									</RTPC>
-									<RTPC Name="" ID="{C0D656B7-E908-44A0-8911-0D395360F7BE}" ShortID="598670665">
-										<PropertyList>
-											<Property Name="PropertyName" Type="string" Value="BusVolume"/>
-										</PropertyList>
-										<ReferenceList>
-											<Reference Name="ControlInput">
-												<ObjectRef Name="RTPC_Boss_Music_Duck" ID="{51AE3E97-E64C-4171-AB28-4A3456FFBD9A}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
-											</Reference>
-											<Reference Name="Curve">
-												<Custom>
-													<Curve Name="" ID="{19EBEB90-0E17-4C39-AE3A-15BC3704EB1B}">
-														<PropertyList>
-															<Property Name="Flags" Type="int32" Value="3"/>
-														</PropertyList>
-														<PointList>
-															<Point>
-																<XPos>-48</XPos>
-																<YPos>0.03904</YPos>
-																<Flags>5</Flags>
-															</Point>
-															<Point>
-																<XPos>-47.49285</XPos>
-																<YPos>-200</YPos>
-																<Flags>0</Flags>
 															</Point>
 															<Point>
 																<XPos>0</XPos>
@@ -614,43 +498,6 @@
 															<Point>
 																<XPos>100</XPos>
 																<YPos>0</YPos>
-																<Flags>37</Flags>
-															</Point>
-														</PointList>
-													</Curve>
-												</Custom>
-											</Reference>
-										</ReferenceList>
-									</RTPC>
-									<RTPC Name="" ID="{E3D954D2-77DC-4D9B-B2FE-D8E2B3A9E779}" ShortID="797230584">
-										<PropertyList>
-											<Property Name="PropertyName" Type="string" Value="BusVolume"/>
-										</PropertyList>
-										<ReferenceList>
-											<Reference Name="ControlInput">
-												<ObjectRef Name="RTPC_AMB_Ducking" ID="{9ABC8413-022B-473D-9CDA-49DB664CA77F}" WorkUnitID="{0850BDF9-7D5F-481A-8A9E-1650E171BC1D}"/>
-											</Reference>
-											<Reference Name="Curve">
-												<Custom>
-													<Curve Name="" ID="{FC702267-76A7-4CAE-BE39-3BA1051751A1}">
-														<PropertyList>
-															<Property Name="Flags" Type="int32" Value="3"/>
-														</PropertyList>
-														<PointList>
-															<Point>
-																<XPos>-48</XPos>
-																<YPos>0</YPos>
-																<Flags>5</Flags>
-															</Point>
-															<Point>
-																<XPos>-39.9769452449568</XPos>
-																<YPos>0</YPos>
-																<Flags>0</Flags>
-																<SegmentShape>Log1</SegmentShape>
-															</Point>
-															<Point>
-																<XPos>0</XPos>
-																<YPos>-2.58033</YPos>
 																<Flags>37</Flags>
 															</Point>
 														</PointList>

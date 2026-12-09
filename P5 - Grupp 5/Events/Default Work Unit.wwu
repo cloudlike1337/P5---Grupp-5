@@ -271,6 +271,9 @@
 										<Event Name="Play_Boss_Go_From_Weak_Phase_Change" ID="{D73F1CBD-BB75-4BEB-A4A6-80E737BB7D76}">
 											<ChildrenList>
 												<Action Name="" ID="{E1C13D12-DE8A-488D-95C6-C9C3EA901849}" ShortID="833122441">
+													<PropertyList>
+														<Property Name="Delay" Type="Real64" Value="2"/>
+													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Target">
 															<ObjectRef Name="Boss_GoFromWeak01" ID="{7734BB62-9217-48DC-97EE-46ED57AB35FB}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
@@ -451,6 +454,16 @@
 									<ChildrenList>
 										<Event Name="Play_Walls_Rising" ID="{437692EF-21BF-4BC0-9F9C-EF8954049028}">
 											<ChildrenList>
+												<Action Name="" ID="{18DB5651-A248-4950-A0F5-1E8ED3FB944A}" ShortID="346532371">
+													<PropertyList>
+														<Property Name="ActionType" Type="int16" Value="7"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Summoner_Surface" ID="{89887965-6A50-43BA-8FDB-DF212472797D}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
 												<Action Name="" ID="{5A38B7DE-BC9F-4328-8457-2C4E8D99FA48}" ShortID="934456034">
 													<PropertyList>
 														<Property Name="ActionType" Type="int16" Value="35"/>
@@ -545,7 +558,20 @@
 												</Action>
 											</ChildrenList>
 										</Event>
-										<Event Name="Play_Walls_Rising_Completed" ID="{9053BBC7-A103-4199-8106-98052C0CC072}"/>
+										<Event Name="Play_Walls_Rising_Completed" ID="{9053BBC7-A103-4199-8106-98052C0CC072}">
+											<ChildrenList>
+												<Action Name="" ID="{6C34A614-70B4-4C09-9739-07094FDEA618}" ShortID="843179091">
+													<PropertyList>
+														<Property Name="ActionType" Type="int16" Value="9"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Target">
+															<ObjectRef Name="SFX_Summoner_Surface" ID="{89887965-6A50-43BA-8FDB-DF212472797D}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+														</Reference>
+													</ReferenceList>
+												</Action>
+											</ChildrenList>
+										</Event>
 									</ChildrenList>
 								</Folder>
 								<Folder Name="Player" ID="{8B8E7B68-9E4B-4EE0-A5EF-18D9D5C39DEC}" ShortID="642725384">
