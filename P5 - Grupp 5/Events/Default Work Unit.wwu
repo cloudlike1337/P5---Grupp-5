@@ -457,6 +457,7 @@
 												<Action Name="" ID="{18DB5651-A248-4950-A0F5-1E8ED3FB944A}" ShortID="346532371">
 													<PropertyList>
 														<Property Name="ActionType" Type="int16" Value="7"/>
+														<Property Name="Scope" Type="int16" Value="1"/>
 													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Target">
@@ -563,6 +564,7 @@
 												<Action Name="" ID="{6C34A614-70B4-4C09-9739-07094FDEA618}" ShortID="843179091">
 													<PropertyList>
 														<Property Name="ActionType" Type="int16" Value="9"/>
+														<Property Name="Scope" Type="int16" Value="1"/>
 													</PropertyList>
 													<ReferenceList>
 														<Reference Name="Target">

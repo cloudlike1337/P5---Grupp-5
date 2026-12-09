@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{52022417-6681-D705-A750-C2C0BCD04928}",
+    "Hash": "{AE71D974-E6C3-F27D-D272-930259D15869}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -568,13 +568,22 @@
       "CachePath": "89/{8982385E-6233-21FE-D96C-C7AC3A505A77}.wem"
      },
      {
+      "Id": "322189141",
+      "Language": "SFX",
+      "Streaming": "true",
+      "Location": "Loose",
+      "ShortName": "music_main_menu.wav",
+      "Path": "Media/322189141.wem",
+      "CachePath": "28/{28CD3C93-FBF0-F1F7-0E13-9D27DD63AE4B}.wem"
+     },
+     {
       "Id": "325589091",
       "Language": "SFX",
       "Streaming": "true",
       "Location": "Loose",
       "ShortName": "music_intro_cutscene.wav",
       "Path": "Media/325589091.wem",
-      "CachePath": "93/{933B1C3C-A816-E7DD-4C43-15EFFFF58196}.wem"
+      "CachePath": "E6/{E64D2C03-117D-E422-039A-8A2BA21AD301}.wem"
      },
      {
       "Id": "327692223",
@@ -870,15 +879,6 @@
       "Location": "Memory",
       "ShortName": "sfx_player_dash_loop.wav",
       "CachePath": "B7/{B7DA809D-0BF8-F171-B7EF-EC96FB6C20EE}.wem"
-     },
-     {
-      "Id": "513308098",
-      "Language": "SFX",
-      "Streaming": "true",
-      "Location": "Loose",
-      "ShortName": "music_min_menu.wav",
-      "Path": "Media/513308098.wem",
-      "CachePath": "41/{418C1038-5DDE-30DC-8C55-E98E00091866}.wem"
      },
      {
       "Id": "518234363",
@@ -1347,7 +1347,7 @@
       "Location": "Loose",
       "ShortName": "music_intro_cutscene_transition.wav",
       "Path": "Media/729140597.wem",
-      "CachePath": "A2/{A2616AB5-DA16-51C8-350C-A52E8C1AF644}.wem"
+      "CachePath": "27/{27D5E922-7B1E-5F17-9AED-09F6FD11046C}.wem"
      },
      {
       "Id": "729662168",
@@ -2897,7 +2897,7 @@
               },
               "MediaRefs": [
                {
-                "Id": "513308098"
+                "Id": "322189141"
                }
               ]
              }
@@ -3076,8 +3076,8 @@
       "GUID": "{D73F1CBD-BB75-4BEB-A4A6-80E737BB7D76}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "2.3217082",
-      "DurationMax": "2.3217082",
+      "DurationMin": "4.321708",
+      "DurationMax": "4.321708",
       "MediaRefs": [
        {
         "Id": "644405884"
@@ -4917,6 +4917,6 @@
     ]
    }
   ],
-  "FileHash": "{1F286643-8C12-8FE7-8A34-58760C8595B6}"
+  "FileHash": "{F5C030BF-51BC-914A-A6D0-B9859518886D}"
  }
 }

@@ -21,12 +21,9 @@ State	ID	Name	State Group			Notes
 
 Game Parameter	ID	Name			Wwise Object Path	Notes
 	509499584	AMB_Volume			\Default Work Unit\Volume_Parameters\AMB_Volume	
-	534515532	RTPC_Music_Ducking			\Default Work Unit\Sidechain_Parameters\RTPC_Music_Ducking	
 	1006694123	Music_Volume			\Default Work Unit\Volume_Parameters\Music_Volume	
-	1520141025	RTPC_AMB_Ducking			\Default Work Unit\Sidechain_Parameters\RTPC_AMB_Ducking	
 	1564184899	SFX_Volume			\Default Work Unit\Volume_Parameters\SFX_Volume	
 	1849387387	RTPC_Player_Death_Ducking			\Default Work Unit\Sidechain_Parameters\RTPC_Player_Death_Ducking	
-	3238402480	RTPC_Boss_Music_Duck			\Default Work Unit\Sidechain_Parameters\RTPC_Boss_Music_Duck	
 	4179668880	Master_Volume			\Default Work Unit\Volume_Parameters\Master_Volume	
 
 Audio Bus	ID	Name			Wwise Object Path	Notes

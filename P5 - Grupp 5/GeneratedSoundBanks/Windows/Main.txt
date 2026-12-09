@@ -307,7 +307,8 @@ Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	
 	277749236	Phrases	.cache\85\{8507892D-300A-6495-8B1A-199D9C782C62}.wem	277749236.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_2\Boss_Phase_2\Phrases	
 	288952151	Lvl1_Synth_Pad_Bass	.cache\0F\{0FE837D5-79EE-594E-13B2-9A87134D24D4}.wem	288952151.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Lvl1_Synth_Pad_Bass	
 	299421971	Komp	.cache\A3\{A3FAF3A6-9E50-13B3-9F4B-ECDF0E6E43DB}.wem	299421971.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_2\Boss_Phase_2\Komp	
-	325589091	Intro_Cutscene	.cache\93\{933B1C3C-A816-E7DD-4C43-15EFFFF58196}.wem	325589091.wem	\Containers\Default Work Unit\Audio\Music\Music_System\MainThemeSwitch\IntroCutscene_Segment\Intro_Cutscene	
+	322189141	music_main_menu	.cache\28\{28CD3C93-FBF0-F1F7-0E13-9D27DD63AE4B}.wem	322189141.wem	\Containers\Default Work Unit\Audio\Music\Music_System\MainThemeSwitch\Main_Menu_Music\MainMenu__Segment\music_main_menu	
+	325589091	Intro_Cutscene	.cache\E6\{E64D2C03-117D-E422-039A-8A2BA21AD301}.wem	325589091.wem	\Containers\Default Work Unit\Audio\Music\Music_System\MainThemeSwitch\IntroCutscene_Segment\Intro_Cutscene	
 	385395353	Lvl1_Bass_Drum 34	.cache\02\{024FDF71-3555-BEBD-D30E-9FE569245D4F}.wem	385395353.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Lvl1_Bass_Drum 34	
 	395798576	Lvl1_Flute_Pad	.cache\DD\{DDF51F09-56F1-8CC9-A963-B6C1BFA39BBF}.wem	395798576.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Lvl1_Flute_Pad	
 	402255390	Ethiopian_Pad	.cache\69\{69CB37C4-EF2B-99DA-98FB-994BBC88B727}.wem	402255390.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Ethiopian_Pad	
@@ -323,7 +324,6 @@ Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	
 	487269058	Violin Horror - Picking	.cache\3E\{3E5546EE-A911-963C-2FA3-C1FD82C2B2F6}.wem	487269058.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Violin Horror - Picking	
 	493590723	Phrases	.cache\33\{33EE790F-F319-84ED-5841-844957635075}.wem	493590723.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_2\Boss_Phase_2\Phrases	
 	496961361	Ethiopian_Pad	.cache\EA\{EA4DAAFE-5D73-8C5C-225F-B162FBBA716D}.wem	496961361.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Ethiopian_Pad	
-	513308098	music_main_menu	.cache\41\{418C1038-5DDE-30DC-8C55-E98E00091866}.wem	513308098.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Main_Menu_Music\MainMenu__Segment\music_main_menu	
 	529358614	Lvl1_Cymbal_Pad	.cache\14\{146DD9BD-A813-71BE-4799-2BCE1A537D8B}.wem	529358614.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Lvl1_Cymbal_Pad	
 	537618569	Cello	.cache\B3\{B3A2C54C-2643-A58A-9444-4A3BB27989F3}.wem	537618569.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_2\Boss_Phase_2\Cello	
 	539508559	Lvl1_DaGamba_Pad	.cache\73\{7355179E-D7BA-03DC-5B54-F35B1771FC7E}.wem	539508559.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_1\Level_1\Lvl1_DaGamba_Pad	
@@ -344,7 +344,7 @@ Streamed Audio	ID	Name	Audio source file	Generated audio file	Wwise Object Path	
 	702160197	Ethiopian_Pad	.cache\05\{05E21416-885F-1778-2CBC-D76139274D59}.wem	702160197.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Ethiopian_Pad	
 	705176322	Bassoon	.cache\54\{54D11629-AD37-EC1C-1164-0C21695C5F1F}.wem	705176322.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_2\Boss_Phase_2\Bassoon	
 	708076404	Violin Phrases	.cache\C6\{C6CB4279-8FC5-6A42-9F82-B7CBC61E17EF}.wem	708076404.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Violin Phrases	
-	729140597	Transition_Segment	.cache\A2\{A2616AB5-DA16-51C8-350C-A52E8C1AF644}.wem	729140597.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Intro_Cutscene_Transition\Transition_Segment	
+	729140597	Transition_Segment	.cache\27\{27D5E922-7B1E-5F17-9AED-09F6FD11046C}.wem	729140597.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Intro_Cutscene_Transition\Transition_Segment	
 	752030728	Horror_Cymbals	.cache\63\{63EB0BDF-2289-84C1-9B8D-EAB6882D4EA5}.wem	752030728.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Horror_Cymbals	
 	752044075	Horror_Switch	.cache\4C\{4C1F806C-2B14-3270-C8EC-34EBCDD1CBFB}.wem	752044075.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Level_2\Level_2\Horror_Switch	
 	784528339	Brass_Swells	.cache\17\{17EEB041-F98F-1EA3-87E1-E20DD13043F2}.wem	784528339.wem	\Containers\Default Work Unit\Audio\Music\Music_System\Boss_Phases\Boss_Phase_3\Boss_Phase_3\Brass_Swells	

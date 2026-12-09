@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{52022417-6681-D705-A750-C2C0BCD04928}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{AE71D974-E6C3-F27D-D272-930259D15869}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -290,10 +290,15 @@
 					<ShortName>sfx_spotsound_swamp_01.wav</ShortName>
 					<CachePath>89/{8982385E-6233-21FE-D96C-C7AC3A505A77}.wem</CachePath>
 				</File>
+				<File Id="322189141" Language="SFX" Streaming="true" Location="Loose">
+					<ShortName>music_main_menu.wav</ShortName>
+					<Path>Media/322189141.wem</Path>
+					<CachePath>28/{28CD3C93-FBF0-F1F7-0E13-9D27DD63AE4B}.wem</CachePath>
+				</File>
 				<File Id="325589091" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>music_intro_cutscene.wav</ShortName>
 					<Path>Media/325589091.wem</Path>
-					<CachePath>93/{933B1C3C-A816-E7DD-4C43-15EFFFF58196}.wem</CachePath>
+					<CachePath>E6/{E64D2C03-117D-E422-039A-8A2BA21AD301}.wem</CachePath>
 				</File>
 				<File Id="327692223" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_Attack_01.wav</ShortName>
@@ -449,11 +454,6 @@
 				<File Id="509703292" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_dash_loop.wav</ShortName>
 					<CachePath>B7/{B7DA809D-0BF8-F171-B7EF-EC96FB6C20EE}.wem</CachePath>
-				</File>
-				<File Id="513308098" Language="SFX" Streaming="true" Location="Loose">
-					<ShortName>music_min_menu.wav</ShortName>
-					<Path>Media/513308098.wem</Path>
-					<CachePath>41/{418C1038-5DDE-30DC-8C55-E98E00091866}.wem</CachePath>
 				</File>
 				<File Id="518234363" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>Popcorn_WalkV2_01.wav</ShortName>
@@ -698,7 +698,7 @@
 				<File Id="729140597" Language="SFX" Streaming="true" Location="Loose">
 					<ShortName>music_intro_cutscene_transition.wav</ShortName>
 					<Path>Media/729140597.wem</Path>
-					<CachePath>A2/{A2616AB5-DA16-51C8-350C-A52E8C1AF644}.wem</CachePath>
+					<CachePath>27/{27D5E922-7B1E-5F17-9AED-09F6FD11046C}.wem</CachePath>
 				</File>
 				<File Id="729662168" Language="SFX" Streaming="false" Location="Memory">
 					<ShortName>sfx_player_cleave_ability_01.wav</ShortName>
@@ -1383,7 +1383,7 @@
 												<SwitchContainer>
 													<SwitchValue GroupType="Switch" GroupId="255720269" Id="3604647259" GUID="{82B439CF-CD04-4AED-99DF-C8C79947E1B6}" Color="10"/>
 													<MediaRefs>
-														<MediaRef Id="513308098"/>
+														<MediaRef Id="322189141"/>
 													</MediaRefs>
 												</SwitchContainer>
 											</Children>
@@ -1437,7 +1437,7 @@
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="2677692567" Name="Play_Boss_Go_From_Weak_Phase_Change" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Go_From_Weak_Phase_Change" GUID="{D73F1CBD-BB75-4BEB-A4A6-80E737BB7D76}" Color="2" DurationType="OneShot" DurationMin="2.3217082" DurationMax="2.3217082">
+				<Event Id="2677692567" Name="Play_Boss_Go_From_Weak_Phase_Change" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Go_From_Weak_Phase_Change" GUID="{D73F1CBD-BB75-4BEB-A4A6-80E737BB7D76}" Color="2" DurationType="OneShot" DurationMin="4.321708" DurationMax="4.321708">
 					<MediaRefs>
 						<MediaRef Id="644405884"/>
 					</MediaRefs>
@@ -2017,5 +2017,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{6DA2946D-D4C2-E28C-C2BD-898218F0371E}</FileHash>
+	<FileHash>{95B0679C-FBFE-ACA5-7E7B-C5F8D46D7DBD}</FileHash>
 </SoundBanksInfo>
