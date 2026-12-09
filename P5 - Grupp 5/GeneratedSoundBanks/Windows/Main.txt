@@ -102,6 +102,7 @@ State	ID	Name	State Group			Notes
 	319258907	Paused	GameState			
 	748895195	None	GameState			
 	1365518790	Unpaused	GameState			
+	3604647259	MainMenu	GameState			
 
 Trigger	ID	Name			Wwise Object Path	Notes
 	1138576356	Stinger_Walls_Rising			\Default Work Unit\Stinger_Walls_Rising	

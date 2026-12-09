@@ -76,6 +76,10 @@
 										<CustomState Name="" ID="{F8C44CDF-938F-4D45-8134-3AAEA1E90947}" ShortID="359272816"/>
 									</CustomState>
 									<CustomState>
+										<StateRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+										<CustomState Name="" ID="{5B14C324-1789-4E56-A9A6-BA3460F5242C}" ShortID="748343393"/>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
 										<CustomState Name="" ID="{EAB05BFD-98FF-4706-80D1-7B11AEFEB2EC}" ShortID="577082976">
 											<PropertyList>
@@ -103,6 +107,10 @@
 												<CustomState>
 													<StateRef Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
 													<CustomState Name="" ID="{A422392F-57B7-4967-9C20-187DC7A26546}" ShortID="332978233"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+													<CustomState Name="" ID="{EA9520B4-F189-422D-9062-01488F8A6F0D}" ShortID="1063082292"/>
 												</CustomState>
 												<CustomState>
 													<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
@@ -169,6 +177,10 @@
 										<CustomState Name="" ID="{AC392C74-2579-4185-A53F-88D9B2DE7493}" ShortID="384622532"/>
 									</CustomState>
 									<CustomState>
+										<StateRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+										<CustomState Name="" ID="{A909BC79-AFBF-4E9F-A1CB-31B0DDE44C5B}" ShortID="766401102"/>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
 										<CustomState Name="" ID="{CCF47B1F-5F81-4B5D-BD38-AD7DE3AA6376}" ShortID="491235461">
 											<PropertyList>
@@ -196,6 +208,10 @@
 												<CustomState>
 													<StateRef Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
 													<CustomState Name="" ID="{1F3E0E95-AAB7-4903-86C2-27C1A3C21E77}" ShortID="273812019"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+													<CustomState Name="" ID="{95CDE1FA-B133-45AD-A546-2947F4001FB5}" ShortID="411046330"/>
 												</CustomState>
 												<CustomState>
 													<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
@@ -426,6 +442,10 @@
 										<CustomState Name="" ID="{C5D8F324-6AE8-4F6A-ACD6-5F1920FB3E0F}" ShortID="665768531"/>
 									</CustomState>
 									<CustomState>
+										<StateRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+										<CustomState Name="" ID="{1702924D-B2BA-4259-9EBE-27D97FFAB0E1}" ShortID="39665252"/>
+									</CustomState>
+									<CustomState>
 										<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
 										<CustomState Name="" ID="{4F9C591F-9896-4E22-B4F7-2228960AE220}" ShortID="478707391"/>
 									</CustomState>
@@ -448,6 +468,10 @@
 												<CustomState>
 													<StateRef Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
 													<CustomState Name="" ID="{E72A6C37-4ECE-41B3-80E9-691C1F79C821}" ShortID="448800099"/>
+												</CustomState>
+												<CustomState>
+													<StateRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+													<CustomState Name="" ID="{22ED2996-85EE-4FD4-BD88-A9D4265AC9D1}" ShortID="329050012"/>
 												</CustomState>
 												<CustomState>
 													<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
@@ -537,34 +561,18 @@
 							<StateInfo>
 								<StateGroupList>
 									<StateGroupInfo>
-										<StateGroupRef Name="Ambience" ID="{C57DF145-50BE-41EE-A4F8-E659541D9414}"/>
-										<StateGroupInfo Name="" ID="{04658981-A75E-423E-9644-B28968927216}" ShortID="534507720"/>
-									</StateGroupInfo>
-									<StateGroupInfo>
 										<StateGroupRef Name="GameState" ID="{3B8D3FCA-A7A0-448A-B851-E251D3B31071}"/>
 										<StateGroupInfo Name="" ID="{2F26F38C-1585-4B68-9DF4-484E533AC6F3}" ShortID="80156131"/>
 									</StateGroupInfo>
 								</StateGroupList>
 								<CustomStateList>
 									<CustomState>
-										<StateRef Name="Low" ID="{F4BDEBCB-9838-4068-939B-B8478C49D213}"/>
-										<CustomState Name="" ID="{C02D8D0C-0C7A-40D4-BE5B-FC8C7221BC9E}" ShortID="110901355">
-											<PropertyList>
-												<Property Name="Volume" Type="Real64" Value="-12"/>
-											</PropertyList>
-										</CustomState>
-									</CustomState>
-									<CustomState>
 										<StateRef Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
 										<CustomState Name="" ID="{9CF95DB3-C575-497A-8E10-7F674E5CF156}" ShortID="580717132"/>
 									</CustomState>
 									<CustomState>
-										<StateRef Name="Normal" ID="{7E391722-1B07-4498-B61D-C9766CC928E8}"/>
-										<CustomState Name="" ID="{14C46DC1-4348-4316-AF73-0DCA40F113D5}" ShortID="867157020"/>
-									</CustomState>
-									<CustomState>
-										<StateRef Name="None" ID="{E4329FDA-81BC-47A3-B29A-48018B4711F3}"/>
-										<CustomState Name="" ID="{E2AC80C9-168D-4D36-9298-3CC888CF3556}" ShortID="214328107"/>
+										<StateRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+										<CustomState Name="" ID="{069EB3A0-9C02-42FB-9AC3-A3E6E66A61EB}" ShortID="921343883"/>
 									</CustomState>
 									<CustomState>
 										<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
@@ -668,6 +676,10 @@
 								<CustomState Name="" ID="{FECF6088-B3B7-4897-85AD-79A3E0BD306F}" ShortID="762230141"/>
 							</CustomState>
 							<CustomState>
+								<StateRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+								<CustomState Name="" ID="{F3B156B2-2A0B-4C3D-AC3E-BA65B719A1AC}" ShortID="342320412"/>
+							</CustomState>
+							<CustomState>
 								<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
 								<CustomState Name="" ID="{72333425-3ED7-47F3-8EE0-34235E54AC0A}" ShortID="165197365"/>
 							</CustomState>
@@ -690,6 +702,10 @@
 										<CustomState>
 											<StateRef Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
 											<CustomState Name="" ID="{89799C85-6985-493D-8C61-08B94D70E505}" ShortID="281637667"/>
+										</CustomState>
+										<CustomState>
+											<StateRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+											<CustomState Name="" ID="{E28CE6A0-6850-4739-AAB2-405BEBA78366}" ShortID="448563611"/>
 										</CustomState>
 										<CustomState>
 											<StateRef Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>

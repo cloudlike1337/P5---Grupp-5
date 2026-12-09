@@ -84,18 +84,6 @@ namespace AK
 
     namespace STATES
     {
-        namespace AMBIENCE
-        {
-            static const AkUniqueID GROUP = 85412153U;
-
-            namespace STATE
-            {
-                static const AkUniqueID LOW = 545371365U;
-                static const AkUniqueID NONE = 748895195U;
-                static const AkUniqueID NORMAL = 1160234136U;
-            } // namespace STATE
-        } // namespace AMBIENCE
-
         namespace COMBATSTATE
         {
             static const AkUniqueID GROUP = 1071758680U;
@@ -114,6 +102,7 @@ namespace AK
 
             namespace STATE
             {
+                static const AkUniqueID MAINMENU = 3604647259U;
                 static const AkUniqueID NONE = 748895195U;
                 static const AkUniqueID PAUSED = 319258907U;
                 static const AkUniqueID UNPAUSED = 1365518790U;

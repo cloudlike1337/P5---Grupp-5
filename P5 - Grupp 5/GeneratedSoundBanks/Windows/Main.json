@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{90175D80-1033-2721-0553-D991440EF888}",
+    "Hash": "{A1D4D441-3C39-702B-7677-DAA0F2A3B6E2}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -2972,6 +2972,7 @@
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Environment\\Play_Barrel_Break",
       "GUID": "{97D7926E-0EE0-4814-B27F-58AF0E4CBE59}",
       "Color": "2",
+      "MaxAttenuation": "2000",
       "DurationType": "OneShot",
       "DurationMin": "2.4383416",
       "DurationMax": "2.7369463",
@@ -3041,22 +3042,8 @@
       "GUID": "{67F0AA2E-2D60-47E8-96D6-53BC3D44E5F4}",
       "Color": "2",
       "DurationType": "OneShot",
-      "DurationMin": "2.3217082",
-      "DurationMax": "2.3217082",
-      "MediaRefs": [
-       {
-        "Id": "644405884"
-       }
-      ],
-      "AuxBusRefs": [
-       {
-        "Id": "1416253857",
-        "Name": "Boss_Reverb",
-        "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Boss_Reverb",
-        "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
-        "Color": "4"
-       }
-      ]
+      "DurationMin": "0",
+      "DurationMax": "0"
      },
      {
       "Id": "3695176782",
@@ -3079,15 +3066,6 @@
         "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Boss_Reverb",
         "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
         "Color": "4"
-       }
-      ],
-      "ActionSetState": [
-       {
-        "GroupId": "85412153",
-        "Id": "1160234136",
-        "Name": "Normal",
-        "ObjectPath": "\\States\\Default Work Unit\\Ambience\\Normal",
-        "GUID": "{7E391722-1B07-4498-B61D-C9766CC928E8}"
        }
       ]
      },
@@ -4307,13 +4285,6 @@
       "DurationMax": "0",
       "ActionSetState": [
        {
-        "GroupId": "85412153",
-        "Id": "545371365",
-        "Name": "Low",
-        "ObjectPath": "\\States\\Default Work Unit\\Ambience\\Low",
-        "GUID": "{F4BDEBCB-9838-4068-939B-B8478C49D213}"
-       },
-       {
         "GroupId": "1021618141",
         "Id": "1560169506",
         "Name": "Boss",
@@ -4652,32 +4623,6 @@
     ],
     "StateGroups": [
      {
-      "Id": "85412153",
-      "Name": "Ambience",
-      "ObjectPath": "\\States\\Default Work Unit\\Ambience",
-      "GUID": "{C57DF145-50BE-41EE-A4F8-E659541D9414}",
-      "States": [
-       {
-        "Id": "545371365",
-        "Name": "Low",
-        "ObjectPath": "\\States\\Default Work Unit\\Ambience\\Low",
-        "GUID": "{F4BDEBCB-9838-4068-939B-B8478C49D213}"
-       },
-       {
-        "Id": "748895195",
-        "Name": "None",
-        "ObjectPath": "\\States\\Default Work Unit\\Ambience\\None",
-        "GUID": "{E4329FDA-81BC-47A3-B29A-48018B4711F3}"
-       },
-       {
-        "Id": "1160234136",
-        "Name": "Normal",
-        "ObjectPath": "\\States\\Default Work Unit\\Ambience\\Normal",
-        "GUID": "{7E391722-1B07-4498-B61D-C9766CC928E8}"
-       }
-      ]
-     },
-     {
       "Id": "1021618141",
       "Name": "MusicState",
       "ObjectPath": "\\States\\Default Work Unit\\MusicState",
@@ -4791,6 +4736,13 @@
         "Name": "Unpaused",
         "ObjectPath": "\\States\\Default Work Unit\\GameState\\Unpaused",
         "GUID": "{F9004D00-A333-4204-A283-DD90C8F159C8}",
+        "Color": "10"
+       },
+       {
+        "Id": "3604647259",
+        "Name": "MainMenu",
+        "ObjectPath": "\\States\\Default Work Unit\\GameState\\MainMenu",
+        "GUID": "{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}",
         "Color": "10"
        }
       ]
@@ -4928,6 +4880,6 @@
     ]
    }
   ],
-  "FileHash": "{87DA3321-4042-5067-650F-A44FAA4C3E8C}"
+  "FileHash": "{524496A6-1554-543F-13F8-0E47BDEACDA2}"
  }
 }

@@ -3651,6 +3651,7 @@
 													<PropertyList>
 														<Property Name="3DPosition" Type="int16" Value="2"/>
 														<Property Name="3DSpatialization" Type="int16" Value="1"/>
+														<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
 																<Value>6</Value>
@@ -3666,11 +3667,13 @@
 																</ModifierInfo>
 															</ModifierList>
 														</Property>
+														<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
 														<Property Name="MaxSoundPerInstance" Type="int16">
 															<ValueList>
 																<Value>1</Value>
 															</ValueList>
 														</Property>
+														<Property Name="OverLimitBehavior" Type="int16" Value="1"/>
 														<Property Name="OverridePositioning" Type="bool" Value="True"/>
 														<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
 														<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
@@ -3678,11 +3681,6 @@
 														<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
 														<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="10"/>
 														<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
-														<Property Name="UseMaxSoundPerInstance" Type="bool">
-															<ValueList>
-																<Value>True</Value>
-															</ValueList>
-														</Property>
 														<Property Name="UserAuxSendVolume0" Type="Real64">
 															<ValueList>
 																<Value>3</Value>
@@ -3881,6 +3879,8 @@
 													<PropertyList>
 														<Property Name="3DPosition" Type="int16" Value="2"/>
 														<Property Name="3DSpatialization" Type="int16" Value="1"/>
+														<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+														<Property Name="IgnoreParentMaxSoundInstance" Type="bool" Value="True"/>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
 																<Value>6</Value>
@@ -3896,11 +3896,13 @@
 																</ModifierInfo>
 															</ModifierList>
 														</Property>
+														<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
 														<Property Name="MaxSoundPerInstance" Type="int16">
 															<ValueList>
 																<Value>1</Value>
 															</ValueList>
 														</Property>
+														<Property Name="OverLimitBehavior" Type="int16" Value="1"/>
 														<Property Name="OverridePositioning" Type="bool" Value="True"/>
 														<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
 														<Property Name="Pitch" Type="int32">
@@ -3921,11 +3923,6 @@
 														<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
 														<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="20"/>
 														<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
-														<Property Name="UseMaxSoundPerInstance" Type="bool">
-															<ValueList>
-																<Value>True</Value>
-															</ValueList>
-														</Property>
 														<Property Name="Volume" Type="Real64">
 															<ValueList>
 																<Value>-3</Value>
@@ -4016,6 +4013,7 @@
 													<PropertyList>
 														<Property Name="3DPosition" Type="int16" Value="2"/>
 														<Property Name="3DSpatialization" Type="int16" Value="1"/>
+														<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
 																<Value>6</Value>
@@ -4031,6 +4029,7 @@
 																</ModifierInfo>
 															</ModifierList>
 														</Property>
+														<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
 														<Property Name="Lowpass" Type="int16">
 															<ValueList>
 																<Value>50</Value>
@@ -4041,18 +4040,15 @@
 																<Value>1</Value>
 															</ValueList>
 														</Property>
+														<Property Name="OverLimitBehavior" Type="int16" Value="1"/>
 														<Property Name="OverridePositioning" Type="bool" Value="True"/>
 														<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+														<Property Name="OverrideVirtualVoice" Type="bool" Value="True"/>
 														<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
 														<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
 														<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
 														<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="7"/>
 														<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
-														<Property Name="UseMaxSoundPerInstance" Type="bool">
-															<ValueList>
-																<Value>True</Value>
-															</ValueList>
-														</Property>
 														<Property Name="UserAuxSendVolume0" Type="Real64">
 															<ValueList>
 																<Value>-6</Value>
@@ -4332,6 +4328,8 @@
 													<PropertyList>
 														<Property Name="3DPosition" Type="int16" Value="2"/>
 														<Property Name="3DSpatialization" Type="int16" Value="1"/>
+														<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+														<Property Name="IgnoreParentMaxSoundInstance" Type="bool" Value="True"/>
 														<Property Name="InitialDelay" Type="Real64">
 															<ValueList>
 																<Value>6</Value>
@@ -4347,11 +4345,13 @@
 																</ModifierInfo>
 															</ModifierList>
 														</Property>
+														<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
 														<Property Name="MaxSoundPerInstance" Type="int16">
 															<ValueList>
 																<Value>1</Value>
 															</ValueList>
 														</Property>
+														<Property Name="OverLimitBehavior" Type="int16" Value="1"/>
 														<Property Name="OverridePositioning" Type="bool" Value="True"/>
 														<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
 														<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
@@ -4359,11 +4359,6 @@
 														<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
 														<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="7"/>
 														<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
-														<Property Name="UseMaxSoundPerInstance" Type="bool">
-															<ValueList>
-																<Value>True</Value>
-															</ValueList>
-														</Property>
 														<Property Name="UserAuxSendVolume0" Type="Real64">
 															<ValueList>
 																<Value>-6</Value>
@@ -4388,6 +4383,14 @@
 													</ReferenceList>
 													<ChildrenList>
 														<Sound Name="sfx_spotsound_branches_01" ID="{DDBE9EAA-CB7E-42BB-8F69-98809AD208CD}" ShortID="95495977">
+															<PropertyList>
+																<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+																<Property Name="MaxSoundPerInstance" Type="int16">
+																	<ValueList>
+																		<Value>1</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -4410,6 +4413,14 @@
 															</ActiveSourceList>
 														</Sound>
 														<Sound Name="sfx_spotsound_branches_02" ID="{D57E5AC5-7EEC-44F3-BA67-0FEDB86F0D27}" ShortID="111514711">
+															<PropertyList>
+																<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+																<Property Name="MaxSoundPerInstance" Type="int16">
+																	<ValueList>
+																		<Value>1</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -4432,6 +4443,14 @@
 															</ActiveSourceList>
 														</Sound>
 														<Sound Name="sfx_spotsound_branches_03" ID="{35D212CD-04A7-43F8-B51B-238A200CF792}" ShortID="998733702">
+															<PropertyList>
+																<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+																<Property Name="MaxSoundPerInstance" Type="int16">
+																	<ValueList>
+																		<Value>1</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -4454,6 +4473,14 @@
 															</ActiveSourceList>
 														</Sound>
 														<Sound Name="sfx_spotsound_branches_04" ID="{77297F70-DB48-438C-A0E8-95B851BA2E96}" ShortID="831216156">
+															<PropertyList>
+																<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+																<Property Name="MaxSoundPerInstance" Type="int16">
+																	<ValueList>
+																		<Value>1</Value>
+																	</ValueList>
+																</Property>
+															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
 																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
@@ -5862,6 +5889,7 @@
 										</Sound>
 										<RandomSequenceContainer Name="SFX_Barrel_Break" ID="{A58D2FB3-F654-4C78-B4F1-DE41926EE815}" ShortID="498670345">
 											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="2"/>
 												<Property Name="Pitch" Type="int32">
 													<ModifierList>
 														<ModifierInfo>
@@ -5875,8 +5903,12 @@
 														</ModifierInfo>
 													</ModifierList>
 												</Property>
+												<Property Name="SpeakerPanning3DSpatializationMix" Type="int32" Value="36"/>
 											</PropertyList>
 											<ReferenceList>
+												<Reference Name="Attenuation">
+													<ObjectRef Name="Enemy_Death_Attenuation" ID="{5FB561B0-4ECB-450E-AB78-3E0BF8AB6FC5}" WorkUnitID="{5D4DF0E3-DC5F-45B2-BFB9-0E94BB1EC5E2}"/>
+												</Reference>
 												<Reference Name="Conversion">
 													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
 												</Reference>
@@ -6117,7 +6149,7 @@
 																<Property Name="DestinationContextType" Type="int16" Value="2"/>
 																<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 																<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
-																<Property Name="ExitSourceAt" Type="int16" Value="3"/>
+																<Property Name="ExitSourceAt" Type="int16" Value="0"/>
 																<Property Name="SourceContextType" Type="int16" Value="2"/>
 															</PropertyList>
 															<ReferenceList>
@@ -11708,6 +11740,44 @@
 																<MusicTransition Name="Transition" ID="{3F74E8A4-55E6-472A-92CE-31CEB0AED79A}">
 																	<TransitionInfo/>
 																</MusicTransition>
+																<MusicTransition Name="Transition" ID="{F5D2FC6D-B7C0-4733-9BBD-EC28CC0AFFF3}">
+																	<PropertyList>
+																		<Property Name="DestinationContextType" Type="int16" Value="2"/>
+																		<Property Name="DestinationJumpPositionPreset" Type="int16" Value="1"/>
+																		<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
+																		<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+																		<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+																		<Property Name="SourceContextType" Type="int16" Value="2"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="DestinationContextObject">
+																			<ObjectRef Name="Boss_Phase_3" ID="{40437F21-6FAD-4FE2-B059-C036B72DC821}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+																		</Reference>
+																		<Reference Name="SourceContextObject">
+																			<ObjectRef Name="Boss_Phase_2" ID="{3D5FA2C5-4B0A-4553-A0BB-7BC4223E6A40}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+																		</Reference>
+																	</ReferenceList>
+																	<TransitionInfo>
+																		<SourceFadeOut>
+																			<MusicFade Name="Source Fade-out" ID="{727753CA-6FA6-44CD-9D23-7C83F694F70D}">
+																				<PropertyList>
+																					<Property Name="FadeCurve" Type="int16" Value="6"/>
+																					<Property Name="FadeTime" Type="Real64" Value="2"/>
+																					<Property Name="FadeType" Type="int16" Value="1"/>
+																				</PropertyList>
+																			</MusicFade>
+																		</SourceFadeOut>
+																		<DestinationFadeIn>
+																			<MusicFade Name="Destination Fade-in" ID="{226CE03E-E6C4-4F99-8923-29AFA2E9113D}">
+																				<PropertyList>
+																					<Property Name="FadeCurve" Type="int16" Value="7"/>
+																					<Property Name="FadeOffset" Type="Real64" Value="-2"/>
+																					<Property Name="FadeTime" Type="Real64" Value="2"/>
+																				</PropertyList>
+																			</MusicFade>
+																		</DestinationFadeIn>
+																	</TransitionInfo>
+																</MusicTransition>
 																<MusicTransition Name="Transition" ID="{BBE1B2AD-AA79-40F6-B0E2-8E038C1D2263}">
 																	<PropertyList>
 																		<Property Name="DestinationContextType" Type="int16" Value="2"/>
@@ -11747,13 +11817,13 @@
 																		</DestinationFadeIn>
 																	</TransitionInfo>
 																</MusicTransition>
-																<MusicTransition Name="Transition" ID="{F5D2FC6D-B7C0-4733-9BBD-EC28CC0AFFF3}">
+																<MusicTransition Name="Transition" ID="{5728D75F-54D3-4121-858A-ADA354B233EF}">
 																	<PropertyList>
 																		<Property Name="DestinationContextType" Type="int16" Value="2"/>
 																		<Property Name="DestinationJumpPositionPreset" Type="int16" Value="1"/>
 																		<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 																		<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
-																		<Property Name="ExitSourceAt" Type="int16" Value="3"/>
+																		<Property Name="ExitSourceAt" Type="int16" Value="0"/>
 																		<Property Name="SourceContextType" Type="int16" Value="2"/>
 																	</PropertyList>
 																	<ReferenceList>
@@ -11761,21 +11831,22 @@
 																			<ObjectRef Name="Boss_Phase_3" ID="{40437F21-6FAD-4FE2-B059-C036B72DC821}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 																		</Reference>
 																		<Reference Name="SourceContextObject">
-																			<ObjectRef Name="Boss_Phase_2" ID="{3D5FA2C5-4B0A-4553-A0BB-7BC4223E6A40}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+																			<ObjectRef Name="Boss_Phase_1" ID="{E1836FF4-642C-4A4B-B516-23AAE407E779}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 																		</Reference>
 																	</ReferenceList>
 																	<TransitionInfo>
 																		<SourceFadeOut>
-																			<MusicFade Name="Source Fade-out" ID="{727753CA-6FA6-44CD-9D23-7C83F694F70D}">
+																			<MusicFade Name="Source Fade-out" ID="{2B36517D-D5EC-4ECD-A0D5-9A2738FC8C2D}">
 																				<PropertyList>
 																					<Property Name="FadeCurve" Type="int16" Value="6"/>
-																					<Property Name="FadeTime" Type="Real64" Value="2"/>
+																					<Property Name="FadeOffset" Type="Real64" Value="1"/>
+																					<Property Name="FadeTime" Type="Real64" Value="1"/>
 																					<Property Name="FadeType" Type="int16" Value="1"/>
 																				</PropertyList>
 																			</MusicFade>
 																		</SourceFadeOut>
 																		<DestinationFadeIn>
-																			<MusicFade Name="Destination Fade-in" ID="{226CE03E-E6C4-4F99-8923-29AFA2E9113D}">
+																			<MusicFade Name="Destination Fade-in" ID="{3C764794-4330-4A52-BDF8-42603DA3C9A2}">
 																				<PropertyList>
 																					<Property Name="FadeCurve" Type="int16" Value="7"/>
 																					<Property Name="FadeOffset" Type="Real64" Value="-2"/>
@@ -18516,6 +18587,10 @@
 													<CustomState>
 														<StateRef Name="Boss_Outro" ID="{3721BFD6-E9EB-45BF-BD0B-1BC0F3914E05}"/>
 														<CustomState Name="" ID="{3D15D1F2-0BCF-4B98-BFAA-0325317EFA30}" ShortID="693362714"/>
+													</CustomState>
+													<CustomState>
+														<StateRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+														<CustomState Name="" ID="{5A2A7813-98F0-46DB-A350-9EDEDB0C7D16}" ShortID="415424374"/>
 													</CustomState>
 													<CustomState>
 														<StateRef Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}"/>

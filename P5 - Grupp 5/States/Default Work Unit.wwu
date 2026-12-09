@@ -49,6 +49,7 @@
 						<State Name="None" ID="{65C0D360-9FB3-4EA5-91F5-EED73D5EB045}"/>
 						<State Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
 						<State Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
+						<State Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
 					</ChildrenList>
 					<TransitionList>
 						<Transition>
@@ -61,6 +62,12 @@
 							<StartState Name="Unpaused" ID="{F9004D00-A333-4204-A283-DD90C8F159C8}"/>
 							<EndState Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
 							<Time>0.001</Time>
+							<IsShared>false</IsShared>
+						</Transition>
+						<Transition>
+							<StartState Name="Paused" ID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}"/>
+							<EndState Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}"/>
+							<Time>1</Time>
 							<IsShared>false</IsShared>
 						</Transition>
 					</TransitionList>
@@ -90,13 +97,6 @@
 							<IsShared>false</IsShared>
 						</Transition>
 					</TransitionList>
-				</StateGroup>
-				<StateGroup Name="Ambience" ID="{C57DF145-50BE-41EE-A4F8-E659541D9414}">
-					<ChildrenList>
-						<State Name="None" ID="{E4329FDA-81BC-47A3-B29A-48018B4711F3}"/>
-						<State Name="Low" ID="{F4BDEBCB-9838-4068-939B-B8478C49D213}"/>
-						<State Name="Normal" ID="{7E391722-1B07-4498-B61D-C9766CC928E8}"/>
-					</ChildrenList>
 				</StateGroup>
 			</ChildrenList>
 		</WorkUnit>

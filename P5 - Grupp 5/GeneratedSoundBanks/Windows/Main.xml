@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{90175D80-1033-2721-0553-D991440EF888}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{A1D4D441-3C39-702B-7677-DAA0F2A3B6E2}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -1408,7 +1408,7 @@
 						<MediaRef Id="445265876"/>
 					</MediaRefs>
 				</Event>
-				<Event Id="2447562338" Name="Play_Barrel_Break" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Barrel_Break" GUID="{97D7926E-0EE0-4814-B27F-58AF0E4CBE59}" Color="2" DurationType="OneShot" DurationMin="2.4383416" DurationMax="2.7369463">
+				<Event Id="2447562338" Name="Play_Barrel_Break" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Barrel_Break" GUID="{97D7926E-0EE0-4814-B27F-58AF0E4CBE59}" Color="2" MaxAttenuation="2000" DurationType="OneShot" DurationMin="2.4383416" DurationMax="2.7369463">
 					<MediaRefs>
 						<MediaRef Id="31291314"/>
 						<MediaRef Id="501924970"/>
@@ -1428,14 +1428,7 @@
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
 				</Event>
-				<Event Id="1268859200" Name="Play_Boss_Change_Phase" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Change_Phase" GUID="{67F0AA2E-2D60-47E8-96D6-53BC3D44E5F4}" Color="2" DurationType="OneShot" DurationMin="2.3217082" DurationMax="2.3217082">
-					<MediaRefs>
-						<MediaRef Id="644405884"/>
-					</MediaRefs>
-					<AuxBusRefs>
-						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
-					</AuxBusRefs>
-				</Event>
+				<Event Id="1268859200" Name="Play_Boss_Change_Phase" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Change_Phase" GUID="{67F0AA2E-2D60-47E8-96D6-53BC3D44E5F4}" Color="2" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="3695176782" Name="Play_Boss_Death" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Death" GUID="{0126F672-5EAC-461C-B617-87B109D2325F}" Color="2" DurationType="OneShot" DurationMin="27.633291" DurationMax="27.633291">
 					<MediaRefs>
 						<MediaRef Id="184031719"/>
@@ -1443,9 +1436,6 @@
 					<AuxBusRefs>
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
-					<ActionSetState>
-						<ActionSetStateEntry GroupId="85412153" Id="1160234136" Name="Normal" ObjectPath="\States\Default Work Unit\Ambience\Normal" GUID="{7E391722-1B07-4498-B61D-C9766CC928E8}"/>
-					</ActionSetState>
 				</Event>
 				<Event Id="2677692567" Name="Play_Boss_Go_From_Weak_Phase_Change" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Go_From_Weak_Phase_Change" GUID="{D73F1CBD-BB75-4BEB-A4A6-80E737BB7D76}" Color="2" DurationType="OneShot" DurationMin="2.3217082" DurationMax="2.3217082">
 					<MediaRefs>
@@ -1852,7 +1842,6 @@
 				</Event>
 				<Event Id="118758400" Name="Set_Music_To_Boss_Fight" ObjectPath="\Events\Default Work Unit\Audio\Music\Set_Music_To_Boss_Fight" GUID="{C642B624-8B50-41A2-AD74-BA4CDDEA5AC4}" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
 					<ActionSetState>
-						<ActionSetStateEntry GroupId="85412153" Id="545371365" Name="Low" ObjectPath="\States\Default Work Unit\Ambience\Low" GUID="{F4BDEBCB-9838-4068-939B-B8478C49D213}"/>
 						<ActionSetStateEntry GroupId="1021618141" Id="1560169506" Name="Boss" ObjectPath="\States\Default Work Unit\MusicState\Boss" GUID="{55F458D8-CE6A-4445-A999-E4A749DD4646}" Color="10"/>
 					</ActionSetState>
 				</Event>
@@ -1960,13 +1949,6 @@
 				<Event Id="2643068714" Name="Stop_Player_Dash" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Combat\Stop_Player_Dash" GUID="{914EE7F8-D5FD-46D2-8694-AA7117C8DFD7}" Color="2" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 			</Events>
 			<StateGroups>
-				<StateGroup Id="85412153" Name="Ambience" ObjectPath="\States\Default Work Unit\Ambience" GUID="{C57DF145-50BE-41EE-A4F8-E659541D9414}">
-					<States>
-						<State Id="545371365" Name="Low" ObjectPath="\States\Default Work Unit\Ambience\Low" GUID="{F4BDEBCB-9838-4068-939B-B8478C49D213}"/>
-						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\Ambience\None" GUID="{E4329FDA-81BC-47A3-B29A-48018B4711F3}"/>
-						<State Id="1160234136" Name="Normal" ObjectPath="\States\Default Work Unit\Ambience\Normal" GUID="{7E391722-1B07-4498-B61D-C9766CC928E8}"/>
-					</States>
-				</StateGroup>
 				<StateGroup Id="1021618141" Name="MusicState" ObjectPath="\States\Default Work Unit\MusicState" GUID="{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}" Color="10">
 					<States>
 						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\MusicState\None" GUID="{199A87F7-ED8A-4ECC-A386-6955F72BBACB}" Color="10"/>
@@ -1990,6 +1972,7 @@
 						<State Id="319258907" Name="Paused" ObjectPath="\States\Default Work Unit\GameState\Paused" GUID="{BD4ABB27-C402-4E54-A4FD-FF688FCD298E}" Color="10"/>
 						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\GameState\None" GUID="{65C0D360-9FB3-4EA5-91F5-EED73D5EB045}" Color="10"/>
 						<State Id="1365518790" Name="Unpaused" ObjectPath="\States\Default Work Unit\GameState\Unpaused" GUID="{F9004D00-A333-4204-A283-DD90C8F159C8}" Color="10"/>
+						<State Id="3604647259" Name="MainMenu" ObjectPath="\States\Default Work Unit\GameState\MainMenu" GUID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}" Color="10"/>
 					</States>
 				</StateGroup>
 			</StateGroups>
@@ -2028,5 +2011,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{6F6ACC0C-A765-049A-4DA2-C719DA718E30}</FileHash>
+	<FileHash>{34B15556-A255-F619-12DC-93B77D614BFA}</FileHash>
 </SoundBanksInfo>
