@@ -5043,6 +5043,11 @@
 															</ValueList>
 														</Property>
 														<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+														<Property Name="Lowpass" Type="int16">
+															<ValueList>
+																<Value>12</Value>
+															</ValueList>
+														</Property>
 														<Property Name="MaxSoundPerInstance" Type="int16">
 															<ValueList>
 																<Value>1</Value>
@@ -5055,7 +5060,7 @@
 														</Property>
 														<Property Name="Volume" Type="Real64">
 															<ValueList>
-																<Value>-12</Value>
+																<Value>-14</Value>
 															</ValueList>
 														</Property>
 													</PropertyList>
@@ -5068,21 +5073,16 @@
 														</Reference>
 													</ReferenceList>
 													<ChildrenList>
-														<AudioFileSource Name="SFX_Ambience_Level_2_Water_Loop" ID="{55154FE7-B7CB-4308-8F60-B62E592397DE}">
-															<PropertyList>
-																<Property Name="FadeOutDuration" Type="Real64" Value="0.13355"/>
-																<Property Name="LoopEnd" Type="Real64" Value="23.98839"/>
-																<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
-															</PropertyList>
+														<AudioFileSource Name="Waterfall_Loop" ID="{AE3CBD1B-4A40-4697-ADDF-BB44ED383F12}">
 															<Language>SFX</Language>
-															<AudioFile>SFX_Ambience_Level_2_Water_Loop.wav</AudioFile>
+															<AudioFile>Waterfall_Loop.wav</AudioFile>
 															<MediaIDList>
-																<MediaID ID="1044930723"/>
+																<MediaID ID="397185140"/>
 															</MediaIDList>
 														</AudioFileSource>
 													</ChildrenList>
 													<ActiveSourceList>
-														<ActiveSource Name="SFX_Ambience_Level_2_Water_Loop" ID="{55154FE7-B7CB-4308-8F60-B62E592397DE}" Platform="Linked"/>
+														<ActiveSource Name="Waterfall_Loop" ID="{AE3CBD1B-4A40-4697-ADDF-BB44ED383F12}" Platform="Linked"/>
 													</ActiveSourceList>
 												</Sound>
 												<Sound Name="SFX_boss_amb_layer_tonal" ID="{B9D58869-C84E-4939-963F-411B99B1EEE3}" ShortID="191729335">
@@ -5267,6 +5267,159 @@
 														<ActiveSource Name="boss_amb_layer_wind" ID="{837B3D70-F9F7-456D-9153-7B0436590217}" Platform="Linked"/>
 													</ActiveSourceList>
 												</Sound>
+												<RandomSequenceContainer Name="SpotSounds_Branches" ID="{107E323A-BCB2-46DE-9B8B-07AAE56537DE}" ShortID="816035506">
+													<PropertyList>
+														<Property Name="3DPosition" Type="int16" Value="2"/>
+														<Property Name="3DSpatialization" Type="int16" Value="1"/>
+														<Property Name="InitialDelay" Type="Real64">
+															<ValueList>
+																<Value>6</Value>
+															</ValueList>
+															<ModifierList>
+																<ModifierInfo>
+																	<Modifier Name="" ID="{7E95E714-4F4A-4D25-9D9F-D42ED5A3AB43}">
+																		<PropertyList>
+																			<Property Name="Enabled" Type="bool" Value="True"/>
+																			<Property Name="Max" Type="Real64" Value="9"/>
+																		</PropertyList>
+																	</Modifier>
+																</ModifierInfo>
+															</ModifierList>
+														</Property>
+														<Property Name="OverridePositioning" Type="bool" Value="True"/>
+														<Property Name="OverrideUserAuxSends" Type="bool" Value="True"/>
+														<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+														<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+														<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+														<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="7"/>
+														<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+														<Property Name="UserAuxSendVolume0" Type="Real64">
+															<ValueList>
+																<Value>-6</Value>
+															</ValueList>
+														</Property>
+														<Property Name="Volume" Type="Real64">
+															<ValueList>
+																<Value>-9</Value>
+															</ValueList>
+															<ModifierList>
+																<ModifierInfo>
+																	<Modifier Name="" ID="{2BA45589-598B-4064-9E39-78CD890C1AE4}">
+																		<PropertyList>
+																			<Property Name="Enabled" Type="bool" Value="True"/>
+																			<Property Name="Max" Type="Real64" Value="6"/>
+																			<Property Name="Min" Type="Real64" Value="-6"/>
+																		</PropertyList>
+																	</Modifier>
+																</ModifierInfo>
+															</ModifierList>
+														</Property>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Conversion">
+															<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+														</Reference>
+														<Reference Name="OutputBus">
+															<ObjectRef Name="Ambience_Bus" ID="{218F2199-D017-4D27-B3F4-B97BEE97A7A5}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+														</Reference>
+														<Reference Name="UserAuxSend0">
+															<ObjectRef Name="Ambience_Reverb" ID="{395D1D43-9061-4C99-B672-E6EA66E6DC3C}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+														</Reference>
+													</ReferenceList>
+													<ChildrenList>
+														<Sound Name="Bush_Rustle_1" ID="{E9312761-3E6D-4368-868D-EF008DB3F309}" ShortID="692624139">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="Bush_Rustle_1" ID="{B86EF237-3896-4177-BB30-53EDD03A3545}">
+																	<Language>SFX</Language>
+																	<AudioFile>Bush_Rustle_1.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="955572161"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="Bush_Rustle_1" ID="{B86EF237-3896-4177-BB30-53EDD03A3545}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="Bush_Rustle_2" ID="{40FAFD8D-BC28-4E53-80B5-36F58B2FA72A}" ShortID="1049463544">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="Bush_Rustle_2" ID="{6FA2F704-F8BF-4F28-BBC9-642F7F8F456B}">
+																	<Language>SFX</Language>
+																	<AudioFile>Bush_Rustle_2.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="539414691"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="Bush_Rustle_2" ID="{6FA2F704-F8BF-4F28-BBC9-642F7F8F456B}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="Bush_Rustle_3" ID="{37B44B59-2121-403F-BA3F-27F73F857BB8}" ShortID="392345852">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="Bush_Rustle_3" ID="{B2D00711-8EEE-4D8A-B31D-B6F2FB9DB428}">
+																	<Language>SFX</Language>
+																	<AudioFile>Bush_Rustle_3.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="212540157"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="Bush_Rustle_3" ID="{B2D00711-8EEE-4D8A-B31D-B6F2FB9DB428}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+														<Sound Name="Bush_Rustle_4" ID="{16824F74-9A9F-481F-9EBB-77BC640B56A6}" ShortID="99648069">
+															<ReferenceList>
+																<Reference Name="Conversion">
+																	<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+																</Reference>
+																<Reference Name="OutputBus">
+																	<ObjectRef Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+																</Reference>
+															</ReferenceList>
+															<ChildrenList>
+																<AudioFileSource Name="Bush_Rustle_4" ID="{6B2A12B9-2954-4B08-99DA-3A7B8E83B986}">
+																	<Language>SFX</Language>
+																	<AudioFile>Bush_Rustle_4.wav</AudioFile>
+																	<MediaIDList>
+																		<MediaID ID="1036894738"/>
+																	</MediaIDList>
+																</AudioFileSource>
+															</ChildrenList>
+															<ActiveSourceList>
+																<ActiveSource Name="Bush_Rustle_4" ID="{6B2A12B9-2954-4B08-99DA-3A7B8E83B986}" Platform="Linked"/>
+															</ActiveSourceList>
+														</Sound>
+													</ChildrenList>
+													<PositioningInfo>
+														<Position Name="" ID="{9E18C196-A615-4D21-B793-340D41943B1E}"/>
+													</PositioningInfo>
+												</RandomSequenceContainer>
 											</ChildrenList>
 										</BlendContainer>
 									</ChildrenList>
@@ -6043,6 +6196,78 @@
 												</Sound>
 											</ChildrenList>
 										</RandomSequenceContainer>
+										<Sound Name="SFX_Campfire_Loop" ID="{4CE1754F-C83F-4FE9-89CA-55001547A5DF}" ShortID="141983057">
+											<PropertyList>
+												<Property Name="3DSpatialization" Type="int16" Value="2"/>
+												<Property Name="BelowThresholdBehavior" Type="int16" Value="2"/>
+												<Property Name="InitialDelay" Type="Real64">
+													<ModifierList>
+														<ModifierInfo>
+															<Modifier Name="" ID="{71620A74-6679-4F92-9AC3-4E522A1B9291}">
+																<PropertyList>
+																	<Property Name="Max" Type="Real64" Value="9"/>
+																</PropertyList>
+															</Modifier>
+														</ModifierInfo>
+													</ModifierList>
+												</Property>
+												<Property Name="IsGlobalLimit" Type="int16" Value="1"/>
+												<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+												<Property Name="MaxSoundPerInstance" Type="int16">
+													<ValueList>
+														<Value>4</Value>
+													</ValueList>
+												</Property>
+												<Property Name="OverLimitBehavior" Type="int16" Value="1"/>
+												<Property Name="Pitch" Type="int32">
+													<ModifierList>
+														<ModifierInfo>
+															<Modifier Name="" ID="{79D15CDF-DDDE-471E-969B-CF4E6DAEC5C2}"/>
+														</ModifierInfo>
+													</ModifierList>
+												</Property>
+												<Property Name="PriorityDistanceFactor" Type="bool" Value="True"/>
+												<Property Name="PriorityDistanceOffset" Type="int16">
+													<ValueList>
+														<Value>-50</Value>
+													</ValueList>
+												</Property>
+												<Property Name="SpeakerPanning3DSpatializationMix" Type="int32" Value="30"/>
+												<Property Name="UseMaxSoundPerInstance" Type="bool">
+													<ValueList>
+														<Value>True</Value>
+													</ValueList>
+												</Property>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>10</Value>
+													</ValueList>
+												</Property>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Attenuation">
+													<ObjectRef Name="Torch_Attenuation" ID="{2CA92CFD-276F-4722-94E8-7FE6DCAB1899}" WorkUnitID="{5D4DF0E3-DC5F-45B2-BFB9-0E94BB1EC5E2}"/>
+												</Reference>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{9187518E-D472-4FED-A6BA-FA1A1396B538}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Environment_Bus" ID="{01E07A53-C8C2-4A9C-8105-AC61D8B09359}" WorkUnitID="{F1D4426D-0661-4A53-94C3-9D96057727C1}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="Campfire_Loop" ID="{B3D9E291-B728-4FD6-9E1D-BFB43BFD14FE}">
+													<Language>SFX</Language>
+													<AudioFile>Campfire_Loop.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="462664669"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="Campfire_Loop" ID="{B3D9E291-B728-4FD6-9E1D-BFB43BFD14FE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
 									</ChildrenList>
 								</Folder>
 								<Sound Name="TGA_3_Intro_Cutscene(1)" ID="{FFFD08C6-2A29-4F61-9A48-51760CAFA1C1}" ShortID="827059389">
@@ -9154,6 +9379,7 @@
 																					<PropertyList>
 																						<Property Name="EnableDestinationFadeIn" Type="bool" Value="True"/>
 																						<Property Name="EnableSourceFadeOut" Type="bool" Value="True"/>
+																						<Property Name="ExitSourceAt" Type="int16" Value="5"/>
 																					</PropertyList>
 																					<TransitionInfo>
 																						<SourceFadeOut>

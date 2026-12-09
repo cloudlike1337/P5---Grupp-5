@@ -550,10 +550,10 @@
 										</Event>
 										<Event Name="Play_Campfire_Burning_Loop" ID="{B842D294-9352-48D3-83D8-35C7724F06F3}">
 											<ChildrenList>
-												<Action Name="" ID="{BB43C439-E094-4A0C-9257-805EBDEADE14}" ShortID="1011170089">
+												<Action Name="" ID="{11EA111E-3BA7-4B8C-8919-C83E45B34A04}" ShortID="948171037">
 													<ReferenceList>
 														<Reference Name="Target">
-															<ObjectRef Name="SFX_Torch_Burning_Loop" ID="{61D3FE9C-784E-4150-82C1-59477A5A4709}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
+															<ObjectRef Name="SFX_Campfire_Loop" ID="{4CE1754F-C83F-4FE9-89CA-55001547A5DF}" WorkUnitID="{047A23BF-DDD2-4E98-9177-9D0E7911E119}"/>
 														</Reference>
 													</ReferenceList>
 												</Action>
