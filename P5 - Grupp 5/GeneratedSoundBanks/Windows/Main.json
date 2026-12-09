@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{932CD138-E403-E00A-4AE2-9269F7568F29}",
+    "Hash": "{52022417-6681-D705-A750-C2C0BCD04928}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -4206,6 +4206,17 @@
       ]
      },
      {
+      "Id": "1839679068",
+      "Name": "Play_Walls_Rising_Completed",
+      "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\Environment\\Play_Walls_Rising_Completed",
+      "GUID": "{9053BBC7-A103-4199-8106-98052C0CC072}",
+      "Color": "2",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
       "Id": "1297509074",
       "Name": "Play_Warning_Sound",
       "ObjectPath": "\\Events\\Default Work Unit\\Audio\\SFX\\UI\\Play_Warning_Sound",
@@ -4479,6 +4490,16 @@
         "GUID": "{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}",
         "Color": "10"
        }
+      ],
+      "ActionSetSwitch": [
+       {
+        "GroupId": "1255199230",
+        "Id": "1622949422",
+        "Name": "Phase_1",
+        "ObjectPath": "\\Switches\\Default Work Unit\\LevelPhase\\Phase_1",
+        "GUID": "{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}",
+        "Color": "10"
+       }
       ]
      },
      {
@@ -4579,6 +4600,14 @@
       ],
       "ActionSetState": [
        {
+        "GroupId": "1071758680",
+        "Id": "2582085496",
+        "Name": "Exploration",
+        "ObjectPath": "\\States\\Default Work Unit\\CombatState\\Exploration",
+        "GUID": "{A65E5550-6FAC-4205-B003-DE460AC4D628}",
+        "Color": "10"
+       },
+       {
         "GroupId": "1021618141",
         "Id": "3604647259",
         "Name": "MainMenu",
@@ -4588,6 +4617,14 @@
        }
       ],
       "ActionSetSwitch": [
+       {
+        "GroupId": "1255199230",
+        "Id": "1622949422",
+        "Name": "Phase_1",
+        "ObjectPath": "\\Switches\\Default Work Unit\\LevelPhase\\Phase_1",
+        "GUID": "{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}",
+        "Color": "10"
+       },
        {
         "GroupId": "255720269",
         "Id": "3604647259",
@@ -4880,6 +4917,6 @@
     ]
    }
   ],
-  "FileHash": "{DB29A2B2-C7A3-C4A6-6424-0FF25891C013}"
+  "FileHash": "{1F286643-8C12-8FE7-8A34-58760C8595B6}"
  }
 }

@@ -545,6 +545,7 @@
 												</Action>
 											</ChildrenList>
 										</Event>
+										<Event Name="Play_Walls_Rising_Completed" ID="{9053BBC7-A103-4199-8106-98052C0CC072}"/>
 									</ChildrenList>
 								</Folder>
 								<Folder Name="Player" ID="{8B8E7B68-9E4B-4EE0-A5EF-18D9D5C39DEC}" ShortID="642725384">
@@ -1041,6 +1042,16 @@
 												</Reference>
 											</ReferenceList>
 										</Action>
+										<Action Name="" ID="{5993E0E3-6395-4C8B-B5F9-2E433942F7BE}" ShortID="367830307">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="23"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Phase_1" ID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
 										<Action Name="" ID="{ACE2FEC5-3DCA-4DD4-B865-803B5DF2E455}" ShortID="355883053">
 											<PropertyList>
 												<Property Name="FadeInCurve" Type="int16" Value="1"/>
@@ -1074,6 +1085,16 @@
 												</Reference>
 											</ReferenceList>
 										</Action>
+										<Action Name="" ID="{0971EC3B-62BF-410F-B23B-FF7AD9A671AA}" ShortID="612605387">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="22"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
 										<Action Name="" ID="{000C9FD0-1804-4841-B8A3-37C65513DA06}" ShortID="725291039">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="22"/>
@@ -1091,6 +1112,16 @@
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="MainMenu" ID="{67D75E8F-12C3-48F4-BD26-68B25C5E11AA}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+										<Action Name="" ID="{4086A7A7-B088-4D05-9884-491AF9EC4208}" ShortID="651760603">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="23"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="Phase_1" ID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}" WorkUnitID="{99A3736E-C74B-4872-84E0-A96883CA1631}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>

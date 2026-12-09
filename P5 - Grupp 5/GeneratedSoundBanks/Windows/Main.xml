@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{932CD138-E403-E00A-4AE2-9269F7568F29}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{52022417-6681-D705-A750-C2C0BCD04928}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -1824,6 +1824,7 @@
 						<ActionTriggerEntry Id="1138576356" Name="Stinger_Walls_Rising" ObjectPath="\Triggers\Default Work Unit\Stinger_Walls_Rising" GUID="{3AE5C70C-32AC-42E0-A213-14F0B5FA73AB}"/>
 					</ActionTrigger>
 				</Event>
+				<Event Id="1839679068" Name="Play_Walls_Rising_Completed" ObjectPath="\Events\Default Work Unit\Audio\SFX\Environment\Play_Walls_Rising_Completed" GUID="{9053BBC7-A103-4199-8106-98052C0CC072}" Color="2" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="1297509074" Name="Play_Warning_Sound" ObjectPath="\Events\Default Work Unit\Audio\SFX\UI\Play_Warning_Sound" GUID="{9F3CCF50-5428-4DA9-98A8-F3881EC634AD}" Color="2" DurationType="OneShot" DurationMin="1.445034" DurationMax="1.445034">
 					<MediaRefs>
 						<MediaRef Id="926754824"/>
@@ -1905,6 +1906,9 @@
 					<ActionSetState>
 						<ActionSetStateEntry GroupId="1021618141" Id="1290008370" Name="Level_2" ObjectPath="\States\Default Work Unit\MusicState\Level_2" GUID="{C41BE6D5-E34B-4A3F-BDB8-E085875DC0F3}" Color="10"/>
 					</ActionSetState>
+					<ActionSetSwitch>
+						<ActionSetSwitchEntry GroupId="1255199230" Id="1622949422" Name="Phase_1" ObjectPath="\Switches\Default Work Unit\LevelPhase\Phase_1" GUID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}" Color="10"/>
+					</ActionSetSwitch>
 				</Event>
 				<Event Id="1314665023" Name="Set_Music_To_Main_Menu" ObjectPath="\Events\Default Work Unit\Audio\Music\Set_Music_To_Main_Menu" GUID="{D716300F-497B-44DE-8570-81351273B717}" Color="10" DurationType="Infinite">
 					<MediaRefs>
@@ -1939,9 +1943,11 @@
 						<AuxBusRef Id="1690089400" Name="Ambience_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Ambience_Reverb" GUID="{395D1D43-9061-4C99-B672-E6EA66E6DC3C}" Color="4"/>
 					</AuxBusRefs>
 					<ActionSetState>
+						<ActionSetStateEntry GroupId="1071758680" Id="2582085496" Name="Exploration" ObjectPath="\States\Default Work Unit\CombatState\Exploration" GUID="{A65E5550-6FAC-4205-B003-DE460AC4D628}" Color="10"/>
 						<ActionSetStateEntry GroupId="1021618141" Id="3604647259" Name="MainMenu" ObjectPath="\States\Default Work Unit\MusicState\MainMenu" GUID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" Color="10"/>
 					</ActionSetState>
 					<ActionSetSwitch>
+						<ActionSetSwitchEntry GroupId="1255199230" Id="1622949422" Name="Phase_1" ObjectPath="\Switches\Default Work Unit\LevelPhase\Phase_1" GUID="{BB998D9A-3AA2-4B6A-B2BA-7F0F14627B61}" Color="10"/>
 						<ActionSetSwitchEntry GroupId="255720269" Id="3604647259" Name="MainMenu" ObjectPath="\Switches\Default Work Unit\MainThemeSwitch\MainMenu" GUID="{82B439CF-CD04-4AED-99DF-C8C79947E1B6}" Color="10"/>
 					</ActionSetSwitch>
 				</Event>
@@ -2011,5 +2017,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{ED898E61-8975-4EDC-DC9A-754734B6007C}</FileHash>
+	<FileHash>{6DA2946D-D4C2-E28C-C2BD-898218F0371E}</FileHash>
 </SoundBanksInfo>

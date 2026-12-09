@@ -30,6 +30,7 @@ Event	ID	Name			Wwise Object Path	Notes
 	1724675634	Play_Player_Footstep			\Default Work Unit\Audio\SFX\Player\Movement\Play_Player_Footstep	
 	1767242762	Play_Player_Ranged_ATK			\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_Ranged_ATK	
 	1835085974	Play_Player_Death			\Default Work Unit\Audio\SFX\Player\Combat\Play_Player_Death	
+	1839679068	Play_Walls_Rising_Completed			\Default Work Unit\Audio\SFX\Environment\Play_Walls_Rising_Completed	
 	1932334290	Play_Walls_Rising			\Default Work Unit\Audio\SFX\Environment\Play_Walls_Rising	
 	1966043283	Play_Enemy_Popcorn_Death			\Default Work Unit\Audio\SFX\Enemy\Popcorn\Play_Enemy_Popcorn_Death	
 	2134822783	Play_Enemy_Summoner_Take_Damage			\Default Work Unit\Audio\SFX\Enemy\Summoner\Play_Enemy_Summoner_Take_Damage	

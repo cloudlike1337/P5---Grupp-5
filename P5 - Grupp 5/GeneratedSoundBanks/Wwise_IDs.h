@@ -69,6 +69,7 @@ namespace AK
         static const AkUniqueID PLAY_TORCH_BURNING_LOOP = 679959529U;
         static const AkUniqueID PLAY_WALLS_LOWERING = 4145597129U;
         static const AkUniqueID PLAY_WALLS_RISING = 1932334290U;
+        static const AkUniqueID PLAY_WALLS_RISING_COMPLETED = 1839679068U;
         static const AkUniqueID PLAY_WARNING_SOUND = 1297509074U;
         static const AkUniqueID RESUME_GAME = 1565052233U;
         static const AkUniqueID RESUME_MUSIC_SYSTEM = 1490314788U;
