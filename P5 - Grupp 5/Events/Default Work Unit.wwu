@@ -1014,16 +1014,6 @@
 												</Reference>
 											</ReferenceList>
 										</Action>
-										<Action Name="" ID="{663CC3D5-0969-4BA4-A08D-9AEBFA5D0A3A}" ShortID="734282607">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="22"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="Low" ID="{8CF3706E-F255-41A9-8988-611DB12B62BF}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
 									</ChildrenList>
 								</Event>
 								<Event Name="Set_Music_To_LevelOne" ID="{B2719B54-351D-4FD8-AFFB-C84AE0D97779}">
@@ -1583,15 +1573,10 @@
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="22"/>
 												<Property Name="Delay" Type="Real64" Value="6"/>
-												<Property Name="Inclusion" Type="bool">
-													<ValueList>
-														<Value>False</Value>
-													</ValueList>
-												</Property>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Target">
-													<ObjectRef Name="Normal" ID="{EEEEEA77-E3E4-4D81-BBAE-5EF3B2D6C80F}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+													<ObjectRef Name="Normal" ID="{3A034AE5-6C23-46C9-9EA3-787CCB282C30}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>

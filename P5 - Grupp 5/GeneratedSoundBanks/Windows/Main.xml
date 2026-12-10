@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="16" SoundBankVersion="172">
 	<SoundBanks>
-		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{9268E56B-1402-9B14-6E7E-745187C57112}">
+		<SoundBank Id="3161908922" Type="User" GUID="{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}" Language="SFX" Hash="{C5B5DE8E-44CE-F0D6-6D92-B3FD87EE9141}">
 			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
 			<ShortName>Main</ShortName>
 			<Path>Main.bnk</Path>
@@ -1456,6 +1456,9 @@
 					<AuxBusRefs>
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="44063388" Id="1160234136" Name="Normal" ObjectPath="\States\Default Work Unit\AmbienceBossMix\Normal" GUID="{3A034AE5-6C23-46C9-9EA3-787CCB282C30}"/>
+					</ActionSetState>
 				</Event>
 				<Event Id="2677692567" Name="Play_Boss_Go_From_Weak_Phase_Change" ObjectPath="\Events\Default Work Unit\Audio\SFX\Boss\Play_Boss_Go_From_Weak_Phase_Change" GUID="{D73F1CBD-BB75-4BEB-A4A6-80E737BB7D76}" Color="2" DurationType="OneShot" DurationMin="4.321708" DurationMax="4.321708">
 					<MediaRefs>
@@ -1502,6 +1505,9 @@
 					<AuxBusRefs>
 						<AuxBusRef Id="1416253857" Name="Boss_Reverb" ObjectPath="\Busses\Default Work Unit\Main Audio Bus\Boss_Reverb" GUID="{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}" Color="4"/>
 					</AuxBusRefs>
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="44063388" Id="545371365" Name="Low" ObjectPath="\States\Default Work Unit\AmbienceBossMix\Low" GUID="{A802DEBC-8696-4576-89CD-230D91C8CBEF}"/>
+					</ActionSetState>
 					<ActionTrigger>
 						<ActionTriggerEntry Id="1138576356" Name="Stinger_Walls_Rising" ObjectPath="\Triggers\Default Work Unit\Stinger_Walls_Rising" GUID="{3AE5C70C-32AC-42E0-A213-14F0B5FA73AB}"/>
 					</ActionTrigger>
@@ -1858,6 +1864,7 @@
 				<Event Id="1490314788" Name="Resume_Music_System" ObjectPath="\Events\Default Work Unit\Audio\Music\Resume_Music_System" GUID="{DED1ECD4-9A7F-4238-8D40-5C391F82FA64}" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 				<Event Id="395070428" Name="Set_Music_To_Boss_Defeated" ObjectPath="\Events\Default Work Unit\Audio\Music\Set_Music_To_Boss_Defeated" GUID="{A1881D00-C23F-479B-B41B-E6D752FFF1EF}" Color="10" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
 					<ActionSetState>
+						<ActionSetStateEntry GroupId="44063388" Id="1160234136" Name="Normal" ObjectPath="\States\Default Work Unit\AmbienceBossMix\Normal" GUID="{3A034AE5-6C23-46C9-9EA3-787CCB282C30}"/>
 						<ActionSetStateEntry GroupId="1021618141" Id="1902328555" Name="Boss_Defeated" ObjectPath="\States\Default Work Unit\MusicState\Boss_Defeated" GUID="{652DF225-BEE0-4B27-98A5-53BC3A407323}" Color="10"/>
 					</ActionSetState>
 				</Event>
@@ -1979,6 +1986,13 @@
 				<Event Id="2643068714" Name="Stop_Player_Dash" ObjectPath="\Events\Default Work Unit\Audio\SFX\Player\Combat\Stop_Player_Dash" GUID="{914EE7F8-D5FD-46D2-8694-AA7117C8DFD7}" Color="2" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
 			</Events>
 			<StateGroups>
+				<StateGroup Id="44063388" Name="AmbienceBossMix" ObjectPath="\States\Default Work Unit\AmbienceBossMix" GUID="{84C0E8D1-B02C-4CD1-9B3D-0DC1EEBC40C5}">
+					<States>
+						<State Id="545371365" Name="Low" ObjectPath="\States\Default Work Unit\AmbienceBossMix\Low" GUID="{A802DEBC-8696-4576-89CD-230D91C8CBEF}"/>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\AmbienceBossMix\None" GUID="{70427EFD-EE92-4C99-A4BC-8E62642FE55D}"/>
+						<State Id="1160234136" Name="Normal" ObjectPath="\States\Default Work Unit\AmbienceBossMix\Normal" GUID="{3A034AE5-6C23-46C9-9EA3-787CCB282C30}"/>
+					</States>
+				</StateGroup>
 				<StateGroup Id="1021618141" Name="MusicState" ObjectPath="\States\Default Work Unit\MusicState" GUID="{C6482A08-C7DD-4C0A-B75D-535F5A89A87F}" Color="10">
 					<States>
 						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\MusicState\None" GUID="{199A87F7-ED8A-4ECC-A386-6955F72BBACB}" Color="10"/>
@@ -2041,5 +2055,5 @@
 			</Triggers>
 		</SoundBank>
 	</SoundBanks>
-	<FileHash>{5969CF8F-4A51-F20C-CE78-3A53FCE42083}</FileHash>
+	<FileHash>{1B217184-408A-DE23-214D-A84B26F6D817}</FileHash>
 </SoundBanksInfo>

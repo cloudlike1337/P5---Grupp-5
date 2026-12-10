@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{701ECBBD-9C7B-4030-8CDB-749EE5D1C7B9}",
     "Language": "SFX",
-    "Hash": "{C3EAD45F-8A95-73BB-5119-4B9FEE2D4627}",
+    "Hash": "{B129EB9F-3ACA-EA58-091A-0904BD505261}",
     "ObjectPath": "Init",
     "ShortName": "Init",
     "Path": "Init.bnk",
@@ -360,6 +360,32 @@
      }
     ],
     "StateGroups": [
+     {
+      "Id": "44063388",
+      "Name": "AmbienceBossMix",
+      "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix",
+      "GUID": "{84C0E8D1-B02C-4CD1-9B3D-0DC1EEBC40C5}",
+      "States": [
+       {
+        "Id": "545371365",
+        "Name": "Low",
+        "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix\\Low",
+        "GUID": "{A802DEBC-8696-4576-89CD-230D91C8CBEF}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix\\None",
+        "GUID": "{70427EFD-EE92-4C99-A4BC-8E62642FE55D}"
+       },
+       {
+        "Id": "1160234136",
+        "Name": "Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix\\Normal",
+        "GUID": "{3A034AE5-6C23-46C9-9EA3-787CCB282C30}"
+       }
+      ]
+     },
      {
       "Id": "1021618141",
       "Name": "MusicState",
@@ -1087,6 +1113,6 @@
     ]
    }
   ],
-  "FileHash": "{38932594-B8D1-3D7B-E13B-6FAE882A882E}"
+  "FileHash": "{1D8B4815-39F7-736F-EF77-AEB1D256526F}"
  }
 }

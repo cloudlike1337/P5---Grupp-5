@@ -85,11 +85,15 @@ Switch	ID	Name	Switch Group			Notes
 	4248645337	Grass	FootstepMaterial			
 
 State Group	ID	Name			Wwise Object Path	Notes
+	44063388	AmbienceBossMix			\Default Work Unit\AmbienceBossMix	
 	1021618141	MusicState			\Default Work Unit\MusicState	
 	1071758680	CombatState			\Default Work Unit\CombatState	
 	4091656514	GameState			\Default Work Unit\GameState	
 
 State	ID	Name	State Group			Notes
+	545371365	Low	AmbienceBossMix			
+	748895195	None	AmbienceBossMix			
+	1160234136	Normal	AmbienceBossMix			
 	748895195	None	MusicState			
 	1290008369	Level_1	MusicState			
 	1290008370	Level_2	MusicState			

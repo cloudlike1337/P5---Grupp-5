@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{9268E56B-1402-9B14-6E7E-745187C57112}",
+    "Hash": "{C5B5DE8E-44CE-F0D6-6D92-B3FD87EE9141}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -3107,6 +3107,15 @@
         "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
         "Color": "4"
        }
+      ],
+      "ActionSetState": [
+       {
+        "GroupId": "44063388",
+        "Id": "1160234136",
+        "Name": "Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix\\Normal",
+        "GUID": "{3A034AE5-6C23-46C9-9EA3-787CCB282C30}"
+       }
       ]
      },
      {
@@ -3235,6 +3244,15 @@
         "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Boss_Reverb",
         "GUID": "{A3479D23-65F2-40F0-AD5C-05B3DB2F2410}",
         "Color": "4"
+       }
+      ],
+      "ActionSetState": [
+       {
+        "GroupId": "44063388",
+        "Id": "545371365",
+        "Name": "Low",
+        "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix\\Low",
+        "GUID": "{A802DEBC-8696-4576-89CD-230D91C8CBEF}"
        }
       ],
       "ActionTrigger": [
@@ -4315,6 +4333,13 @@
       "DurationMax": "0",
       "ActionSetState": [
        {
+        "GroupId": "44063388",
+        "Id": "1160234136",
+        "Name": "Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix\\Normal",
+        "GUID": "{3A034AE5-6C23-46C9-9EA3-787CCB282C30}"
+       },
+       {
         "GroupId": "1021618141",
         "Id": "1902328555",
         "Name": "Boss_Defeated",
@@ -4712,6 +4737,32 @@
     ],
     "StateGroups": [
      {
+      "Id": "44063388",
+      "Name": "AmbienceBossMix",
+      "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix",
+      "GUID": "{84C0E8D1-B02C-4CD1-9B3D-0DC1EEBC40C5}",
+      "States": [
+       {
+        "Id": "545371365",
+        "Name": "Low",
+        "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix\\Low",
+        "GUID": "{A802DEBC-8696-4576-89CD-230D91C8CBEF}"
+       },
+       {
+        "Id": "748895195",
+        "Name": "None",
+        "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix\\None",
+        "GUID": "{70427EFD-EE92-4C99-A4BC-8E62642FE55D}"
+       },
+       {
+        "Id": "1160234136",
+        "Name": "Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix\\Normal",
+        "GUID": "{3A034AE5-6C23-46C9-9EA3-787CCB282C30}"
+       }
+      ]
+     },
+     {
       "Id": "1021618141",
       "Name": "MusicState",
       "ObjectPath": "\\States\\Default Work Unit\\MusicState",
@@ -4969,6 +5020,6 @@
     ]
    }
   ],
-  "FileHash": "{C47ACCC6-1FD6-1A9F-5517-F8983A894F34}"
+  "FileHash": "{CDE85754-5C6C-052B-7533-CD3C7871544A}"
  }
 }
