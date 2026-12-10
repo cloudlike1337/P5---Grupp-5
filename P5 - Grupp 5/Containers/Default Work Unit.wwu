@@ -5421,6 +5421,32 @@
 													</PositioningInfo>
 												</RandomSequenceContainer>
 											</ChildrenList>
+											<StateInfo>
+												<StateGroupList>
+													<StateGroupInfo>
+														<StateGroupRef Name="AmbienceBossMix" ID="{84C0E8D1-B02C-4CD1-9B3D-0DC1EEBC40C5}"/>
+														<StateGroupInfo Name="" ID="{35D26B08-4864-42F0-8D36-1893786E5FCE}" ShortID="334486738"/>
+													</StateGroupInfo>
+												</StateGroupList>
+												<CustomStateList>
+													<CustomState>
+														<StateRef Name="Low" ID="{A802DEBC-8696-4576-89CD-230D91C8CBEF}"/>
+														<CustomState Name="" ID="{8FE8871D-7E3A-418B-92DB-799D07BD0E3C}" ShortID="338270306">
+															<PropertyList>
+																<Property Name="Volume" Type="Real64" Value="-6"/>
+															</PropertyList>
+														</CustomState>
+													</CustomState>
+													<CustomState>
+														<StateRef Name="Normal" ID="{3A034AE5-6C23-46C9-9EA3-787CCB282C30}"/>
+														<CustomState Name="" ID="{3A24A5D0-43C7-4A31-BF6A-54E1EF928E01}" ShortID="688799102"/>
+													</CustomState>
+													<CustomState>
+														<StateRef Name="None" ID="{70427EFD-EE92-4C99-A4BC-8E62642FE55D}"/>
+														<CustomState Name="" ID="{466CD6AF-89CE-4E9E-B2B2-2AE80979A965}" ShortID="466270981"/>
+													</CustomState>
+												</CustomStateList>
+											</StateInfo>
 										</BlendContainer>
 									</ChildrenList>
 								</Folder>
@@ -11231,6 +11257,11 @@
 																	</ValueList>
 																</Property>
 																<Property Name="MusicTrackType" Type="int16" Value="3"/>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>9</Value>
+																	</ValueList>
+																</Property>
 															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
@@ -11329,6 +11360,11 @@
 																	</ValueList>
 																</Property>
 																<Property Name="MusicTrackType" Type="int16" Value="3"/>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>9</Value>
+																	</ValueList>
+																</Property>
 															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
@@ -11453,6 +11489,11 @@
 																	</ValueList>
 																</Property>
 																<Property Name="MusicTrackType" Type="int16" Value="3"/>
+																<Property Name="Volume" Type="Real64">
+																	<ValueList>
+																		<Value>3</Value>
+																	</ValueList>
+																</Property>
 															</PropertyList>
 															<ReferenceList>
 																<Reference Name="Conversion">
@@ -19158,6 +19199,11 @@
 												<Property Name="EndPosition" Type="Real64" Value="8031.52427821522"/>
 												<Property Name="OverrideClockSettings" Type="bool" Value="True"/>
 												<Property Name="Tempo" Type="Real64" Value="127"/>
+												<Property Name="Volume" Type="Real64">
+													<ValueList>
+														<Value>3</Value>
+													</ValueList>
+												</Property>
 											</PropertyList>
 											<ReferenceList>
 												<Reference Name="Conversion">
@@ -19207,12 +19253,12 @@
 																	<ObjectList Name="Clips">
 																		<MusicClip Name="music_intro_cutscene_transition" ID="{50DB2D59-E833-4973-AD2A-4C32EEFA4E1A}">
 																			<PropertyList>
-																				<Property Name="BeginTrimOffset" Type="Real64" Value="723.42244644284"/>
+																				<Property Name="BeginTrimOffset" Type="Real64" Value="861.223475797096"/>
 																				<Property Name="EndTrimOffset" Type="Real64" Value="7559.08333333333"/>
 																				<Property Name="FadeInDuration" Type="Real64" Value="832.618287415344"/>
 																				<Property Name="FadeInShape" Type="int16" Value="6"/>
 																				<Property Name="FadeOutDuration" Type="Real64" Value="5173.15296607236"/>
-																				<Property Name="PlayAt" Type="Real64" Value="-723.42244644284"/>
+																				<Property Name="PlayAt" Type="Real64" Value="-861.223475797096"/>
 																			</PropertyList>
 																			<AudioSourceRef Name="music_intro_cutscene_transition" ID="{8A1590FC-892E-498C-9A96-404EBC07A388}"/>
 																			<PropertyCurveList>
@@ -19223,7 +19269,7 @@
 																						</PropertyList>
 																						<PointList>
 																							<Point>
-																								<XPos>0.72342</XPos>
+																								<XPos>0.86122</XPos>
 																								<YPos>0</YPos>
 																								<Flags>5</Flags>
 																							</Point>
@@ -19242,7 +19288,7 @@
 																						</PropertyList>
 																						<PointList>
 																							<Point>
-																								<XPos>0.72342</XPos>
+																								<XPos>0.86122</XPos>
 																								<YPos>0</YPos>
 																								<Flags>5</Flags>
 																							</Point>
@@ -19261,7 +19307,7 @@
 																						</PropertyList>
 																						<PointList>
 																							<Point>
-																								<XPos>0.72342</XPos>
+																								<XPos>0.86122</XPos>
 																								<YPos>0</YPos>
 																								<Flags>5</Flags>
 																							</Point>

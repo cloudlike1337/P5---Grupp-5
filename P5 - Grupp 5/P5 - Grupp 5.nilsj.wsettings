@@ -107,12 +107,12 @@
 				<Property Name="GenerateSoundBanks\x64_SelectedPlatforms" Type="string" Value="mwfO8BO5706or/yLfifCQw=="/>
 				<Property Name="GenerateSoundBanks\x64_SelectedSoundBanks" Type="string" Value="flLFh6mqpkSCr63WTzNp6w=="/>
 				<Property Name="HardwareController\CurrentSession" Type="string" Value="{2451DD2E-A7B2-45E6-B93B-6F49B9B887AD}"/>
-				<Property Name="HardwareController\{2451DD2E-A7B2-45E6-B93B-6F49B9B887AD}\x64_ActiveGroups_v2" Type="string" Value="de6IaBcv/0iB6Jn1oXmFOAEAJ27uAQAAey1wlvp/AAAAADhw7gEAAAAAAAAAAAAA4OViA+8BAAAAAAAAAAAAAEBfJ27uAQAAg+qr+vl/AAAIkBxy7gEAAAAAAAAAAAAACJAccu4BAABAlJIz+n8AAAYAAAAAAAAAAAAAAAAAAAABAAAA7gEAAODlYgPvAQAAQF8nbrqgOKjdy6pFlf3v0nQ4B0wBACdu7gEAAHstcJb6fwAAAAA4cO4BAAAAAAAAAAAAAODlYgPvAQAAAAAAAAAAAABAXydu7gEAAIPqq/r5fwAACJAccu4BAAAAAAAAAAAAAAiQHHLuAQAAQJSSM/p/AAAGAAAAAAAAAAAAAAAAAAAAAQAAAO4BAADg5WID7wEAAEBfJ24="/>
-				<Property Name="Interactive Music\x64_{070B933C-DDE8-4822-B420-1400959B97C3} - SegmentEditorZoomInfo" Type="string" Value="AAAAAAAA8D+amZmZmZnJP9VVaNVZ6iZAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
+				<Property Name="HardwareController\{2451DD2E-A7B2-45E6-B93B-6F49B9B887AD}\x64_ActiveGroups_v2" Type="string" Value="de6IaBcv/0iB6Jn1oXmFOAEAu+72AgAAey1wlvp/AAAAAMzV9gIAAAAAAAAAAAAA4G3j7vYCAAAAAAAAAAAAAIAVu+72AgAAg+reCvp/AAAo2rjX9gIAAAAAAAAAAAAAKNq41/YCAABAlNse+n8AAAYAAAAAAAAAAAAAAAAAAAABAAAA9gIAAOBt4+72AgAAgBW77rqgOKjdy6pFlf3v0nQ4B0wBALvu9gIAAHstcJb6fwAAAADM1fYCAAAAAAAAAAAAAOBt4+72AgAAAAAAAAAAAACAFbvu9gIAAIPq3gr6fwAAKNq41/YCAAAAAAAAAAAAACjauNf2AgAAQJTbHvp/AAAGAAAAAAAAAAAAAAAAAAAAAQAAAPYCAADgbePu9gIAAIAVu+4="/>
+				<Property Name="Interactive Music\x64_{070B933C-DDE8-4822-B420-1400959B97C3} - SegmentEditorZoomInfo" Type="string" Value="tJ3vp8ZL9T+GGu3ihS7eP9VVaNVZ6iZAAAAAAAAA8D8AAAAAAAAAAAAAAAAAKIJA"/>
 				<Property Name="Interactive Music\x64_{0B906F6A-8FC1-4FDA-B04A-28AB943AC0FE} - SegmentEditorZoomInfo" Type="string" Value="AAAAAAAA8D+gqd77D7cLQAAAAAAAWGpAAAAAAAAA8D8AAAAAAAAAAAAAAAAAADlA"/>
 				<Property Name="Interactive Music\x64_{1345D333-4E3C-4EAC-A50A-D13C13F04DA0} - SegmentEditorZoomInfo" Type="string" Value="bcHbm2S9oz+gqd77D7cLQAAAAAAAyG9AAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
-				<Property Name="Interactive Music\x64_{21CB3363-6F04-4B47-85A4-22E1EDB830A7} - SegmentEditorZoomInfo" Type="string" Value="/x24zkZhDkAAAAAAAADwPxml792/viRAAAAAAAAA8D8AAAAAAKCOQAAAAAAAAAAA"/>
-				<Property Name="Interactive Music\x64_{40437F21-6FAD-4FE2-B059-C036B72DC821} - SegmentEditorZoomInfo" Type="string" Value="AAAAAAAA8D9yhw6VkXwOQJau4WTTr/g/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
+				<Property Name="Interactive Music\x64_{21CB3363-6F04-4B47-85A4-22E1EDB830A7} - SegmentEditorZoomInfo" Type="string" Value="/x24zkZhDkAAAAAAAADwPxml792/viRAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
+				<Property Name="Interactive Music\x64_{40437F21-6FAD-4FE2-B059-C036B72DC821} - SegmentEditorZoomInfo" Type="string" Value="AAAAAAAA8D9yhw6VkXwOQJau4WTTr/g/AAAAAAAA8D8AAAAAAAAAAAAAAADActtA"/>
 				<Property Name="Interactive Music\x64_{498A8F51-4B48-47B4-942C-73DD4775EFE1} - SegmentEditorZoomInfo" Type="string" Value="+xXu9n1u1j9yhw6VkXwOQAAAAAAAYFdAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
 				<Property Name="Interactive Music\x64_{63E9C236-F48B-4FF8-B710-AAA4EBEA96C0} - SegmentEditorZoomInfo" Type="string" Value="AAAAAAAA8D8AAAAAAADwP4Ji1OQ63FxAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
 				<Property Name="Interactive Music\x64_{7055A34B-DA61-444E-9823-62768D452388} - SegmentEditorZoomInfo" Type="string" Value="mpmZmZmZuT9yhw6VkXwOQAAAAAAAkGFAL7rooosuuj8AAAAAAAAAAAAAAAAAAAAA"/>
@@ -120,7 +120,7 @@
 				<Property Name="Interactive Music\x64_{A647B38F-6EB8-41D9-9C6C-C8B5D51E5F3E} - SegmentEditorZoomInfo" Type="string" Value="68lIhw2glj/RESDKZSDiPwAAAAAAWGpAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
 				<Property Name="Interactive Music\x64_{C61E1B31-238B-4774-8B33-02E52D701C24} - SegmentEditorZoomInfo" Type="string" Value="AAAAAAAA8D8AAAAAAADwP1IvSkqbu0ZAAAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
 				<Property Name="Interactive Music\x64_{E030BD58-AD2F-4201-944A-3ACFFE1DC1A6} - SegmentEditorZoomInfo" Type="string" Value="AAAAAAAA8D9yhw6VkXwOQAAAAAAAYFdAAAAAAAAA8D8AAAAAAAAAAAAAAAAAADZA"/>
-				<Property Name="Interactive Music\x64_{E1836FF4-642C-4A4B-B516-23AAE407E779} - SegmentEditorZoomInfo" Type="string" Value="AAAAAAAA8D+f9Emf9En/P2I7nu1nU/M/AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA"/>
+				<Property Name="Interactive Music\x64_{E1836FF4-642C-4A4B-B516-23AAE407E779} - SegmentEditorZoomInfo" Type="string" Value="uJ3vp8ZL9T+amZmZmZnJP2I7nu1nU/M/AAAAAAAA8D8AAAAAAABFQAAAAAAAAAAA"/>
 				<Property Name="MeterView\LastObject1" Type="string" Value="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}"/>
 				<Property Name="MeterView\MeterMode1" Type="int32" Value="1"/>
 				<Property Name="MixingDesk\LayoutInstanceId_{62E8459A-5203-483B-BE5B-F11366D161D1}\LastSession" Type="string" Value="{00000000-0000-0000-0000-000000000000}"/>
@@ -218,7 +218,7 @@
 				<Property Name="PluginUserAcknowledge\ConvolutionReverb" Type="bool" Value="True"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Audio_FocusedObject" Type="string" Value="{61D3FE9C-784E-4150-82C1-59477A5A4709}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentSearch" Type="string" Value=""/>
-				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentTab" Type="int32" Value="1"/>
+				<Property Name="ProjectExplorer\SelectionChannel_1\CurrentTab" Type="int32" Value="2"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Events_FocusedObject" Type="string" Value="{D716300F-497B-44DE-8570-81351273B717}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Game Syncs_FocusedObject" Type="string" Value="{13470A19-4503-4681-9C2E-C676F67DA36F}"/>
 				<Property Name="ProjectExplorer\SelectionChannel_1\Queries_FocusedObject" Type="string" Value="{23EC2DE3-3ED8-4B82-AC99-92E25F2E4C6B}"/>
@@ -302,6 +302,7 @@
 						<Value Platform="Windows"></Value>
 					</ValueList>
 				</Property>
+				<Property Name="SoundEngine\BusMapping\{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" Type="string" Value="{10A535DD-F75A-4C3B-885D-9BB27D976FE2}334921750"/>
 				<Property Name="Soundcaster\PreviousSession" Type="string" Value="{9323F048-FBD3-43B5-A374-4E4106976010}"/>
 				<Property Name="SwitchContainerEditorLocation\{D46CF276-3DDE-4F2F-B033-6F29B162ACC9}\x64_Collapsed States" Type="string" Value=""/>
 				<Property Name="TabPropertyEditor\LayoutInstanceId_PropertyEditorInObjectTabLeft_{031E1E2C-DC25-4332-80C3-FFCC371AC803}\CurrentSearch" Type="string" Value=""/>

@@ -98,6 +98,13 @@
 						</Transition>
 					</TransitionList>
 				</StateGroup>
+				<StateGroup Name="AmbienceBossMix" ID="{84C0E8D1-B02C-4CD1-9B3D-0DC1EEBC40C5}">
+					<ChildrenList>
+						<State Name="None" ID="{70427EFD-EE92-4C99-A4BC-8E62642FE55D}"/>
+						<State Name="Low" ID="{A802DEBC-8696-4576-89CD-230D91C8CBEF}"/>
+						<State Name="Normal" ID="{3A034AE5-6C23-46C9-9EA3-787CCB282C30}"/>
+					</ChildrenList>
+				</StateGroup>
 			</ChildrenList>
 		</WorkUnit>
 	</States>
