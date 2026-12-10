@@ -33,6 +33,10 @@
 							<ObjectRef Name="Set_Music_To_LevelOne" ID="{B2719B54-351D-4FD8-AFFB-C84AE0D97779}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
 							<Position X="2" Y="1"/>
 						</Module>
+						<Module>
+							<ObjectRef Name="Set_Music_To_Main_Menu" ID="{D716300F-497B-44DE-8570-81351273B717}" WorkUnitID="{9F8B1ED4-1FFC-4B51-9DFE-28A89E5FFB27}"/>
+							<Position X="2" Y="2"/>
+						</Module>
 					</ModuleList>
 				</SoundcasterSession>
 				<SoundcasterSession Name="Level" ID="{F7E14EC0-D7DB-4AB5-B473-449FD67DB0B5}">

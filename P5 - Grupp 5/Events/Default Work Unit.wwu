@@ -1103,6 +1103,16 @@
 											</PropertyList>
 											<ReferenceList/>
 										</Action>
+										<Action Name="" ID="{000C9FD0-1804-4841-B8A3-37C65513DA06}" ShortID="725291039">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="22"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
 										<Action Name="" ID="{98E0965F-30DF-40AB-A332-315227CAE50C}" ShortID="456563623">
 											<PropertyList>
 												<Property Name="ActionType" Type="int16" Value="23"/>
@@ -1120,16 +1130,6 @@
 											<ReferenceList>
 												<Reference Name="Target">
 													<ObjectRef Name="Exploration" ID="{A65E5550-6FAC-4205-B003-DE460AC4D628}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
-												</Reference>
-											</ReferenceList>
-										</Action>
-										<Action Name="" ID="{000C9FD0-1804-4841-B8A3-37C65513DA06}" ShortID="725291039">
-											<PropertyList>
-												<Property Name="ActionType" Type="int16" Value="22"/>
-											</PropertyList>
-											<ReferenceList>
-												<Reference Name="Target">
-													<ObjectRef Name="MainMenu" ID="{02CEDB86-D2E6-4984-BBE0-EC55CEBACE5E}" WorkUnitID="{E9DA7F07-DF4A-4414-B4B3-D1E3255B8E1A}"/>
 												</Reference>
 											</ReferenceList>
 										</Action>

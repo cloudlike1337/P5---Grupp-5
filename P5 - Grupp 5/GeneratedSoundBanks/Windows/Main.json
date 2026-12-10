@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{AE71D974-E6C3-F27D-D272-930259D15869}",
+    "Hash": "{9268E56B-1402-9B14-6E7E-745187C57112}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -411,6 +411,14 @@
       "CachePath": "29/{29008A2A-6420-671E-B9C1-F7455951DA5B}.wem"
      },
      {
+      "Id": "212540157",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Bush_Rustle_3.wav",
+      "CachePath": "4E/{4EDCB48C-DB09-1451-C754-378B588893C7}.wem"
+     },
+     {
       "Id": "220032456",
       "Language": "SFX",
       "Streaming": "true",
@@ -737,6 +745,14 @@
       "CachePath": "72/{72BFB8AB-95D6-8430-A1D3-3616584AE7ED}.wem"
      },
      {
+      "Id": "462664669",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Campfire_Loop.wav",
+      "CachePath": "27/{27B3DDDB-ED38-6CFB-1969-EF24578B4050}.wem"
+     },
+     {
       "Id": "464424974",
       "Language": "SFX",
       "Streaming": "false",
@@ -937,6 +953,14 @@
       "ShortName": "Cello_Fras_3_115_bpm_4_4.wav",
       "Path": "Media/537618569.wem",
       "CachePath": "B3/{B3A2C54C-2643-A58A-9444-4A3BB27989F3}.wem"
+     },
+     {
+      "Id": "539414691",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Bush_Rustle_2.wav",
+      "CachePath": "72/{724E4F56-9D13-9B89-8C07-10F25E94941A}.wem"
      },
      {
       "Id": "539508559",
@@ -1858,6 +1882,14 @@
       "CachePath": "8E/{8E682938-7D63-7711-7476-EADDEF5E8E67}.wem"
      },
      {
+      "Id": "955572161",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Bush_Rustle_1.wav",
+      "CachePath": "24/{247FCA54-5466-618D-1F72-91E4A72F5F4D}.wem"
+     },
+     {
       "Id": "955783935",
       "Language": "SFX",
       "Streaming": "false",
@@ -1965,6 +1997,14 @@
       "Location": "Memory",
       "ShortName": "SFX_Barrel_Break_1.wav",
       "CachePath": "5C/{5CA35AA6-5EBC-086F-641B-68A4BE29E7D7}.wem"
+     },
+     {
+      "Id": "1036894738",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "Bush_Rustle_4.wav",
+      "CachePath": "C4/{C4E4727C-EDE7-B86B-32D9-958AC232BC47}.wem"
      },
      {
       "Id": "1047310084",
@@ -3331,7 +3371,7 @@
       "DurationType": "Infinite",
       "MediaRefs": [
        {
-        "Id": "927526906"
+        "Id": "462664669"
        }
       ]
      },
@@ -4451,6 +4491,9 @@
         "Id": "198394824"
        },
        {
+        "Id": "212540157"
+       },
+       {
         "Id": "349873581"
        },
        {
@@ -4460,13 +4503,22 @@
         "Id": "469689034"
        },
        {
+        "Id": "539414691"
+       },
+       {
         "Id": "877382028"
        },
        {
         "Id": "888943405"
        },
        {
+        "Id": "955572161"
+       },
+       {
         "Id": "960441896"
+       },
+       {
+        "Id": "1036894738"
        },
        {
         "Id": "1064688644"
@@ -4917,6 +4969,6 @@
     ]
    }
   ],
-  "FileHash": "{F5C030BF-51BC-914A-A6D0-B9859518886D}"
+  "FileHash": "{C47ACCC6-1FD6-1A9F-5517-F8983A894F34}"
  }
 }
