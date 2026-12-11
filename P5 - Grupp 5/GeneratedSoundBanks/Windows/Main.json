@@ -10,7 +10,7 @@
     "Type": "User",
     "GUID": "{87C5527E-AAA9-44A6-82AF-ADD64F3369EB}",
     "Language": "SFX",
-    "Hash": "{F101C641-67EE-3252-6F32-57653D37C739}",
+    "Hash": "{A6C19A60-4F52-59FF-347E-C8A038662926}",
     "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
     "ShortName": "Main",
     "Path": "Main.bnk",
@@ -4677,6 +4677,13 @@
       ],
       "ActionSetState": [
        {
+        "GroupId": "44063388",
+        "Id": "1160234136",
+        "Name": "Normal",
+        "ObjectPath": "\\States\\Default Work Unit\\AmbienceBossMix\\Normal",
+        "GUID": "{3A034AE5-6C23-46C9-9EA3-787CCB282C30}"
+       },
+       {
         "GroupId": "1071758680",
         "Id": "2582085496",
         "Name": "Exploration",
@@ -5020,6 +5027,6 @@
     ]
    }
   ],
-  "FileHash": "{0AF8CC90-6A4C-BD10-F8D9-1C78351D6DDD}"
+  "FileHash": "{30603534-A906-19E2-5548-2F0971C0E616}"
  }
 }
